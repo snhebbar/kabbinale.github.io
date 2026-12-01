@@ -1,0 +1,2419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RPVNV2SQMD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RPVNV2SQMD'); 
+	</script>
+	    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabbinale  | Pure Nature & Divine Heritage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* REQUIRMENTS#290526P1242.V1.R1 - Nature Scent Palette */
+        :root {
+            --forest-deep: #132a13;
+            --leaf-vibrant: #31572c;
+            --moss-light: #4f772d;
+            --earth-bark: #5c4033;
+            --mist-cream: #f4f7f4;
+            --wood-dark: #2b1d15;
+            --gold-luxury: #d4af37;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--mist-cream);
+            color: #212529;
+            overflow-x: hidden;
+        }
+
+        /* REQUIRMENTS#290526P1242.V1.R2 & R10 - Layout Constraints */
+        .navbar-custom {
+            background-color: var(--forest-deep);
+            border-bottom: 3px solid var(--moss-light);
+            transition: all 0.3s ease;
+        }
+        
+        .navbar-custom .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #ffffff !important;
+        }
+
+        .navbar-custom .nav-link {
+            color: #e0e9e0 !important;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            margin: 0 0.2rem;
+            border-radius: 4px;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .navbar-custom .nav-link:hover, 
+        .navbar-custom .nav-link.active {
+            background-color: var(--leaf-vibrant);
+            color: #ffffff !important;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+            border-bottom: 2px solid var(--gold-luxury);
+        }
+
+        /* REQUIRMENTS#290526P1242.V1.R4 - Running Banner & Hover Explanations */
+        .announcement-ticker {
+            background-color: var(--earth-bark);
+            color: #f4f7f4;
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 8px 0;
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .ticker-container {
+            display: flex;
+            width: 100%;
+        }
+
+        .ticker-wrap {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker-move 35s linear infinite;
+        }
+
+        @keyframes ticker-move {
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+
+        .ticker-wrap:hover {
+            animation-play-state: paused;
+            cursor: pointer;
+        }
+
+        .hero-slider-frame {
+            position: relative;
+            background: #000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+
+        .hero-slider-frame .carousel-item img {
+            height: 550px;
+            object-fit: cover;
+            width: 100%;
+            filter: brightness(75%);
+            transition: transform 0.5s ease;
+        }
+
+        /* Dynamic Mouse Hover Explanation Overlay */
+        .hover-explanation-panel {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(19,42,19,0.95) 0%, rgba(19,42,19,0.85) 75%, rgba(19,42,19,0) 100%);
+            color: #ffffff;
+            padding: 50px 30px 30px 30px;
+            transform: translateY(100%);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            z-index: 10;
+        }
+
+        .hero-slider-frame:hover .hover-explanation-panel {
+            transform: translateY(0);
+        }
+
+        /* Sub-tab Styling for REQUIRMENTS#290526P1242.V1.R5 & R6 */
+        .subtab-navigation .nav-link {
+            background-color: #ffffff;
+            color: var(--forest-deep);
+            border: 1px solid #dee2e6;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            text-align: left;
+            transition: all 0.2s;
+        }
+
+        .subtab-navigation .nav-link.active {
+            background-color: var(--moss-light) !important;
+            color: #fff !important;
+            border-color: var(--moss-light);
+        }
+
+        .temple-mini-slider img {
+            height: 320px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Core Section Management */
+        .app-view-section {
+            display: none;
+            padding: 60px 0;
+            animation: fadeInView 0.4s ease-in-out forwards;
+        }
+
+        .app-view-section.view-active {
+            display: block;
+        }
+
+        @keyframes fadeInView {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Cards and Structural UI Elements */
+        .nature-card {
+            background: #ffffff;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .nature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(49,87,44,0.12);
+        }
+
+        /* REQUIRMENTS#290526P1242.V2.R1 - Custom News Card Structural Layout overrides */
+        .news-thumb-frame {
+            height: 200px;
+            overflow: hidden;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            position: relative;
+        }
+        
+        .news-thumb-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        
+        .nature-card:hover .news-thumb-frame img {
+            transform: scale(1.06);
+        }
+
+        .news-category-badge {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background-color: var(--forest-deep);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 20px;
+            border: 1px solid var(--moss-light);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        /* VERSION#290526P1242.V3 MODS - REQUIRMENTS#290526P1242.V3.R2 */
+        .sponsor-premium-row {
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 240px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none !important;
+            display: block;
+        }
+
+        .sponsor-premium-row:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(19,42,19,0.25);
+        }
+
+        .sponsor-row-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, rgba(19,42,19,0.95) 0%, rgba(19,42,19,0.75) 50%, rgba(0,0,0,0.4) 100%);
+            z-index: 1;
+            padding: 2.5rem;
+        }
+
+        .sponsor-forehead-content {
+            position: relative;
+            z-index: 2;
+            color: #ffffff;
+            height: 100%;
+        }
+
+        .sponsor-avatar-frame {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            border: 3px solid var(--gold-luxury);
+            overflow: hidden;
+            background-color: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .sponsor-avatar-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .qr-mock-box {
+            background: #ffffff;
+            width: 120px;
+            height: 120px;
+            border-radius: 8px;
+            padding: 8px;
+            margin: 0 auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* REQUIRMENTS#290526P1242.V1.R10 - Footer Framework */
+        footer {
+            background-color: var(--wood-dark);
+            color: #dcd1c4;
+            padding: 50px 0 25px 0;
+            border-top: 5px solid var(--earth-bark);
+        }
+
+        footer h5 {
+            color: #ffffff;
+            margin-bottom: 1.2rem;
+        }
+
+        footer a {
+            color: #a3b19b;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        .lang-node-selector {
+            border: 1px solid var(--moss-light);
+            background-color: rgba(255,255,255,0.1);
+            color: white;
+            font-size: 0.85rem;
+            border-radius: 4px;
+            padding: 4px 8px;
+            outline: none;
+            cursor: pointer;
+        }
+        .lang-node-selector option {
+            color: black;
+        }
+		
+        /* VERSION#290526P1242.V4 CUSTOM STYLES */
+        .gallery-sliding-frame img {
+            height: 400px;
+            object-fit: cover;
+            width: 100%;
+            filter: brightness(85%);
+        }
+        .wellwisher-sliding-frame img {
+            height: 350px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .limelight-thumb {
+            height: 180px;
+            object-fit: cover;
+            width: 100%;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        .gallery-clickable-node {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="announcement-ticker">
+        <div class="ticker-container">
+            <div class="ticker-wrap" id="global-ticker-text">
+				<span style="font-family:verdana; color:red; font-weight: bold; ">DEMO WEB PORTAL PAGE | IMPORTANT NOTE: Kabbinale.com administration or portal is not responsible for any misuse or misrepresentation of the information displayed here. The team collects information from various sources and shares it on this portal for educational and entertainment purposes only. 
+If you have any objections or concerns regarding any content, please contact the administration team immediately and share your concerns. Necessary action will be taken as soon as possible.</span>
+ Welcome to Kabbinale Eco-Portal! Experience the pure untouched nature, pristine evergreen deep forests, historic divine shrines, and cultural legacy of the western ghats foothills.
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#" data-target-view="home">
+                <!-- <i class="fa-solid fa-mountain-sun text-warning me-2 fs-3"></i> -->
+				<img src="img/logo/logo.png" alt="Kabbinale Logo" class="me-2" style="height: 45px; width: auto;">
+                <div>
+                    <span class="d-block lh-1" id="brand-title">KABBINALE</span>
+                    <small style="font-size: 0.65rem; color: #a3b19b;" id="brand-subtext">Vibrant Nature Eco-Portal</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#kabbinaleNavbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="kabbinaleNavbarMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="primary-menu-tabs">
+                    <li class="nav-item"><a class="nav-link active" href="#" data-target-view="home" id="m-home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-target-view="about" id="m-about">About</a></li>
+					<li class="nav-item"><a class="nav-link" href="#" data-target-view="events" id="m-events">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-target-view="news" id="m-news">News</a></li>
+					<li class="nav-item"><a class="nav-link" href="#" data-target-view="limelight" id="m-limelight">Limelight</a></li>
+					<li class="nav-item"><a class="nav-link" href="#" data-target-view="community" id="m-community">Community</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-target-view="wellwishers" id="m-wellwishers">Well-Wishers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-target-view="gallery" id="m-gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#" data-target-view="contact" id="m-contact">Contact Us</a></li>
+					<li class="nav-item"><a class="nav-link" href="#" data-target-view="sponsors" id="m-sponsors">Sponsors</a></li>
+                </ul>
+                
+                <div class="ms-3 d-flex align-items-center">
+                    <i class="fa-solid fa-language text-white-50 me-1"></i>
+                    <select class="lang-node-selector" id="localization-trigger-node" aria-label="Language Selector">
+                        <option value="English">English</option>
+                        <option value="Kannada">ಕನ್ನಡ</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+<section id="view-home" class="app-view-section view-active pt-0">
+			<div class="container-fluid px-0">
+				<div class="hero-slider-frame" id="home-interactive-slider">
+                    <div id="homeCarouselIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#homeCarouselIndicators" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#homeCarouselIndicators" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#homeCarouselIndicators" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-slide-index="0">
+                                <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80" alt="Landscape Landscape Grid">
+                            </div>
+                            <div class="carousel-item" data-slide-index="1">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80" alt="Forest Deep Canopy">
+                            </div>
+                            <div class="carousel-item" data-slide-index="2">
+                                <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1600&q=80" alt="Therapeutic Plant Environments">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#homeCarouselIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#homeCarouselIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="hover-explanation-panel" id="slider-hover-panel">
+                        <h3 class="fw-bold text-warning" id="slider-panel-title">Kabbinale Landscape View</h3>
+                        <p class="mb-0" id="slider-panel-text">A mesmerizing view of wild evergreen valleys surrounding the village.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container mt-5">
+                <div class="row g-4 text-center mb-5">
+                    <div class="col-md-4">
+                        <div class="p-4 nature-card border-top border-4 border-success">
+                            <i class="fa-solid fa-house-chimney text-success fs-1 mb-3"></i>
+                            <h3 class="fw-bold">800+</h3>
+                            <p class="text-muted fw-semibold mb-0" id="lbl-stat-houses">Total Residential Houses</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 nature-card border-top border-4 border-success">
+                            <i class="fa-solid fa-users text-success fs-1 mb-3"></i>
+                            <h3 class="fw-bold">2000+</h3>
+                            <p class="text-muted fw-semibold mb-0" id="lbl-stat-population">Active Residents Community</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="p-4 nature-card border-top border-4 border-success">
+                            <i class="fa-solid fa-seedling text-success fs-1 mb-3"></i>
+                            <h3 class="fw-bold">100%</h3>
+                            <p class="text-muted fw-semibold mb-0" id="lbl-stat-nature">Ayurvedic Biodiversity Flora</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row align-items-center bg-white rounded shadow-sm p-4 mx-1">
+                    <div class="col-lg-6">
+                        <h2 class="text-success fw-bold mb-3" id="lbl-welcome-title">The Natural Splendor of Kabbinale</h2>
+                        <p class="text-secondary mb-3" id="lbl-welcome-p1" style="line-height: 1.8;">
+                            Kabbinale is a unique settlement wrapped perfectly within wild mountain ranges and expansive evergreen woods. The pristine atmosphere is enriched by dense canopies, teeming wildlife habitats, and a diverse range of indigenous avian species.
+                        </p>
+                        <p class="text-secondary mb-0" id="lbl-welcome-p2" style="line-height: 1.8;">
+                            The ecosystem serves as a vast natural repository of organic forest fruits and potent medicinal herbs, safeguarding age-old Ayurvedic botanical secrets passed down through generations.
+                        </p>
+                    </div>
+                    <div class="col-lg-6 mt-4 mt-lg-0">
+                        <div class="row g-2">
+                            <div class="col-6"><img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded" alt="Wildlife and Birds"></div>
+                            <div class="col-6"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded" alt="Mountain mist views"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-about" class="app-view-section container">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold text-success display-6" id="lbl-about-main-header">About Kabbinale &amp; Heritage</h2>
+                <p class="text-muted" id="lbl-about-main-subheader">Discover our serene Western Ghats village, sacred temples, rich history, organic agriculture, and Ayurvedic traditions.</p>
+            </div>
+
+            <!-- REQUIREMENTS#20261201P1851.1.1 & 1.4: Top-level Horizontal Sub-Tabs under About -->
+            <ul class="nav nav-pills justify-content-center flex-wrap gap-2 mb-5 p-2 bg-white rounded shadow-sm border" id="about-main-subtabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-semibold px-4" id="subtab-kabbinale-btn" data-bs-toggle="pill" data-bs-target="#subpane-kabbinale" type="button" role="tab" aria-controls="subpane-kabbinale" aria-selected="true">
+                        <i class="fa-solid fa-mountain-sun me-2"></i><span id="lbl-subtab-kabbinale">Kabbinale</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold px-4" id="subtab-temples-btn" data-bs-toggle="pill" data-bs-target="#subpane-temples" type="button" role="tab" aria-controls="subpane-temples" aria-selected="false">
+                        <i class="fa-solid fa-gopuram me-2"></i><span id="lbl-subtab-temples">Temples</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold px-4" id="subtab-history-btn" data-bs-toggle="pill" data-bs-target="#subpane-history" type="button" role="tab" aria-controls="subpane-history" aria-selected="false">
+                        <i class="fa-solid fa-landmark me-2"></i><span id="lbl-subtab-history">History</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold px-4" id="subtab-agriculture-btn" data-bs-toggle="pill" data-bs-target="#subpane-agriculture" type="button" role="tab" aria-controls="subpane-agriculture" aria-selected="false">
+                        <i class="fa-solid fa-wheat-awn me-2"></i><span id="lbl-subtab-agriculture">Agriculture</span>
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold px-4" id="subtab-ayurvedic-btn" data-bs-toggle="pill" data-bs-target="#subpane-ayurvedic" type="button" role="tab" aria-controls="subpane-ayurvedic" aria-selected="false">
+                        <i class="fa-solid fa-leaf me-2"></i><span id="lbl-subtab-ayurvedic">Ayurvedic</span>
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="about-main-subtabs-content">
+                <!-- Sub-TAB#1: Kabbinale (Default Active 1st Tab) -->
+                <div class="tab-pane fade show active" id="subpane-kabbinale" role="tabpanel" aria-labelledby="subtab-kabbinale-btn">
+                    <div class="bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4 mb-4">
+                            <div class="col-lg-6">
+                                <span class="badge bg-success mb-2 px-3 py-2" id="lbl-kab-badge">Western Ghats Foothills • Hebri Taluk</span>
+                                <h3 class="fw-bold text-success mb-3" id="lbl-kab-title">Welcome to Kabbinale Village</h3>
+                                <p class="text-secondary mb-3" id="lbl-kab-p1" style="line-height: 1.8;">
+                                    Nestled at the serene foothills of the Western Ghats in Hebri Taluk, Udupi District, Karnataka, Kabbinale is a picturesque village renowned for its untouched evergreen forests, crystal-clear mountain streams, and deeply rooted cultural harmony.
+                                </p>
+                                <p class="text-secondary mb-3" id="lbl-kab-p2" style="line-height: 1.8;">
+                                    Surrounded by lush valleys like Vittalagundi, Melumata, and Kelamata, the village is home to over 800 households and a vibrant, close-knit community of more than 2,000 residents who live in peaceful coexistence with nature.
+                                </p>
+                                <p class="text-secondary mb-0" id="lbl-kab-p3" style="line-height: 1.8;">
+                                    Whether it is the misty monsoon mornings, ancient sacred shrines, traditional Tuluva-Kannada festivities, or sustainable agrarian life, Kabbinale preserves the authentic spirit of rural Malenadu and coastal Karnataka.
+                                </p>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <div class="position-relative overflow-hidden rounded shadow-sm">
+                                            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100" style="height: 250px; object-fit: cover;" alt="Kabbinale Village Sample Photo 1">
+                                            <div class="bg-dark bg-opacity-75 text-white px-3 py-1 small position-absolute bottom-0 start-0 end-0" id="lbl-kab-img1-cap">
+                                                <i class="fa-solid fa-camera text-warning me-1"></i> Sample View 1: Lush Greenery &amp; Foothill Canopy of Kabbinale
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="position-relative overflow-hidden rounded shadow-sm">
+                                            <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100" style="height: 220px; object-fit: cover;" alt="Kabbinale Village Sample Photo 2">
+                                            <div class="bg-dark bg-opacity-75 text-white px-3 py-1 small position-absolute bottom-0 start-0 end-0" id="lbl-kab-img2-cap">
+                                                <i class="fa-solid fa-camera text-warning me-1"></i> Sample View 2: Misty Hills &amp; Natural Valley Streams
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 pt-3 border-top text-center">
+                            <div class="col-md-3 col-6">
+                                <div class="p-3 bg-light rounded border">
+                                    <i class="fa-solid fa-location-dot text-success fs-4 mb-2"></i>
+                                    <h6 class="fw-bold mb-1" id="lbl-kab-fact1-t">District &amp; Taluk</h6>
+                                    <small class="text-muted" id="lbl-kab-fact1-v">Hebri Taluk, Udupi (PIN: 576112)</small>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="p-3 bg-light rounded border">
+                                    <i class="fa-solid fa-tree text-success fs-4 mb-2"></i>
+                                    <h6 class="fw-bold mb-1" id="lbl-kab-fact2-t">Geography</h6>
+                                    <small class="text-muted" id="lbl-kab-fact2-v">Western Ghats Rainforest Belt</small>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="p-3 bg-light rounded border">
+                                    <i class="fa-solid fa-gopuram text-success fs-4 mb-2"></i>
+                                    <h6 class="fw-bold mb-1" id="lbl-kab-fact3-t">Sacred Heritage</h6>
+                                    <small class="text-muted" id="lbl-kab-fact3-v">7+ Historic Temples &amp; Daivasthanas</small>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="p-3 bg-light rounded border">
+                                    <i class="fa-solid fa-language text-success fs-4 mb-2"></i>
+                                    <h6 class="fw-bold mb-1" id="lbl-kab-fact4-t">Languages</h6>
+                                    <small class="text-muted" id="lbl-kab-fact4-v">Kannada, Tulu, Konkani</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub-TAB#2: Temples (Existing 'Divine Temples & Daivasthanas' section & entries preserved) -->
+                <div class="tab-pane fade" id="subpane-temples" role="tabpanel" aria-labelledby="subtab-temples-btn">
+                    <div class="text-center mb-4">
+                        <h3 class="fw-bold text-success" id="lbl-about-header">Divine Temples &amp; Daivasthanas</h3>
+                        <p class="text-muted" id="lbl-about-subheader">Explore the historic spiritual entities that protect and guide the village landscape.</p>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-4 mb-4">
+                            <div class="nav flex-column nav-pills subtab-navigation p-2 bg-white rounded shadow-sm" id="temple-sub-navigation" role="tablist">
+                                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pane-t1" type="button" id="t-btn-t1"><i class="fa-solid fa-gopuram me-2"></i>Uma Maheshwara Vittalagundi</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t2" type="button" id="t-btn-t2"><i class="fa-solid fa-gopuram me-2"></i>Lakshminarayana Melumata</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t3" type="button" id="t-btn-t3"><i class="fa-solid fa-gopuram me-2"></i>Venugopala Krishna Kelamata</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t4" type="button" id="t-btn-t4"><i class="fa-solid fa-gopuram me-2"></i>Kodamanitthaya Daivasthana</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t5" type="button" id="t-btn-t5"><i class="fa-solid fa-gopuram me-2"></i>Sathya Devathe Kelamata</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t6" type="button" id="t-btn-t6"><i class="fa-solid fa-gopuram me-2"></i>Kaalaraahvu Kshetra</button>
+                                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-t7" type="button" id="t-btn-t7"><i class="fa-solid fa-gopuram me-2"></i>Shree Kshethra Durga</button>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-8">
+                            <div class="tab-content bg-white p-4 rounded shadow-sm border" id="temple-panes-context">
+                                
+                                <div class="tab-pane fade show active" id="pane-t1">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t1">Uma Maheshwara Vittalagundi</h3>
+                                    <div id="slider-t1" class="carousel slide temple-mini-slider mb-3" data-bs-ride="carousel">
+                                        <div class="carousel-inner">
+                                            <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Temple Frame A"></div>
+                                            <div class="carousel-item"><img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Temple Frame B"></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-secondary" id="t-desc-t1" style="line-height:1.7;">Situated in the scenic valley of Vittalagundi, this historic temple dedicated to Lord Shiva and Goddess Uma stands as a major center of meditation, prayer, and community connection.</p>
+                                    
+                                    <div class="row align-items-center">
+                                        <div class="col-md-5 mb-3 mb-md-0">
+                                            <img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm w-100" style="height:250px; object-fit:cover;" alt="Temple Frame B">
+                                        </div>
+                                        <div class="col-md-7">
+                                            <p class="text-secondary mb-0" id="t-desc-t1-sub1" style="line-height:1.7;">Situated in the scenic valley of Vittalagundi, this historic temple dedicated to Lord Shiva and Goddess Uma stands as a major center of meditation, prayer, and community connection.</p>
+                                        </div>
+                                        
+                                        <div class="col-md-5 mb-3 mb-md-0">
+                                            <p class="text-secondary mb-0" id="t-desc-t1-sub2" style="line-height:1.7;">Situated in the scenic valley of Vittalagundi, this historic temple dedicated to Lord Shiva and Goddess Uma stands as a major center of meditation, prayer, and community connection.</p>
+                                        </div>
+                                        <div class="col-md-7">
+                                            <img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm w-100" style="height:250px; object-fit:cover;" alt="Temple Frame B">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t2">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t2">Lakshminarayana Melumata</h3>
+                                    <div id="slider-t2" class="carousel slide temple-mini-slider mb-3" data-bs-ride="carousel">
+                                        <div class="carousel-inner">
+                                            <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Temple Frame C"></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-secondary" id="t-desc-t2" style="line-height:1.7;">Located on the elevated ridges of Melumata, this temple honors Lord Lakshminarayana. It preserves centuries-old traditional rituals and hosts grand community assemblies during seasonal festivals.</p>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t3">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t3">Venugopala Krishna Kelamata</h3>
+                                    <div id="slider-t3" class="carousel slide temple-mini-slider mb-3" data-bs-ride="carousel">
+                                        <div class="carousel-inner">
+                                            <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Temple Frame D"></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-secondary" id="t-desc-t3" style="line-height:1.7;">The serene Kelamata sanctuary houses the divine shrine of Lord Venugopala Krishna, filling the atmosphere with peaceful devotional music and continuous spiritual energy.</p>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t4">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t4">Kodamanitthaya Daivasthana Melumata</h3>
+                                    <p class="text-secondary" id="t-desc-t4" style="line-height:1.7;">An ancient shrine dedicated to the protective deity Kodamanitthaya on the Melumata ridge. It serves as a spiritual anchor for the village's historic lineage and seasonal cultural rituals.</p>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t5">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t5">Sathya Devathe Kelamata</h3>
+                                    <p class="text-secondary" id="t-desc-t5" style="line-height:1.7;">A sacred space in Kelamata dedicated to the worship of Sathya Devathe, symbolizing truth and justice. The shrine plays an integral role in the cultural lifecycle of Kabbinale's families.</p>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t6">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t6">Kaalaraahvu Kshetra</h3>
+                                    <p class="text-secondary" id="t-desc-t6" style="line-height:1.7;">The sacred grove dedicated to Kaalaraahvu, preserving the historical practices of nature-aligned worship within the dense forests of Kabbinale.</p>
+                                </div>
+
+                                <div class="tab-pane fade" id="pane-t7">
+                                    <h3 class="fw-bold text-success mb-3" id="t-title-t7">Shree Kshethra Durga</h3>
+                                    <div id="slider-t7" class="carousel slide temple-mini-slider mb-3" data-bs-ride="carousel">
+                                        <div class="carousel-inner">
+                                            <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=800&q=80" class="d-block w-100" alt="Shree Kshethra Durga"></div>
+                                        </div>
+                                    </div>
+                                    <p class="text-secondary" id="t-desc-t7" style="line-height:1.7;">A revered sacred shrine dedicated to Goddess Durga in Kabbinale, radiating divine feminine strength, spiritual protection, and cultural devotion for devotees across the region.</p>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub-TAB#3: History -->
+                <div class="tab-pane fade" id="subpane-history" role="tabpanel" aria-labelledby="subtab-history-btn">
+                    <div class="bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-7">
+                                <span class="badge bg-success mb-2 px-3 py-2" id="lbl-hist-badge">Ancestral Chronicles</span>
+                                <h3 class="fw-bold text-success mb-3" id="lbl-hist-title">Historical Lineage of Kabbinale</h3>
+                                <p class="text-secondary mb-3" id="lbl-hist-p1" style="line-height: 1.8;">
+                                    Kabbinale carries centuries of documented and oral heritage rooted in the ancient Tulunadu and Malenadu trade corridors connecting coastal Udupi with the Western Ghats plateau.
+                                </p>
+                                <p class="text-secondary mb-3" id="lbl-hist-p2" style="line-height: 1.8;">
+                                    Historically governed through traditional village assemblies (Gramasabhas) centered around Melumata, Kelamata, and Vittalagundi, the settlement preserved ancient temple inscriptions, sacred groves (Naga Banas), and Daivaradhane traditions across generations.
+                                </p>
+                                <ul class="list-group list-group-flush small mt-3">
+                                    <li class="list-group-item px-0"><i class="fa-solid fa-circle-check text-success me-2"></i><span id="lbl-hist-li1">Ancient stone shrines and traditional laterite architecture preserved across centuries.</span></li>
+                                    <li class="list-group-item px-0"><i class="fa-solid fa-circle-check text-success me-2"></i><span id="lbl-hist-li2">Historic forest pathways linking Hebri foothills to Agumbe and Kudremukh ranges.</span></li>
+                                    <li class="list-group-item px-0"><i class="fa-solid fa-circle-check text-success me-2"></i><span id="lbl-hist-li3">Vibrant oral folklore, Yakshagana traditions, and annual Nemotsava heritage.</span></li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-5">
+                                <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm w-100" style="height: 320px; object-fit: cover;" alt="Kabbinale Heritage">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub-TAB#4: Agriculture -->
+                <div class="tab-pane fade" id="subpane-agriculture" role="tabpanel" aria-labelledby="subtab-agriculture-btn">
+                    <div class="bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-5">
+                                <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm w-100" style="height: 320px; object-fit: cover;" alt="Kabbinale Agriculture">
+                            </div>
+                            <div class="col-lg-7">
+                                <span class="badge bg-success mb-2 px-3 py-2" id="lbl-agri-badge">Sustainable Malenadu Farming</span>
+                                <h3 class="fw-bold text-success mb-3" id="lbl-agri-title">Agrarian &amp; Plantation Ecosystem</h3>
+                                <p class="text-secondary mb-3" id="lbl-agri-p1" style="line-height: 1.8;">
+                                    Agriculture forms the lifeblood of Kabbinale. Blessed with abundant monsoon rainfall and fertile forest loam, local farmers cultivate multi-tiered agroforestry plantations that sustain biodiversity while yielding high-value crops.
+                                </p>
+                                <div class="row g-3 mt-2">
+                                    <div class="col-md-6">
+                                        <div class="p-3 bg-light rounded border h-100">
+                                            <h6 class="fw-bold text-success mb-1" id="lbl-agri-c1-t"><i class="fa-solid fa-seedling me-2"></i>Areca Nut &amp; Coconut</h6>
+                                            <p class="text-muted small mb-0" id="lbl-agri-c1-d">Lush valley orchards irrigated by natural perennial hill streams and traditional water harvesting.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="p-3 bg-light rounded border h-100">
+                                            <h6 class="fw-bold text-success mb-1" id="lbl-agri-c2-t"><i class="fa-solid fa-pepper-hot me-2"></i>Black Pepper, Cardamom &amp; Cocoa</h6>
+                                            <p class="text-muted small mb-0" id="lbl-agri-c2-d">Shade-grown organic spices intercropped harmoniously beneath towering canopy trees.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="p-3 bg-light rounded border h-100">
+                                            <h6 class="fw-bold text-success mb-1" id="lbl-agri-c3-t"><i class="fa-solid fa-wheat-awn me-2"></i>Traditional Paddy &amp; Cashew</h6>
+                                            <p class="text-muted small mb-0" id="lbl-agri-c3-d">Indigenous red rice varieties and hillside cashew groves maintained with organic composting.</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="p-3 bg-light rounded border h-100">
+                                            <h6 class="fw-bold text-success mb-1" id="lbl-agri-c4-t"><i class="fa-solid fa-apple-whole me-2"></i>Wild Forest Fruits &amp; Honey</h6>
+                                            <p class="text-muted small mb-0" id="lbl-agri-c4-d">Jackfruit, wild mango (Appe Midi), kokum, and pure forest apiculture.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sub-TAB#5: Ayurvedic -->
+                <div class="tab-pane fade" id="subpane-ayurvedic" role="tabpanel" aria-labelledby="subtab-ayurvedic-btn">
+                    <div class="bg-white p-4 p-md-5 rounded shadow-sm border">
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-7">
+                                <span class="badge bg-success mb-2 px-3 py-2" id="lbl-ayur-badge">Western Ghats Medicinal Flora</span>
+                                <h3 class="fw-bold text-success mb-3" id="lbl-ayur-title">Ayurvedic Botanical Heritage</h3>
+                                <p class="text-secondary mb-3" id="lbl-ayur-p1" style="line-height: 1.8;">
+                                    Positioned within one of the world's richest biodiversity hotspots, Kabbinale's dense rainforests harbor hundreds of rare medicinal herbs, roots, barks, and therapeutic climbers documented in classical Ayurveda and traditional folk medicine (Nati Vaidya).
+                                </p>
+                                <p class="text-secondary mb-3" id="lbl-ayur-p2" style="line-height: 1.8;">
+                                    Local elders and botanical conservationists actively safeguard endemic medicinal species—including Ashwagandha, Shatavari, Brahmi, Guduchi, Saraca asoca, and wild turmeric—while promoting sustainable seed exchange and herbal home gardens.
+                                </p>
+                                <div class="alert alert-success border-0 mb-0 small" id="lbl-ayur-note">
+                                    <i class="fa-solid fa-mortar-pestle me-2"></i><strong>Conservation Mission:</strong> Kabbinale Eco-Portal documents indigenous flora strictly for educational awareness and ecological preservation.
+                                </div>
+                            </div>
+                            <div class="col-lg-5">
+                                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded shadow-sm w-100" style="height: 320px; object-fit: cover;" alt="Kabbinale Ayurvedic Flora">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-events" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-events-header">Community Festive Gatherings</h2>
+                <p class="text-muted" id="lbl-events-subheader">Stay updated on festivals and dynamic events across the temples and cultural institutions of Kabbinale.</p>
+            </div>
+
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+                <button class="btn btn-success filter-node-action active-filter" data-filter-scope="all" id="btn-f-all">Collective Events View</button>
+                <button class="btn btn-outline-success filter-node-action" data-filter-scope="t1" id="btn-f-t1">Uma Maheshwara</button>
+                <button class="btn btn-outline-success filter-node-action" data-filter-scope="t2" id="btn-f-t2">Lakshminarayana</button>
+                <button class="btn btn-outline-success filter-node-action" data-filter-scope="t3" id="btn-f-t3">Venugopala Krishna</button>
+                <button class="btn btn-outline-success filter-node-action" data-filter-scope="t7" id="btn-f-t7">Shree Kshethra Durga</button>
+                <button class="btn btn-outline-success filter-node-action" data-filter-scope="village" id="btn-f-village">Village General</button>
+            </div>
+
+            <div class="row g-4" id="events-grid-engine">
+			
+			 <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="t1">
+                    <div class="card h-100 nature-card border-start border-success border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-success">ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್</span>
+                                <small class="text-muted fw-bold">ಬಾಯರಬೆಟ್ಟು</small>
+                            </div>
+                            <h5 class="fw-bold card-title">ಪ್ರದೋಷ ಆರಾಧನೆ</h5>
+                            <p class="text-secondary card-text small">ಆತ್ಮೀಯ ಸಮಾಜ ಬಾಂಧವರೇ🙏 ನಮ್ಮ ಸಂಘದ ವತಿಯಿಂದ ನಡೆಯುವ ಪ್ರದೋಷ ಆರಾಧನೆ ಕಾರ್ಯಕ್ರಮ  28/05/2026ನೆ ಗುರುವಾರ ಸಂಜೆ 6 ಗಂಟೆಗೆ ಸರಿಯಾಗಿ ನಮ್ಮ ಸಂಘದ ಗೌರವಾಧ್ಯಕ್ಷರಾದ ಬಾಯರಬೆಟ್ಟು ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್ ಇವರ ಮನೆಯಲ್ಲಿ ನಡೆಯಲಿದೆ. ಎಲ್ಲರೂ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ ಕಾರ್ಯಕ್ರಮವನ್ನು ಯಶಸ್ವಿಗೊಳಿಸಬೇಕಾಗಿ ವಿನಂತಿ🙏.</p>
+                            <hr class="text-muted">
+                            <span class="text-success small fw-bold"><i class="fa-regular fa-clock me-1"></i><span>ಪ್ರದೋಷ ಆರಾಧನೆ ಕಾರ್ಯಕ್ರಮ  28/05/2026ನೆ ಗುರುವಾರ ಸಂಜೆ 6 ಗಂಟೆಗೆ</span></span>
+							 <button type="button" class="btn btn-warning fw-bold px-4 ww-details-popup-btn" id="ww-card1-btn" data-ww-index="0" data-gal-index="0" data-img="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" data-name="Dr. Anindita Hegde Lakshmi" data-cat="Well-Wisher & Ecology Patron" data-desc="Providing continuous organic agricultural equipment advisory & medical camp aids while supporting pristine Western Ghats valley conservation.">Details</button>
+                        </div>
+                    </div>
+                </div>
+				
+				
+                <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="t1">
+                    <div class="card h-100 nature-card border-start border-success border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-success" id="evt-badge-1">Uma Maheshwara</span>
+                                <small class="text-muted fw-bold" id="evt-loc-1">Vittalagundi</small>
+                            </div>
+                            <h5 class="fw-bold card-title card-evt-title-1" id="evt-title-1">Maha Rathotsava (Chariot Fest)</h5>
+                            <p class="text-secondary card-text small card-evt-desc-1" id="evt-desc-1">Experience the grand annual festival featuring elaborate temple chariot processions, traditional music performances, and community banquets.</p>
+                            <hr class="text-muted">
+                            <span class="text-success small fw-bold"><i class="fa-regular fa-clock me-1"></i><span class="card-evt-time-1" id="evt-time-1">Phalguna Masa (Annual Calendar)</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="t2">
+                    <div class="card h-100 nature-card border-start border-primary border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary" id="evt-badge-2">Lakshminarayana</span>
+                                <small class="text-muted fw-bold" id="evt-loc-2">Melumata</small>
+                            </div>
+                            <h5 class="fw-bold card-title card-evt-title-2" id="evt-title-2">Shravana Deepotsava</h5>
+                            <p class="text-secondary card-text small card-evt-desc-2" id="evt-desc-2">A spectacular evening celebration where thousands of traditional clay oil lamps are lit across the Melumata ridges, casting a beautiful glow over the valley.</p>
+                            <hr class="text-muted">
+                            <span class="text-primary small fw-bold"><i class="fa-regular fa-clock me-1"></i><span class="card-evt-time-2" id="evt-time-2">Shravana Month (Monsoon Dusk)</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="t3">
+                    <div class="card h-100 nature-card border-start border-warning border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark" id="evt-badge-3">Venugopala Krishna</span>
+                                <small class="text-muted fw-bold" id="evt-loc-3">Kelamata</small>
+                            </div>
+                            <h5 class="fw-bold card-title card-evt-title-3" id="evt-title-3" style="color: #2b1d15;">Sri Krishna Janmashtami</h5>
+                            <p class="text-secondary card-text small card-evt-desc-3" id="evt-desc-3">Devotional singing marathons, classical flute recitals, and traditional clay-pot breaking events (Mosaru Kudike) organized by the village youth.</p>
+                            <hr class="text-muted">
+                            <span class="text-dark small fw-bold"><i class="fa-regular fa-clock me-1"></i><span class="card-evt-time-3" id="evt-time-3">Bhadrapada Celebration</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="t7">
+                    <div class="card h-100 nature-card border-start border-info border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-info text-dark" id="evt-badge-5">Shree Kshethra Durga</span>
+                                <small class="text-muted fw-bold" id="evt-loc-5">Kabbinale</small>
+                            </div>
+                            <h5 class="fw-bold card-title card-evt-title-5" id="evt-title-5">Navaratri & Durga Pooja Mahotsava</h5>
+                            <p class="text-secondary card-text small card-evt-desc-5" id="evt-desc-5">Sacred annual festivities featuring special Chandika Homa, floral alankara, devotional bhajans, and community anna santharpane at Shree Kshethra Durga.</p>
+                            <hr class="text-muted">
+                            <span class="text-info text-dark small fw-bold"><i class="fa-regular fa-clock me-1"></i><span class="card-evt-time-5" id="evt-time-5">Ashwayuja Masa (Annual Calendar)</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 targeted-event-card" data-origin="village">
+                    <div class="card h-100 nature-card border-start border-danger border-4">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-danger" id="evt-badge-4">Village General</span>
+                                <small class="text-muted fw-bold" id="evt-loc-4">Community Wide</small>
+                            </div>
+                            <h5 class="fw-bold card-title card-evt-title-4" id="evt-title-4">Ayurvedic Botany & Seed Exchange</h5>
+                            <p class="text-secondary card-text small card-evt-desc-4" id="evt-desc-4">An annual gathering centered around local ecology, where elder residents share and distribute rare forest fruits and medicinal plant saplings.</p>
+                            <hr class="text-muted">
+                            <span class="text-danger small fw-bold"><i class="fa-regular fa-clock me-1"></i><span class="card-evt-time-4" id="evt-time-4">Pre-Monsoon Season</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-news" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-news-header">Kabbinale Journal & Live Chronicles</h2>
+                <p class="text-muted" id="lbl-news-subheader">Stay localized with brief insights, institutional announcements, and recent analytical journals directly from the village ecosystem.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center" id="news-cards-injector-deck"></div>
+        </section>
+
+        <div class="modal fade" id="newsReaderPopupWindow" tabindex="-1" aria-hidden="true" style="backdrop-filter: blur(4px);">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 14px; overflow:hidden;">
+                    <div class="position-relative">
+                        <img id="popup-large-image" src="" alt="News Detailed View" class="w-100" style="height: 380px; object-fit: cover;">
+                        <button type="button" class="btn-close position-absolute top-0 end-0 m-3 bg-white p-2 rounded-circle" data-bs-dismiss="modal" aria-label="Close" style="box-shadow: 0 2px 10px rgba(0,0,0,0.3);"></button>
+                    </div>
+                    <div class="modal-body p-4 bg-white">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-success" id="popup-category-label">Category</span>
+                            <small class="text-muted" id="popup-publish-date"><i class="fa-regular fa-calendar me-1"></i> Date</small>
+                        </div>
+                        <h4 class="fw-bold text-dark border-bottom pb-3 mb-3" id="popup-brief-desc" style="line-height: 1.5;"></h4>
+                        <div class="text-secondary" id="popup-detailed-desc" style="line-height: 1.8; font-size: 1.05rem; text-align: justify;"></div>
+                    </div>
+                    <div class="modal-footer bg-light border-top d-flex justify-content-end p-3">
+                        <button type="button" class="btn btn-secondary px-4 fw-semibold" data-bs-dismiss="modal" id="popup-close-trigger-btn">Close Reader</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+		
+		<!-- REQUIREMENTS#20261130P1321.2 - Limelight Section with full i18n support -->
+        <section id="view-limelight" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-limelight-header">Village Limelight</h2>
+                <p class="text-muted" id="lbl-limelight-subheader">Celebrating exceptional tourist locations, individual breakthroughs, and outstanding heritage achievements.</p>
+            </div>
+            <div class="row g-4" id="limelight-grid-engine">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 nature-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=600&q=80" class="limelight-thumb" alt="Thumb">
+                            <span class="news-category-badge" id="lime-cat-0">Tourist Spots</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="fw-bold text-success" id="lime-title-0">Vittalagundi Cascade Hidden Falls</h5>
+                            <p class="text-muted small mb-2" id="lime-meta-0"><strong>Belongs to:</strong> Village Nature Reserve | <strong>Published:</strong> 2026-05-20</p>
+                            <p class="text-secondary small flex-grow-1" id="lime-desc-0">A breathtaking wilderness water stream nestled perfectly within ancient rocks near the foothill parameters.</p>
+                            <a href="#" class="text-success fw-bold text-decoration-none small btn-limelight-popup" data-index="0" id="lime-more-0">Show more <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 nature-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" class="limelight-thumb" alt="Thumb">
+                            <span class="news-category-badge" id="lime-cat-1">Person Achievements</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="fw-bold text-success" id="lime-title-1">Shri K. Ramachandra Bhat Award</h5>
+                            <p class="text-muted small mb-2" id="lime-meta-1"><strong>Belongs to:</strong> Kelamata Academy | <strong>Published:</strong> 2026-05-15</p>
+                            <p class="text-secondary small flex-grow-1" id="lime-desc-1">Honored for an outstanding lifetime contribution protecting native Ayurvedic organic documentation logs across decades.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal fade" id="limelightDetailedPopupWindow" tabindex="-1" aria-hidden="true" style="backdrop-filter: blur(4px);">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 14px; overflow:hidden;">
+                    <div class="position-relative">
+                        <img id="limelight-popup-large-image" src="" alt="Limelight Large View" class="w-100" style="height: 380px; object-fit: cover;">
+                        <button type="button" class="btn-close position-absolute top-0 end-0 m-3 bg-white p-2 rounded-circle" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4 bg-white">
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="badge bg-success" id="limelight-popup-category">Category</span>
+                            <small class="text-muted" id="limelight-popup-date"></small>
+                        </div>
+                        <h5 class="fw-bold text-dark mb-3" id="limelight-popup-brief" style="line-height: 1.5;"></h5>
+                        <div class="text-secondary" id="limelight-popup-detailed" style="line-height: 1.8; text-align: justify;"></div>
+                    </div>
+                    <div class="modal-footer bg-light border-top p-3">
+                        <button type="button" class="btn btn-secondary px-4 fw-semibold" data-bs-dismiss="modal" id="limelight-popup-close-btn">Close Window</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REQUIREMENTS#20261130P1321.2 - Community Hub Section with full i18n support -->
+        <section id="view-community" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-community-header">Community Hub</h2>
+                <p class="text-muted" id="lbl-community-subheader">Exploring cultural heritage, native lifestyles, and community development priorities.</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <div class="nav flex-column nav-pills subtab-navigation p-2 bg-white rounded shadow-sm" id="community-sub-navigation" role="tablist">
+                        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#pane-comm1" type="button" id="comm-tab-1"><i class="fa-solid fa-users-viewfinder me-2"></i>Mooladhara Tribe Legacy</button>
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pane-comm2" type="button" id="comm-tab-2"><i class="fa-solid fa-wheat-awn me-2"></i>Malenadu Farmers Collective</button>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="tab-content bg-white p-4 rounded shadow-sm border" id="community-panes-context">
+                        <div class="tab-pane fade show active" id="pane-comm1">
+                            <h4 class="fw-bold text-success mb-3" id="comm1-title">Mooladhara Tribe Heritage</h4>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="border-bottom pb-3">
+                                    <p class="fw-bold text-dark mb-1" id="comm1-post1-title">Traditional Bamboo Art and Eco-Craft preservation styles</p>
+                                    <p class="text-secondary mb-2" id="comm1-post1-desc">Detailed description exploring the generation-led knowledge system focused heavily around crafting premium utility equipment cleanly using local forest wild bamboo shoots.</p>
+                                    <div class="row g-2 mb-2">
+                                        <div class="col-md-6"><img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded" alt="Art A"></div>
+                                        <div class="col-md-6"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded" alt="Art B"></div>
+                                    </div>
+                                    <small class="text-muted d-block" id="comm1-post1-time"><i class="fa-regular fa-clock me-1"></i>Posted Date: 2026-05-28 | Time: 10:30 AM</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="pane-comm2">
+                            <h4 class="fw-bold text-success mb-3" id="comm2-title">Malenadu Farmers Collective</h4>
+                            <div class="d-flex flex-column gap-4">
+                                <div class="border-bottom pb-3">
+                                    <p class="fw-bold text-dark mb-1" id="comm2-post1-title">Organic Cardamom Cultivation Facing Eco Challenges</p>
+                                    <p class="text-secondary mb-2" id="comm2-post1-desc">Comprehensive analysis addressing changing rainfall distributions across hill ranges affecting organic farming outputs.</p>
+                                    <div class="row g-2 mb-2">
+                                        <div class="col-md-6"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded" alt="Farm A"></div>
+                                    </div>
+                                    <small class="text-muted d-block" id="comm2-post1-time"><i class="fa-regular fa-clock me-1"></i>Posted Date: 2026-05-27 | Time: 04:15 PM</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIREMENTS#20261130P1321.2 - Well-Wishers Section with full i18n support -->
+		<section id="view-wellwishers" class="app-view-section px-0 py-0">
+            <div class="container-fluid px-0 mb-5">
+                <div id="wellwisherCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4500">
+                    
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#wellwisherCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#wellwisherCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#wellwisherCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        
+                        <div class="carousel-item active wellwisher-sliding-frame">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1600&q=80" alt="Sponsor Banner">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-4 border border-secondary border-opacity-20 shadow">
+                                <h4 class="fw-bold text-warning mb-2" id="ww-slide1-title"><i class="fa-solid fa-earth-americas me-2"></i>Global Diaspora Merchant Alliance</h4>
+                                <p class="mb-0" id="ww-slide1-desc">Wishing Kabbinale grand prosperity. Contact us globally via support channels.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item wellwisher-sliding-frame">
+                            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80" alt="Western Ghats Supporters Eco Frame">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-4 border border-secondary border-opacity-20 shadow">
+                                <h4 class="fw-bold text-warning mb-2" id="ww-slide2-title"><i class="fa-solid fa-seedling me-2"></i>Western Ghats Heritage Conservationists</h4>
+                                <p class="mb-0" id="ww-slide2-desc">Proud to back the environmental preservation and traditional heritage safekeeping initiatives of Kabbinale.</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item wellwisher-sliding-frame">
+                            <img src="https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=1600&q=80" alt="Cultural Devotees Council Frame">
+                            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-4 border border-secondary border-opacity-20 shadow">
+                                <h4 class="fw-bold text-warning mb-2" id="ww-slide3-title"><i class="fa-solid fa-gopuram me-2"></i>Divine Collective Forums &amp; Benefactors</h4>
+                                <p class="mb-0" id="ww-slide3-desc">May the divine entities and ancestral shrines continually protect, guide, and bless the pristine village community.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#wellwisherCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#wellwisherCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+
+                </div>
+				
+				
+            </div>
+			 <div class="container pb-5">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold text-success" id="lbl-ww-header">Our Well-Wishers Portfolio</h2>
+                    <p class="text-muted" id="lbl-ww-subheader">Direct industry profiles and individual sponsors advocating for rural growth frameworks.</p>
+                </div>
+                <div class="d-flex flex-column gap-4">
+                    <div class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay d-flex align-items-center">
+                            <div class="sponsor-forehead-content d-flex align-items-center w-100 justify-content-between flex-wrap gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="sponsor-avatar-frame">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Profile">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold text-white mb-1" id="ww-card1-name">Dr. Anindita Hegde Lakshmi</h4>
+                                        <p class="mb-0 text-white-50 small" id="ww-card1-desc">Providing continuous organic agricultural equipment advisory & medical camp aids.</p>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-warning fw-bold px-4 ww-details-popup-btn" id="ww-card1-btn" data-ww-index="0" data-gal-index="0" data-img="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" data-name="Dr. Anindita Hegde Lakshmi" data-cat="Well-Wisher & Ecology Patron" data-desc="Providing continuous organic agricultural equipment advisory & medical camp aids while supporting pristine Western Ghats valley conservation.">Details</button>
+                            </div>
+                        </div>
+                    </div>
+					
+                    <div class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay d-flex align-items-center">
+                            <div class="sponsor-forehead-content d-flex align-items-center w-100 justify-content-between flex-wrap gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="sponsor-avatar-frame">
+                                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=200&q=80" alt="Profile">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold text-white mb-1" id="ww-card2-name">Dr. Anindita Hegde Lakshmi</h4>
+                                        <p class="mb-0 text-white-50 small" id="ww-card2-desc">Providing continuous organic agricultural equipment advisory & medical camp aids.</p>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-warning fw-bold px-4 ww-details-popup-btn" id="ww-card2-btn" data-ww-index="1" data-gal-index="1" data-img="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=80" data-name="Dr. Anindita Hegde Lakshmi" data-cat="Well-Wisher & Ecology Patron" data-desc="Supporting sustainable community initiatives, rural healthcare outreach, and ecological documentation across Kabbinale foothills.">Details</button>
+                            </div>
+                        </div>
+                    </div>
+					
+					 <div class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay d-flex align-items-center">
+                            <div class="sponsor-forehead-content d-flex align-items-center w-100 justify-content-between">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="sponsor-avatar-frame">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Profile">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold text-white mb-1" id="ww-card1-name">Dr. Anindita Hegde Lakshmi</h4>
+                                        <p class="mb-0 text-white-50 small" id="ww-card1-desc">Providing continuous organic agricultural equipment advisory & medical camp aids.</p>
+                                    </div>
+                                </div>
+                                <a href="https://example.com/hegde-portal" target="_blank" class="btn btn-warning fw-bold px-4" id="ww-card1-btn">Visit Portal</a>
+                            </div>
+                        </div>
+                    </div>
+					
+					 <div class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay d-flex align-items-center">
+                            <div class="sponsor-forehead-content d-flex align-items-center w-100 justify-content-between">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="sponsor-avatar-frame">
+                                        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=200&q=80" alt="Profile">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold text-white mb-1" id="ww-card2-name">Dr. Anindita Hegde Lakshmi</h4>
+                                        <p class="mb-0 text-white-50 small" id="ww-card2-desc">Providing continuous organic agricultural equipment advisory & medical camp aids.</p>
+                                    </div>
+                                </div>
+                                <a href="https://example.com/hegde-portal" target="_blank" class="btn btn-warning fw-bold px-4" id="ww-card2-btn">Visit Portal</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- REQUIREMENTS#20261201P1851.2: Additional Well-Wisher Div with sponsor-row-overlay d-flex align-items-center & Details popup -->
+                    <div class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay d-flex align-items-center">
+                            <div class="sponsor-forehead-content d-flex align-items-center w-100 justify-content-between flex-wrap gap-3">
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="sponsor-avatar-frame">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80" alt="Profile">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold text-white mb-1" id="ww-card3-name">Shri. Vishwanath Shetty &amp; Associates</h4>
+                                        <p class="mb-0 text-white-50 small" id="ww-card3-desc">Supporting village school digital literacy, temple festival hospitality, and youth sports initiatives.</p>
+                                    </div>
+                                </div>
+                                <button type="button" class="btn btn-warning fw-bold px-4 ww-details-popup-btn" id="ww-card3-btn" data-ww-index="2" data-gal-index="0" data-img="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" data-name="Shri. Vishwanath Shetty & Associates" data-cat="Community Well-Wisher" data-desc="Supporting village school digital literacy, temple festival hospitality, and youth sports initiatives across Kabbinale.">Details</button>
+                            </div>
+                        </div>
+                    </div>
+					
+					<div class="sponsor-premium-row">
+				<div class="mt-5 p-4 bg-success text-white rounded text-center shadow-sm">
+					<h4 class="fw-bold mb-2" id="ww-patron-title">Want to support the digital preservation of Kabbinale?</h4>
+					<p class="mb-3 small opacity-90" id="ww-patron-desc">Contributions directly cover domain renewals, cloud image hosting costs, and localization updates.</p>
+					<button class="btn btn-warning fw-bold px-4" data-bs-toggle="modal" data-bs-target="#becomePatronModal" id="ww-patron-btn">Become a Patron</button>
+				</div>
+				</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REQUIREMENTS#20261130P1321.2 - Gallery Section with full i18n support -->
+        <section id="view-gallery" class="app-view-section px-0 py-0">
+            <div class="container-fluid px-0 mb-5">
+                <div id="galleryTopCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3500">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active gallery-sliding-frame">
+                            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80" alt="Gallery Slide">
+                        </div>
+                        <div class="carousel-item gallery-sliding-frame">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80" alt="Gallery Slide">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container pb-5">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold text-success" id="lbl-gallery-header">Village Photo Gallery Landscape</h2>
+                    <p class="text-muted" id="lbl-gallery-subheader">Random snapshot frames showing pure nature preservation matrices contextually.</p>
+                </div>
+                <div class="row g-4" id="gallery-grid-engine">
+                   
+				   <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 nature-card gallery-clickable-node" data-gal-index="0" data-img="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80" data-name="Pristine Valley Mist Grid" data-cat="Ecology" data-desc="A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80" class="card-img-top limelight-thumb" alt="Thumb">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2" id="gal-cat-0">Ecology</span>
+                                <h5 class="fw-bold text-dark mb-1" id="gal-name-0">Pristine Valley Mist Grid</h5>
+                                <p class="text-muted small mb-0" id="gal-desc-0">A high resolution view showcasing deep cloud layers moving beautifully.</p>
+                            </div>
+                        </div>
+                    </div>
+					<div class="col-md-6 col-lg-4">
+					      <div class="card h-100 nature-card gallery-clickable-node" data-gal-index="1" data-img="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=80" data-name="Pristine Valley Mist Grid" data-cat="Ecology" data-desc="A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.">
+                            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80" class="card-img-top limelight-thumb" alt="Thumb">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2" id="gal-cat-1">Ecology</span>
+                                <h5 class="fw-bold text-dark mb-1" id="gal-name-1">Pristine Valley Mist Grid</h5>
+                                <p class="text-muted small mb-0" id="gal-desc-1">A high resolution view showcasing deep cloud layers moving beautifully.</p>
+                            </div>
+                        </div>
+                </div>
+				
+			
+            </div>
+        </section>
+
+        <div class="modal fade" id="photoShowerPopupWindow" tabindex="-1" aria-hidden="true" style="backdrop-filter: blur(4px);">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 14px; overflow:hidden;">
+                    <div class="position-relative">
+                        <img id="shower-large-image" src="" alt="Large View" class="w-100" style="height: 450px; object-fit: cover;">
+                        <button type="button" class="btn-close position-absolute top-0 end-0 m-3 bg-white p-2 rounded-circle" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4 bg-white text-center">
+                        <span class="badge bg-success mb-2" id="shower-category">Category</span>
+                        <h4 class="fw-bold text-dark mb-3" id="shower-name"></h4>
+                        <p class="text-secondary mb-0" id="shower-description" style="line-height: 1.7;"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section id="view-contact" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-contact-header">Contact & Support Details</h2>
+                <p class="text-muted" id="lbl-contact-subheader">Get in touch directly with the managing authorities of each temple and administrative sector.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white rounded shadow-sm border h-100">
+                        <h4 class="text-success fw-bold mb-3"><i class="fa-solid fa-map-location-dot me-2"></i><span id="lbl-contact-g1-title">General Information</span></h4>
+                        <p class="text-muted small" id="lbl-contact-g1-p">For general village inquiries, research questions, or documentation access regarding Kabbinale, contact the central desk.</p>
+                        <hr>
+                        <p><strong id="lbl-contact-email-tag"><i class="fa-solid fa-envelope text-success me-2"></i> Email:</strong> contact@kabbinale.com</p>
+												
+						<p><strong id="lbl-contact-phone-tag"><i class="fa-solid fa-phone me-2 text-success text-success me-2"></i> Mobile:</strong> 876 260 5759</p>
+						
+                        <p><strong id="lbl-contact-loc-tag"><i class="fa-solid fa-location-dot text-success me-2"></i> Location:</strong> <span id="lbl-contact-loc-val">Kabbinale Village, Hebri Taluk, Udupi District, Karnataka - 576112</span></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="p-4 bg-white rounded shadow-sm border h-100">
+                        <h4 class="text-success fw-bold mb-3"><i class="fa-solid fa-gopuram me-2"></i><span id="lbl-contact-g2-title">Specific Temple Committees</span></h4>
+                        <div class="list-group list-group-flush small">
+                            <div>
+                                <h6 class="fw-bold mb-1" id="c-t1">Uma Maheshwara (Vittalagundi):</h6>
+                                <p class="text-secondary small mb-0"><i class="fa-solid fa-phone me-2 text-success"></i>+91 00000 99999 | ttt-sample@kabbinale.com</p>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1" id="c-t2">Lakshminarayana (Melumata):</h6>
+                                <p class="text-secondary small mb-0"><i class="fa-solid fa-phone me-2 text-success"></i>+91 00000 99999 | ttt-sample@kabbinale.com</p>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1" id="c-t3">Venugopala Krishna (Kelamata):</h6>
+                                <p class="text-secondary small mb-0"><i class="fa-solid fa-phone me-2 text-success"></i>+91 00000 99999 | ttt-sample@kabbinale.com</p>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1" id="c-t7">Shree Kshethra Durga:</h6>
+                                <p class="text-secondary small mb-0"><i class="fa-solid fa-phone me-2 text-success"></i>+91 00000 99999 | ttt-sample@kabbinale.com</p>
+                            </div>
+                            <div>
+                                <h6 class="fw-bold mb-1" id="c-t4">Daivasthana & Tribal Heritage Board:</h6>
+                                <p class="text-secondary small mb-0"><i class="fa-solid fa-phone me-2 text-success"></i>+91 00000 99999 | ttt-sample@kabbinale.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-sponsors" class="app-view-section container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-success display-6" id="lbl-sponsors-header">Web Portal Maintenance Patrons</h2>
+                <p class="text-muted" id="lbl-sponsors-subheader">A special thank you to the voluntary sponsors who fund the operational hosting and maintenance of this digital space.</p>
+            </div>
+
+            <div class="row">
+                <div class="col-12">
+                    
+                    <a href="https://www.hegdegroup-placeholder.org" target="_blank" rel="noopener noreferrer" class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay">
+                            <div class="sponsor-forehead-content d-flex flex-column flex-md-row align-items-center justify-content-between h-100">
+                                <div class="d-flex align-items-center flex-column flex-md-row text-center text-md-start mb-3 mb-md-0">
+                                    <div class="sponsor-avatar-frame me-md-4 mb-3 mb-md-0">
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Shri. Ramachandra Hegde">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold mb-1 text-warning" id="spon-name-1">Shri. Ramachandra Hegde & Family</h4>
+                                        <p class="text-light opacity-90 small mb-2" id="spon-loc-1">Bangalore / Kabbinale</p>
+                                        <p class="mb-0 text-white small italic opacity-75" id="spon-quote-1">"Wishing grand success to all historic temple development celebrations. Proud to support our ancestral legacy."</p>
+                                    </div>
+                                </div>
+                                <div class="text-md-end">
+                                    <span class="badge bg-warning text-dark px-4 py-2 fw-bold shadow" id="spon-badge-1"><i class="fa-solid fa-crown me-1"></i> Active Premium Sponsor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.melumatashrine-placeholder.net" target="_blank" rel="noopener noreferrer" class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay">
+                            <div class="sponsor-forehead-content d-flex flex-column flex-md-row align-items-center justify-content-between h-100">
+                                <div class="d-flex align-items-center flex-column flex-md-row text-center text-md-start mb-3 mb-md-0">
+                                    <div class="sponsor-avatar-frame me-md-4 mb-3 mb-md-0">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80" alt="Melumata Devotees Forum">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold mb-1 text-warning" id="spon-name-2">Melumata Devotees Collective Forum</h4>
+                                        <p class="text-light opacity-90 small mb-2" id="spon-loc-2">Regional Residents Group</p>
+                                        <p class="mb-0 text-white small italic opacity-75" id="spon-quote-2">Business Contact: info@melumatadevotees.org | Contact us to participate in quarterly heritage restoration drives.</p>
+                                    </div>
+                                </div>
+                                <div class="text-md-end">
+                                    <span class="badge bg-warning text-dark px-4 py-2 fw-bold shadow" id="spon-badge-2"><i class="fa-solid fa-users me-1"></i> Active Sponsor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="https://www.kabbinale-ecoclub-placeholder.com" target="_blank" rel="noopener noreferrer" class="sponsor-premium-row" style="background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1200&q=80');">
+                        <div class="sponsor-row-overlay">
+                            <div class="sponsor-forehead-content d-flex flex-column flex-md-row align-items-center justify-content-between h-100">
+                                <div class="d-flex align-items-center flex-column flex-md-row text-center text-md-start mb-3 mb-md-0">
+                                    <div class="sponsor-avatar-frame me-md-4 mb-3 mb-md-0">
+                                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80" alt="Eco-Club Patrons">
+                                    </div>
+                                    <div>
+                                        <h4 class="fw-bold mb-1 text-warning" id="spon-name-3">Kabbinale Nature & Eco-Club Patrons</h4>
+                                        <p class="text-light opacity-90 small mb-2" id="spon-loc-3">Udupi / Global Diaspora</p>
+                                        <p class="mb-0 text-white small italic opacity-75" id="spon-quote-3">Click here to browse our wild biodiversity records, herbal nursery catalog, and environmental tour schedules.</p>
+                                    </div>
+                                </div>
+                                <div class="text-md-end">
+                                    <span class="badge bg-warning text-dark px-4 py-2 fw-bold shadow" id="spon-badge-3"><i class="fa-solid fa-leaf me-1"></i> Active Sponsor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+			
+            <div class="mt-5 p-4 bg-success text-white rounded text-center shadow-sm">
+                <h4 class="fw-bold mb-2" id="spon-patron-title">Want to support the digital preservation of Kabbinale?</h4>
+                <p class="mb-3 small opacity-90" id="spon-patron-desc">Contributions directly cover domain renewals, cloud image hosting costs, and localization updates.</p>
+                <button class="btn btn-warning fw-bold px-4" data-bs-toggle="modal" data-bs-target="#becomePatronModal" id="spon-patron-btn">Become a Patron</button>
+            </div>
+        </section>
+
+        <div class="modal fade" id="becomePatronModal" tabindex="-1" aria-labelledby="becomePatronModalLabel" aria-hidden="true" style="backdrop-filter: blur(6px);">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content border-0 shadow-lg" style="border-radius: 16px; overflow: hidden;">
+                    <div class="modal-header text-white p-4 d-flex align-items-center justify-content-between" style="background: linear-gradient(135deg, var(--forest-deep) 0%, var(--leaf-vibrant) 100%); border-bottom: 3px solid var(--gold-luxury);">
+                        <div class="d-flex align-items-center">
+                            <i class="fa-solid fa-hands-praying text-warning fs-3 me-3"></i>
+                            <div>
+                                <h5 class="modal-title fw-bold" id="becomePatronModalLabel" style="letter-spacing: 0.5px;">Become a Sacred Heritage Patron</h5>
+                                <small class="text-white-50" id="patron-modal-sub">Support Kabbinale Non-Profit Digital Infrastructure</small>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-4 bg-light">
+                        <p class="text-secondary small mb-4" id="patron-modal-intro">
+                            Thank you for your generous choice to support the Western Ghats digital biosphere and temple records workspace. Below are the verified central bank coordinates and official contact information managed by the community board.
+                        </p>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-7">
+                                <div class="bg-white p-3 rounded shadow-sm border mb-3">
+                                    <h6 class="fw-bold text-success mb-3" id="patron-bank-title"><i class="fa-solid fa-building-columns me-2"></i>Official Bank Details</h6>
+                                    <div class="small text-secondary">
+                                        <p class="mb-2"><strong>Account Name:</strong> Kabbinale Village Temple Trust & Digital Board</p>
+                                        <p class="mb-2"><strong>Bank Name:</strong> State Bank of India (SBI)</p>
+                                        <p class="mb-2"><strong>Account Number:</strong> 409823145567 (Mock Core)</p>
+                                        <p class="mb-2"><strong>IFSC Code:</strong> SBIN0003412</p>
+                                        <p class="mb-0"><strong>Branch:</strong> Hebri Main Junction Sector</p>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white p-3 rounded shadow-sm border">
+                                    <h6 class="fw-bold text-success mb-3" id="patron-desk-title"><i class="fa-solid fa-address-book me-2"></i>Administration Desk</h6>
+                                    <div class="small text-secondary">
+                                        <p class="mb-2"><strong><i class="fa-solid fa-phone text-success me-2"></i>Mobile Contact:</strong> +91 94821 55621 / +91 820 256143</p>
+                                        <p class="mb-2"><strong><i class="fa-solid fa-envelope text-success me-2"></i>Email Desk:</strong> patron-support@kabbinale.com</p>
+                                        <p class="mb-0"><strong><i class="fa-solid fa-location-dot text-success me-2"></i>Postal Address:</strong> Central Temple Board Office, Main Ridge Highway Junction, Kabbinale Village, Hebri Taluk, Udupi District, Karnataka - 576112</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-5 text-center d-flex flex-column justify-content-center">
+                                <div class="bg-white p-4 rounded shadow-sm border h-100 d-flex flex-column justify-content-center align-items-center">
+                                    <h6 class="fw-bold text-dark mb-2" id="patron-upi-title"><i class="fa-solid fa-qrcode me-2 text-primary"></i>Instant UPI Scan Box</h6>
+                                    <p class="text-muted extra-small mb-3" id="patron-upi-sub" style="font-size: 0.75rem;">Supports BHIM, GooglePay, PhonePe, & Paytm apps</p>
+                                    
+                                    <div class="qr-mock-box d-flex flex-column align-items-center justify-content-center border border-2 border-dashed border-success position-relative mb-3">
+                                        <i class="fa-solid fa-qrcode text-dark fs-1 opacity-75"></i>
+                                        <div class="position-absolute bottom-0 start-50 translate-middle-x bg-success text-white px-2 py-0 rounded mb-1" style="font-size: 0.6rem; font-weight: bold;">
+                                            UPI ID MOCK
+                                        </div>
+                                    </div>
+                                    
+                                    <span class="badge bg-light text-primary border border-primary px-3 py-1 small fw-mono">kabbinale@sbi</span>
+                                    <p class="text-muted extra-small mt-2 mb-0" id="patron-upi-note" style="font-size: 0.7rem;">*Please email receipts to update active listings.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer bg-white border-top p-3 d-flex justify-content-between align-items-center">
+                        <small class="text-muted fw-semibold" id="patron-modal-sec"><i class="fa-solid fa-shield-halved text-success me-1"></i> Secured Non-Profit Fund Allocation</small>
+                        <button type="button" class="btn btn-success font-semibold px-4" data-bs-dismiss="modal" id="patron-modal-close">Close Window</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h5 class="fw-bold text-white" id="foot-brand-title"><i class="fa-solid fa-mountain-sun text-warning me-2"></i>KABBINALE ECO-PORTAL</h5>
+                    <p class="small text-muted-footer" style="color: #a3b19b; line-height: 1.6;" id="foot-desc">
+                        A community-driven non-profit digital gateway highlighting the cultural integrity, green environmental heritage, historic ancestral lineages, and sacred environments of Kabbinale Village.
+                    </p>
+                </div>
+                <div class="col-md-3 ms-auto">
+                    <h5 class="fw-bold text-white" id="foot-links-title">Quick Navigation</h5>
+                    <ul class="list-unstyled small">
+					
+                        <li class="mb-2"><a href="#" data-target-view="home" id="f-link-home">Home Splendor</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="about" id="f-link-about">About Kabbinale</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="events" id="f-link-events">Festivals Map</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="news" id="f-link-news">Village Chronicles</a></li>
+						<li class="mb-2"><a href="#" data-target-view="limelight" id="f-link-limelight">Village Limelight</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="community" id="f-link-community">Community Hub</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="wellwishers" id="f-link-wellwishers">Well-Wishers</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="gallery" id="f-link-gallery">Photo Gallery</a></li>
+                        <li class="mb-2"><a href="#" data-target-view="contact" id="f-link-contact">Contact Information</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold text-white" id="foot-loc-title">Administrative Jurisdiction</h5>
+                    <p class="small text-white-50 mb-0" id="foot-loc-text">
+                        Hebri Taluk Administration,<br>
+                        Western Ghats Foothills Sector,<br>
+                        Udupi District, Karnataka, India
+                    </p>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3" style="border-color: rgba(255,255,255,0.15)">
+            <div class="row small text-center text-md-start">
+                <div class="col-md-6 text-white-50" id="foot-copy">
+                    &copy; <script>document.write(new Date().getFullYear());</script> Kabbinale Village Community Portal. All Sacred Rights Preserved.
+                </div>
+                <div class="col-md-6 text-md-end mt-2 mt-md-0" style="color: #a3b19b;" id="foot-tagline">
+                    Designed for Eco Community Awareness and Heritage Preservation.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Global Localized Multi-lingual Dictionary Context (REQUIREMENTS#20261130P1321.2)
+        const dictionary = {
+            English: {
+                tickerHTML: `<span style="font-family:verdana; color:red; font-weight: bold; ">DEMO WEB PORTAL PAGE | IMPORTANT NOTE: Kabbinale.com administration or portal is not responsible for any misuse or misrepresentation of the information displayed here. The team collects information from various sources and shares it on this portal for educational and entertainment purposes only. If you have any objections or concerns regarding any content, please contact the administration team immediately and share your concerns. Necessary action will be taken as soon as possible.</span> Welcome to Kabbinale Eco-Portal! Experience the pure untouched nature, pristine evergreen deep forests, historic divine shrines, and cultural legacy of the western ghats foothills.`,
+                brandTitle: "KABBINALE",
+                subtext: "Vibrant Nature Eco-Portal",
+                mHome: "Home", mAbout: "About", mEvents: "Events", mNews: "News", 
+                mLimelight: "Limelight", mCommunity: "Community", mWellwishers: "Well-Wishers", mGallery: "Gallery",
+                mContact: "Contact Us", mSponsors: "Sponsors",
+                statHouses: "Total Residential Houses", statPopulation: "Active Residents Community", statNature: "Ayurvedic Biodiversity Flora",
+                welcomeTitle: "The Natural Splendor of Kabbinale",
+                welcomeP1: "Kabbinale is a unique settlement wrapped perfectly within wild mountain ranges and expansive evergreen woods. The pristine atmosphere is enriched by dense canopies, teeming wildlife habitats, and a diverse range of indigenous avian species.",
+                welcomeP2: "The ecosystem serves as a vast natural repository of organic forest fruits and potent medicinal herbs, safeguarding age-old Ayurvedic botanical secrets passed down through generations.",
+                aboutHeader: "Divine Temples & Daivasthanas",
+                aboutSubheader: "Explore the historic spiritual entities that protect and guide the village landscape.",
+                tBtn1: "Uma Maheshwara Vittalagundi", tBtn2: "Lakshminarayana Melumata", tBtn3: "Venugopala Krishna Kelamata",
+                tBtn4: "Kodamanitthaya Daivasthana", tBtn5: "Sathya Devathe Kelamata", tBtn6: "Kaalaraahvu Kshetra", tBtn7: "Shree Kshethra Durga",
+                tTitle1: "Uma Maheshwara Vittalagundi",
+                tDesc1: "Situated in the scenic valley of Vittalagundi, this historic temple dedicated to Lord Shiva and Goddess Uma stands as a major center of meditation, prayer, and community connection.",
+                tTitle2: "Lakshminarayana Melumata",
+                tDesc2: "Located on the elevated ridges of Melumata, this temple honors Lord Lakshminarayana. It preserves centuries-old traditional rituals and hosts grand community assemblies during seasonal festivals.",
+                tTitle3: "Venugopala Krishna Kelamata",
+                tDesc3: "The serene Kelamata sanctuary houses the divine shrine of Lord Venugopala Krishna, filling the atmosphere with peaceful devotional music and continuous spiritual energy.",
+                tTitle4: "Kodamanitthaya Daivasthana Melumata",
+                tDesc4: "An ancient shrine dedicated to the protective deity Kodamanitthaya on the Melumata ridge. It serves as a spiritual anchor for the village's historic lineage and seasonal cultural rituals.",
+                tTitle5: "Sathya Devathe Kelamata",
+                tDesc5: "A sacred space in Kelamata dedicated to the worship of Sathya Devathe, symbolizing truth and justice. The shrine plays an integral role in the cultural lifecycle of Kabbinale's families.",
+                tTitle6: "Kaalaraahvu Kshetra",
+                tDesc6: "The sacred grove dedicated to Kaalaraahvu, preserving the historical practices of nature-aligned worship within the dense forests of Kabbinale.",
+                tTitle7: "Shree Kshethra Durga",
+                tDesc7: "A revered sacred shrine dedicated to Goddess Durga in Kabbinale, radiating divine feminine strength, spiritual protection, and cultural devotion for devotees across the region.",
+                eventsHeader: "Community Festive Gatherings",
+                eventsSubheader: "Stay updated on festivals and dynamic events across the temples and cultural institutions of Kabbinale.",
+                btnFAll: "Collective Events View", btnFT1: "Uma Maheshwara", btnFT2: "Lakshminarayana", btnFT3: "Venugopala Krishna", btnFT7: "Shree Kshethra Durga", btnFVillage: "Village General",
+                evtBadge5: "Shree Kshethra Durga", evtLoc5: "Kabbinale", evtTitle5: "Navaratri & Durga Pooja Mahotsava",
+                evtDesc5: "Sacred annual festivities featuring special Chandika Homa, floral alankara, devotional bhajans, and community anna santharpane at Shree Kshethra Durga.",
+                evtTime5: "Ashwayuja Masa (Annual Calendar)",
+                newsHeader: "Kabbinale Journal & Live Chronicles",
+                newsSubheader: "Stay localized with brief insights, institutional announcements, and recent analytical journals directly from the village ecosystem.",
+                newsCloseBtn: "Close Reader",
+                // Limelight i18n
+                limelightHeader: "Village Limelight",
+                limelightSubheader: "Celebrating exceptional tourist locations, individual breakthroughs, and outstanding heritage achievements.",
+                limeCat0: "Tourist Spots",
+                limeTitle0: "Vittalagundi Cascade Hidden Falls",
+                limeMeta0: "<strong>Belongs to:</strong> Village Nature Reserve | <strong>Published:</strong> 2026-05-20",
+                limeDesc0: "A breathtaking wilderness water stream nestled perfectly within ancient rocks near the foothill parameters.",
+                limeMore0: `Show more <i class="fa-solid fa-arrow-right ms-1"></i>`,
+                limeCat1: "Person Achievements",
+                limeTitle1: "Shri K. Ramachandra Bhat Award",
+                limeMeta1: "<strong>Belongs to:</strong> Kelamata Academy | <strong>Published:</strong> 2026-05-15",
+                limeDesc1: "Honored for an outstanding lifetime contribution protecting native Ayurvedic organic documentation logs across decades.",
+                limePopupClose: "Close Window",
+                // Community i18n
+                communityHeader: "Community Hub",
+                communitySubheader: "Exploring cultural heritage, native lifestyles, and community development priorities.",
+                commTab1: "Mooladhara Tribe Legacy",
+                commTab2: "Malenadu Farmers Collective",
+                comm1Title: "Mooladhara Tribe Heritage",
+                comm1Post1Title: "Traditional Bamboo Art and Eco-Craft preservation styles",
+                comm1Post1Desc: "Detailed description exploring the generation-led knowledge system focused heavily around crafting premium utility equipment cleanly using local forest wild bamboo shoots.",
+                comm1Post1Time: `<i class="fa-regular fa-clock me-1"></i>Posted Date: 2026-05-28 | Time: 10:30 AM`,
+                comm2Title: "Malenadu Farmers Collective",
+                comm2Post1Title: "Organic Cardamom Cultivation Facing Eco Challenges",
+                comm2Post1Desc: "Comprehensive analysis addressing changing rainfall distributions across hill ranges affecting organic farming outputs.",
+                comm2Post1Time: `<i class="fa-regular fa-clock me-1"></i>Posted Date: 2026-05-27 | Time: 04:15 PM`,
+                // Well-Wishers i18n
+                wwSlide1Title: `<i class="fa-solid fa-earth-americas me-2"></i>Global Diaspora Merchant Alliance`,
+                wwSlide1Desc: "Wishing Kabbinale grand prosperity. Contact us globally via support channels.",
+                wwSlide2Title: `<i class="fa-solid fa-seedling me-2"></i>Western Ghats Heritage Conservationists`,
+                wwSlide2Desc: "Proud to back the environmental preservation and traditional heritage safekeeping initiatives of Kabbinale.",
+                wwSlide3Title: `<i class="fa-solid fa-gopuram me-2"></i>Divine Collective Forums & Benefactors`,
+                wwSlide3Desc: "May the divine entities and ancestral shrines continually protect, guide, and bless the pristine village community.",
+                wwHeader: "Our Well-Wishers Portfolio",
+                wwSubheader: "Direct industry profiles and individual sponsors advocating for rural growth frameworks.",
+                aboutMainHeader: "About Kabbinale & Heritage",
+                aboutMainSubheader: "Discover our serene Western Ghats village, sacred temples, rich history, organic agriculture, and Ayurvedic traditions.",
+                subtabKabbinale: "Kabbinale",
+                subtabTemples: "Temples",
+                subtabHistory: "History",
+                subtabAgriculture: "Agriculture",
+                subtabAyurvedic: "Ayurvedic",
+                kabBadge: "Western Ghats Foothills • Hebri Taluk",
+                kabTitle: "Welcome to Kabbinale Village",
+                kabP1: "Nestled at the serene foothills of the Western Ghats in Hebri Taluk, Udupi District, Karnataka, Kabbinale is a picturesque village renowned for its untouched evergreen forests, crystal-clear mountain streams, and deeply rooted cultural harmony.",
+                kabP2: "Surrounded by lush valleys like Vittalagundi, Melumata, and Kelamata, the village is home to over 800 households and a vibrant, close-knit community of more than 2,000 residents who live in peaceful coexistence with nature.",
+                kabP3: "Whether it is the misty monsoon mornings, ancient sacred shrines, traditional Tuluva-Kannada festivities, or sustainable agrarian life, Kabbinale preserves the authentic spirit of rural Malenadu and coastal Karnataka.",
+                kabImg1Cap: `<i class="fa-solid fa-camera text-warning me-1"></i> Sample View 1: Lush Greenery & Foothill Canopy of Kabbinale`,
+                kabImg2Cap: `<i class="fa-solid fa-camera text-warning me-1"></i> Sample View 2: Misty Hills & Natural Valley Streams`,
+                kabFact1T: "District & Taluk", kabFact1V: "Hebri Taluk, Udupi (PIN: 576112)",
+                kabFact2T: "Geography", kabFact2V: "Western Ghats Rainforest Belt",
+                kabFact3T: "Sacred Heritage", kabFact3V: "7+ Historic Temples & Daivasthanas",
+                kabFact4T: "Languages", kabFact4V: "Kannada, Tulu, Konkani",
+                histBadge: "Ancestral Chronicles",
+                histTitle: "Historical Lineage of Kabbinale",
+                histP1: "Kabbinale carries centuries of documented and oral heritage rooted in the ancient Tulunadu and Malenadu trade corridors connecting coastal Udupi with the Western Ghats plateau.",
+                histP2: "Historically governed through traditional village assemblies (Gramasabhas) centered around Melumata, Kelamata, and Vittalagundi, the settlement preserved ancient temple inscriptions, sacred groves (Naga Banas), and Daivaradhane traditions across generations.",
+                histLi1: "Ancient stone shrines and traditional laterite architecture preserved across centuries.",
+                histLi2: "Historic forest pathways linking Hebri foothills to Agumbe and Kudremukh ranges.",
+                histLi3: "Vibrant oral folklore, Yakshagana traditions, and annual Nemotsava heritage.",
+                agriBadge: "Sustainable Malenadu Farming",
+                agriTitle: "Agrarian & Plantation Ecosystem",
+                agriP1: "Agriculture forms the lifeblood of Kabbinale. Blessed with abundant monsoon rainfall and fertile forest loam, local farmers cultivate multi-tiered agroforestry plantations that sustain biodiversity while yielding high-value crops.",
+                agriC1T: `<i class="fa-solid fa-seedling me-2"></i>Areca Nut & Coconut`,
+                agriC1D: "Lush valley orchards irrigated by natural perennial hill streams and traditional water harvesting.",
+                agriC2T: `<i class="fa-solid fa-pepper-hot me-2"></i>Black Pepper, Cardamom & Cocoa`,
+                agriC2D: "Shade-grown organic spices intercropped harmoniously beneath towering canopy trees.",
+                agriC3T: `<i class="fa-solid fa-wheat-awn me-2"></i>Traditional Paddy & Cashew`,
+                agriC3D: "Indigenous red rice varieties and hillside cashew groves maintained with organic composting.",
+                agriC4T: `<i class="fa-solid fa-apple-whole me-2"></i>Wild Forest Fruits & Honey`,
+                agriC4D: "Jackfruit, wild mango (Appe Midi), kokum, and pure forest apiculture.",
+                ayurBadge: "Western Ghats Medicinal Flora",
+                ayurTitle: "Ayurvedic Botanical Heritage",
+                ayurP1: "Positioned within one of the world's richest biodiversity hotspots, Kabbinale's dense rainforests harbor hundreds of rare medicinal herbs, roots, barks, and therapeutic climbers documented in classical Ayurveda and traditional folk medicine (Nati Vaidya).",
+                ayurP2: "Local elders and botanical conservationists actively safeguard endemic medicinal species—including Ashwagandha, Shatavari, Brahmi, Guduchi, Saraca asoca, and wild turmeric—while promoting sustainable seed exchange and herbal home gardens.",
+                ayurNote: `<i class="fa-solid fa-mortar-pestle me-2"></i><strong>Conservation Mission:</strong> Kabbinale Eco-Portal documents indigenous flora strictly for educational awareness and ecological preservation.`,
+                wwCard1Name: "Dr. Anindita Hegde Lakshmi",
+                wwCard1Desc: "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+                wwCard1Btn: "Details",
+                wwCard2Name: "Dr. Anindita Hegde Lakshmi",
+                wwCard2Desc: "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+                wwCard2Btn: "Details",
+                wwCard3Name: "Shri. Vishwanath Shetty & Associates",
+                wwCard3Desc: "Supporting village school digital literacy, temple festival hospitality, and youth sports initiatives.",
+                wwCard3Btn: "Details",
+                patronTitle: "Want to support the digital preservation of Kabbinale?",
+                patronDesc: "Contributions directly cover domain renewals, cloud image hosting costs, and localization updates.",
+                patronBtn: "Become a Patron",
+                // Gallery i18n
+                galleryHeader: "Village Photo Gallery Landscape",
+                gallerySubheader: "Random snapshot frames showing pure nature preservation matrices contextually.",
+                galCat0: "Ecology",
+                galName0: "Pristine Valley Mist Grid",
+                galDesc0: "A high resolution view showcasing deep cloud layers moving beautifully.",
+                galFullDesc0: "A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.",
+                galCat1: "Ecology",
+                galName1: "Pristine Valley Mist Grid",
+                galDesc1: "A high resolution view showcasing deep cloud layers moving beautifully.",
+                galFullDesc1: "A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.",
+                // Contact i18n
+                contactHeader: "Contact & Support Details",
+                contactSubheader: "Get in touch directly with the managing authorities of each temple and administrative sector.",
+                contactG1Title: "General Information",
+                contactG1P: "For general village inquiries, research questions, or documentation access regarding Kabbinale, contact the central desk.",
+                contactEmailTag: " Email:", contactPhoneTag: " Mobile:", contactLocTag: " Location:",
+                contactLocVal: "Kabbinale Village, Hebri Taluk, Udupi District, Karnataka - 576112",
+                contactG2Title: "Specific Temple Committees",
+                sponsorsHeader: "Web Portal Maintenance Patrons",
+                sponsorsSubheader: "A special thank you to the voluntary sponsors who fund the operational hosting and maintenance of this digital space.",
+                // Patron Modal i18n
+                patronModalTitle: "Become a Sacred Heritage Patron",
+                patronModalSub: "Support Kabbinale Non-Profit Digital Infrastructure",
+                patronModalIntro: "Thank you for your generous choice to support the Western Ghats digital biosphere and temple records workspace. Below are the verified central bank coordinates and official contact information managed by the community board.",
+                patronBankTitle: `<i class="fa-solid fa-building-columns me-2"></i>Official Bank Details`,
+                patronDeskTitle: `<i class="fa-solid fa-address-book me-2"></i>Administration Desk`,
+                patronUpiTitle: `<i class="fa-solid fa-qrcode me-2 text-primary"></i>Instant UPI Scan Box`,
+                patronUpiSub: "Supports BHIM, GooglePay, PhonePe, & Paytm apps",
+                patronUpiNote: "*Please email receipts to update active listings.",
+                patronModalSec: `<i class="fa-solid fa-shield-halved text-success me-1"></i> Secured Non-Profit Fund Allocation`,
+                patronModalClose: "Close Window",
+                // Footer i18n
+                footBrandTitle: `<i class="fa-solid fa-mountain-sun text-warning me-2"></i>KABBINALE ECO-PORTAL`,
+                footDesc: "A community-driven non-profit digital gateway highlighting the cultural integrity, green environmental heritage, historic ancestral lineages, and sacred environments of Kabbinale Village.",
+                footLinksTitle: "Quick Navigation",
+                fLinkHome: "Home Splendor", fLinkAbout: "About Kabbinale", fLinkEvents: "Festivals Map", fLinkNews: "Village Chronicles",
+                fLinkLimelight: "Village Limelight", fLinkCommunity: "Community Hub", fLinkWellwishers: "Well-Wishers", fLinkGallery: "Photo Gallery", fLinkContact: "Contact Information",
+                footLocTitle: "Administrative Jurisdiction",
+                footLocText: "Hebri Taluk Administration,<br>Western Ghats Foothills Sector,<br>Udupi District, Karnataka, India",
+                footTagline: "Designed for Eco Community Awareness and Heritage Preservation."
+            },
+            Kannada: {
+                tickerHTML: `<span style="font-family:verdana; color:red; font-weight: bold; "> ಪ್ರಮುಖ ಸೂಚನೆ: ಇಲ್ಲಿ ಪ್ರದರ್ಶಿಸಲಾದ ಮಾಹಿತಿಯ ಯಾವುದೇ ದುರುಪಯೋಗ ಅಥವಾ ತಪ್ಪು ನಿರೂಪಣೆಗೆ Kabbinale.com ಆಡಳಿತ ಅಥವಾ ಪೋರ್ಟಲ್ ಜವಾಬ್ದಾರನಾಗಿರುವುದಿಲ್ಲ. ತಂಡವು ವಿವಿಧ ಮೂಲಗಳಿಂದ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಮತ್ತು ಮನರಂಜನಾ ಉದ್ದೇಶಗಳಿಗಾಗಿ ಮಾತ್ರ ಈ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ. ಯಾವುದೇ ವಿಷಯದ ಬಗ್ಗೆ ನಿಮಗೆ ಯಾವುದೇ ಆಕ್ಷೇಪಣೆಗಳು ಅಥವಾ ಕಾಳಜಿಗಳಿದ್ದರೆ, ದಯವಿಟ್ಟು ತಕ್ಷಣ ಆಡಳಿತ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಕಾಳಜಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ಆದಷ್ಟು ಬೇಗ ಅಗತ್ಯ ಕ್ರಮ ಕೈಗೊಳ್ಳಲಾಗುವುದು.</span> ಕಬ್ಬಿನಾಲೆ ಪರಿಸರ-ಪೋರ್ಟಲ್‌ಗೆ ಸುಸ್ವಾಗತ! ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ಶುದ್ಧ ಪ್ರಕೃತಿ, ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಾಡುಗಳು, ಐತಿಹಾಸಿಕ ದೈವಿಕ ಕ್ಷೇತ್ರಗಳು ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆಯನ್ನು ಅನುಭವಿಸಿ.`,
+                brandTitle: "ಕಬ್ಬಿನಾಲೆ",
+                subtext: "ಜೀವಂತ ಪ್ರಕೃತಿ ಪರಿಸರ ಜಾಲತಾಣ",
+                mHome: "ಮುಖಪುಟ", mAbout: "ನಮ್ಮ ಬಗ್ಗೆ", mEvents: "ಸಂಭ್ರಮಗಳು", mNews: "ಸುದ್ದಿಗಳು", 
+                mLimelight: "ಬೆಳಕು-ಚೆಲ್ಲು (ಲೈಮ್‌ಲೈಟ್)", mCommunity: "ಸಮುದಾಯ", mWellwishers: "ಹಿತೈಷಿಗಳು", mGallery: "ಗ್ಯಾಲರಿ",
+                mContact: "ಸಂಪರ್ಕಿಸಿ", mSponsors: "ದಾನಿಗಳು",
+                statHouses: "ಒಟ್ಟು ವಸತಿ ಗೃಹಗಳು", statPopulation: "ಸಕ್ರಿಯ ನಿವಾಸಿಗಳ ಸಮುದಾಯ", statNature: "ಆಯುರ್ವೇದ ಜೀವವೈವಿಧ್ಯ ಸಸ್ಯವರ್ಗ",
+                welcomeTitle: "ಕಬ್ಬಿನಾಲೆಯ ನೈಸರ್ಗಿಕ ವೈಭವ",
+                welcomeP1: "ಕಬ್ಬಿನಾಲೆಯು ಕಾಡು ಗುಡ್ಡಗಾಡು ಶ್ರೇಣಿಗಳು ಮತ್ತು ವಿಶಾಲವಾದ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಾಡುಗಳ ನಡುವೆ ಸಂಪೂರ್ಣವಾಗಿ ಸುತ್ತುವರೆದಿರುವ ಒಂದು ವಿಶಿಷ್ಟ ವಸಾಹತು ಆಗಿದೆ. ಇಲ್ಲಿನ ಸ್ವಚ್ಛ ಪರಿಸರವು ದಟ್ಟವಾದ ಮರಗಳು ಮತ್ತು ವೈವಿಧ್ಯಮಯ ಪಕ್ಷಿ ಪ್ರಭೇದಗಳಿಂದ ಸಮೃದ್ಧವಾಗಿದೆ.",
+                welcomeP2: "ಈ ಪರಿಸರ ವ್ಯವಸ್ಥೆಯು ಸಾವಯವ ಕಾಡಿನ ಹಣ್ಣುಗಳು ಮತ್ತು ಶಕ್ತಿಶಾಲಿ ಔಷಧೀಯ ಗಿಡಮೂಲಿಕೆಗಳ ಒಂದು ದೊಡ್ಡ ನೈಸರ್ಗಿಕ ಭಂಡಾರವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ, ತಲೆಮಾರುಗಳಿಂದ ಬಂದ ಆಯುರ್ವೇದ ಸಸ್ಯಶಾಸ್ತ್ರದ ರಹಸ್ಯಗಳನ್ನು ರಕ್ಷಿಸುತ್ತದೆ.",
+                aboutHeader: "ದೈವಿಕ ದೇವಾಲಯಗಳು ಮತ್ತು ದೈವಸ್ಥಾನಗಳು",
+                aboutSubheader: "ಗ್ರಾಮದ ಪ್ರಕೃತಿಯನ್ನು ರಕ್ಷಿಸುವ ಮತ್ತು ಮುನ್ನಡೆಸುವ ಐತಿಹಾಸಿಕ ಆಧ್ಯಾತ್ಮಿಕ ಕ್ಷೇತ್ರಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+                tBtn1: "ಉಮಾ ಮಹೇಶ್ವರ ವಿಟ್ಠಲಗುಂಡಿ", tBtn2: "ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಮೇಲುಮಠ", tBtn3: "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ ಕೀಳಮಠ",
+                tBtn4: "ಕೊಡಮಣಿತ್ತಾಯ ದೈವಸ್ಥಾನ", tBtn5: "ಸತ್ಯ ದೇವತೆ ಕೀಳಮಠ", tBtn6: "ಕಾಳರಾಹು ಕ್ಷೇತ್ರ", tBtn7: "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ",
+                tTitle1: "ಉಮಾ ಮಹೇಶ್ವರ ವಿಟ್ಠಲಗುಂಡಿ",
+                tDesc1: "ವಿಟ್ಠಲಗುಂಡಿಯ ಸುಂದರ ಕಣಿವೆಯಲ್ಲಿ ನೆಲೆಗೊಂಡಿರುವ, ಭಗವಾನ್ ಶಿವ ಮತ್ತು ಉಮಾ ದೇವಿಗೆ ಸಮರ್ಪಿತವಾದ ಈ ಐತಿಹಾಸಿಕ ದೇವಾಲಯವು ಧ್ಯಾನ, ಪ್ರಾರ್ಥನೆ ಮತ್ತು ಸಮುದಾಯ ಸಂಪರ್ಕದ ಪ್ರಮುಖ ಕೇಂದ್ರವಾಗಿದೆ.",
+                tTitle2: "ಲಕ್ಷ್ಮೀನಾರಾಯಣ ಮೇಲುಮಠ",
+                tDesc2: "ಮೇಲುಮಠದ ಎತ್ತರದ ಪ್ರದೇಶದಲ್ಲಿ ನೆಲೆಗೊಂಡಿರುವ ಈ ದೇವಾಲಯವು ಶ್ರೀ ಲಕ್ಷ್ಮೀನಾರಾಯಣನನ್ನು ಗೌರವಿಸುತ್ತದೆ. ಇದು ಶತಮಾನಗಳಷ್ಟು ಹಳೆಯದಾದ ಸಾಂಪ್ರದಾಯಿಕ ಆಚರಣೆಗಳನ್ನು ಸಂರಕ್ಷಿಸುತ್ತದೆ.",
+                tTitle3: "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ ಕೀಳಮಠ",
+                tDesc3: "ಪ್ರಶಾಂತವಾದ ಕೀಳಮಠ ಕ್ಷೇತ್ರವು ಭಗವಾನ್ ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣನ ದೈವಿಕ ಸನ್ನಿಧಿಯನ್ನು ಹೊಂದಿದ್ದು, ಭಕ್ತಿ ಸಂಗೀತ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಶಕ್ತಿಯಿಂದ ವಾತಾವರಣವನ್ನು ತುಂಬುತ್ತದೆ.",
+                tTitle4: "ಕೊಡಮಣಿತ್ತಾಯ ದೈವಸ್ಥಾನ ಮೇಲುಮಠ",
+                tDesc4: "ಮೇಲುಮಠದಲ್ಲಿ ರಕ್ಷಕ ದೈವ ಕೊಡಮಣಿತ್ತಾಯನಿಗೆ ಸಮರ್ಪಿತವಾದ ಪ್ರಾಚೀನ ಕ್ಷೇತ್ರ. ಇದು ಗ್ರಾಮದ ಐತಿಹಾಸಿಕ ಪರಂಪರೆ ಮತ್ತು ಕಾಲೋಚಿತ ಸಾಂಸ್ಕೃತಿಕ ಆಚರಣೆಗಳಿಗೆ ಆಧಾರವಾಗಿದೆ.",
+                tTitle5: "ಸತ್ಯ ದೇವತೆ ಕೀಳಮಠ",
+                tDesc5: "ಸತ್ಯ ಮತ್ತು ನ್ಯಾಯದ ಸಂಕೇತವಾದ ಸತ್ಯ ದೇವತೆಯ ಆರಾಧನೆಗೆ ಸಮರ್ಪಿತವಾದ ಕೀಳಮಠದ ಪವಿತ್ರ ಸ್ಥಳ. ಕಬ್ಬಿನಾಲೆಯ ಕುಟುಂಬಗಳ ಸಾಂಸ್ಕೃತಿಕ ಜೀವನದಲ್ಲಿ ಈ ಕ್ಷೇತ್ರವು ಅವಿಭಾಜ್ಯ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ.",
+                tTitle6: "ಕಾಳರಾಹು ಕ್ಷೇತ್ರ",
+                tDesc6: "ಕಬ್ಬಿನಾಲೆಯ ದಟ್ಟವಾದ ಕಾಡುಗಳ ನಡುವೆ ಪ್ರಕೃತಿ-ಆಧಾರಿತ ಆರಾಧನೆಯ ಐತಿಹಾಸಿಕ ಪದ್ಧತಿಗಳನ್ನು ಸಂರಕ್ಷಿಸುವ ಕಾಳರಾಹುವಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಬನ.",
+                tTitle7: "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ",
+                tDesc7: "ಕಬ್ಬಿನಾಲೆಯಲ್ಲಿ ಶ್ರೀ ದುರ್ಗಾ ದೇವಿಗೆ ಸಮರ್ಪಿತವಾದ ಪವಿತ್ರ ಕ್ಷೇತ್ರವಾಗಿದ್ದು, ದೈವಿಕ ಶಕ್ತಿ, ಆಧ್ಯಾತ್ಮಿಕ ರಕ್ಷಣೆ ಮತ್ತು ಭಕ್ತರ ಸಾಂಸ್ಕೃತಿಕ ಶ್ರದ್ಧೆಯ ಕೇಂದ್ರವಾಗಿದೆ.",
+                eventsHeader: "ಸಮುದಾಯದ ಹಬ್ಬದ ಕೂಟಗಳು",
+                eventsSubheader: "ಕಬ್ಬಿನಾಲೆಯ ದೇವಾಲಯಗಳು ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಂಸ್ಥೆಗಳಾದ್ಯಂತ ಹಬ್ಬಗಳು ಮತ್ತು ಕ್ರಿಯಾತ್ಮಕ ಘಟನೆಗಳ ಕುರಿತು ನವೀಕೃತವಾಗಿರಿ.",
+                btnFAll: "ಎಲ್ಲಾ ಕಾರ್ಯಕ್ರಮಗಳು", btnFT1: "ಉಮಾ ಮಹೇಶ್ವರ", btnFT2: "ಲಕ್ಷ್ಮೀನಾರಾಯಣ", btnFT3: "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ", btnFT7: "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ", btnFVillage: "ಗ್ರಾಮದ ಸಾಮಾನ್ಯ",
+                evtBadge5: "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ", evtLoc5: "ಕಬ್ಬಿನಾಲೆ", evtTitle5: "ನವರಾತ್ರಿ ಮತ್ತು ದುರ್ಗಾ ಪೂಜಾ ಮಹೋತ್ಸವ",
+                evtDesc5: "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾದಲ್ಲಿ ವಿಶೇಷ ಚಂಡಿಕಾ ಹೋಮ, ಹೂವಿನ ಅಲಂಕಾರ, ಭಕ್ತಿ ಭಜನೆಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಅನ್ನ ಸಂತರ್ಪಣೆಯೊಂದಿಗೆ ನಡೆಯುವ ವಾರ್ಷಿಕ ಪವಿತ್ರ ಉತ್ಸವ.",
+                evtTime5: "ಆಶ್ವಯುಜ ಮಾಸ (ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್)",
+                newsHeader: "ಕಬ್ಬಿನಾಲೆ ಜರ್ನಲ್ ಮತ್ತು ಲೈವ್ ಕ್ರಾನಿಕಲ್ಸ್",
+                newsSubheader: "ಗ್ರಾಮದ ಪರಿಸರ ವ್ಯವಸ್ಥೆಯಿಂದ ನೇರವಾಗಿ ಸಂಕ್ಷಿಪ್ತ ಒಳನೋಟಗಳು, ಸಾಂಸ್ಥಿಕ ಪ್ರಕಟಣೆಗಳು ಮತ್ತು ಇತ್ತೀಚಿನ ವಿಶ್ಲೇಷಣಾತ್ಮಕ ಜರ್ನಲ್‌ಗಳೊಂದಿಗೆ ಸ್ಥಳೀಯರಾಗಿರಿ.",
+                newsCloseBtn: "ಓದುಗನನ್ನು ಮುಚ್ಚಿ",
+                // Limelight i18n (Kannada)
+                limelightHeader: "ಗ್ರಾಮದ ಹೆಮ್ಮೆ (ಲೈಮ್‌ಲೈಟ್)",
+                limelightSubheader: "ವಿಶೇಷ ಪ್ರವಾಸಿ ತಾಣಗಳು, ವೈಯಕ್ತಿಕ ಸಾಧನೆಗಳು ಮತ್ತು ಅತ್ಯುತ್ತಮ ಪರಂಪರೆಯ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಸಂಭ್ರಮಿಸುವುದು.",
+                limeCat0: "ಪ್ರವಾಸಿ ತಾಣಗಳು",
+                limeTitle0: "ವಿಟ್ಠಲಗುಂಡಿ ಗುಪ್ತ ಜಲಪಾತ",
+                limeMeta0: "<strong>ವಿಭಾಗ:</strong> ಗ್ರಾಮ ಪ್ರಕೃತಿ ಮೀಸಲು | <strong>ಪ್ರಕಟಣೆ:</strong> 2026-05-20",
+                limeDesc0: "ತಪ್ಪಲಿನ ಪ್ರಾಚೀನ ಬಂಡೆಗಳ ನಡುವೆ ಸುಂದರವಾಗಿ ನೆಲೆಗೊಂಡಿರುವ ಮನಮೋಹಕ ನೈಸರ್ಗಿಕ ಜಲಧಾರೆ.",
+                limeMore0: `ಇನ್ನಷ್ಟು ಓದಿ <i class="fa-solid fa-arrow-right ms-1"></i>`,
+                limeCat1: "ವ್ಯಕ್ತಿ ಸಾಧನೆಗಳು",
+                limeTitle1: "ಶ್ರೀ ಕೆ. ರಾಮಚಂದ್ರ ಭಟ್ ಪ್ರಶಸ್ತಿ",
+                limeMeta1: "<strong>ವಿಭಾಗ:</strong> ಕೀಳಮಠ ಅಕಾಡೆಮಿ | <strong>ಪ್ರಕಟಣೆ:</strong> 2026-05-15",
+                limeDesc1: "ದಶಕಗಳಿಂದ ಸ್ಥಳೀಯ ಆಯುರ್ವೇದ ಸಾವಯವ ದಾಖಲೆಗಳನ್ನು ಸಂರಕ್ಷಿಸಿದ ಅಸಾಮಾನ್ಯ ಜೀವಮಾನದ ಕೊಡುಗೆಗಾಗಿ ಗೌರವಿಸಲಾಗಿದೆ.",
+                limePopupClose: "ಕಿಟಕಿ ಮುಚ್ಚಿ",
+                // Community i18n (Kannada)
+                communityHeader: "ಸಮುದಾಯ ಕೇಂದ್ರ",
+                communitySubheader: "ಸಾಂಸ್ಕೃತಿಕ ಪರಂಪರೆ, ಸ್ಥಳೀಯ ಜೀವನಶೈಲಿ ಮತ್ತು ಸಮುದಾಯದ ಅಭಿವೃದ್ಧಿ ಆದ್ಯತೆಗಳ ಅನ್ವೇಷಣೆ.",
+                commTab1: "ಮೂಲಾಧಾರ ಬುಡಕಟ್ಟು ಪರಂಪರೆ",
+                commTab2: "ಮಲೆನಾಡು ರೈತರ ಒಕ್ಕೂಟ",
+                comm1Title: "ಮೂಲಾಧಾರ ಬುಡಕಟ್ಟು ಪರಂಪರೆ",
+                comm1Post1Title: "ಸಾಂಪ್ರದಾಯಿಕ ಬಿದಿರಿನ ಕಲೆ ಮತ್ತು ಪರಿಸರ-ಕರಕುಶಲ ಸಂರಕ್ಷಣಾ ಶೈಲಿಗಳು",
+                comm1Post1Desc: "ಸ್ಥಳೀಯ ಕಾಡಿನ ಬಿದಿರಿನಿಂದ ಉಪಯುಕ್ತ ಸಲಕರಣೆಗಳನ್ನು ತಯಾರಿಸುವ ತಲೆಮಾರುಗಳ ಜ್ಞಾನ ವ್ಯವಸ್ಥೆಯನ್ನು ವಿವರಿಸುವ ವಿಶೇಷ ಲೇಖನ.",
+                comm1Post1Time: `<i class="fa-regular fa-clock me-1"></i>ಪ್ರಕಟಿತ ದಿನಾಂಕ: 2026-05-28 | ಸಮಯ: ಬೆಳಿಗ್ಗೆ 10:30`,
+                comm2Title: "ಮಲೆನಾಡು ರೈತರ ಒಕ್ಕೂಟ",
+                comm2Post1Title: "ಪರಿಸರ ಸವಾಲುಗಳನ್ನು ಎದುರಿಸುತ್ತಿರುವ ಸಾವಯವ ಏಲಕ್ಕಿ ಕೃಷಿ",
+                comm2Post1Desc: "ಗುಡ್ಡಗಾಡು ಶ್ರೇಣಿಗಳಲ್ಲಿ ಬದಲಾಗುತ್ತಿರುವ ಮಳೆಯ ಹಂಚಿಕೆಯು ಸಾವಯವ ಕೃಷಿ ಉತ್ಪಾದನೆಯ ಮೇಲೆ ಬೀರುವ ಪರಿಣಾಮಗಳ ಸಮಗ್ರ ವಿಶ್ಲೇಷಣೆ.",
+                comm2Post1Time: `<i class="fa-regular fa-clock me-1"></i>ಪ್ರಕಟಿತ ದಿನಾಂಕ: 2026-05-27 | ಸಮಯ: ಸಂಜೆ 04:15`,
+                // Well-Wishers i18n (Kannada)
+                wwSlide1Title: `<i class="fa-solid fa-earth-americas me-2"></i>ಜಾಗತಿಕ ಅನಿವಾಸಿ ವ್ಯಾಪಾರಿ ಒಕ್ಕೂಟ`,
+                wwSlide1Desc: "ಕಬ್ಬಿನಾಲೆಗೆ ಭವ್ಯ ಸಮೃದ್ಧಿಯನ್ನು ಹಾರೈಸುತ್ತೇವೆ. ಬೆಂಬಲ ಚಾನೆಲ್‌ಗಳ ಮೂಲಕ ಜಾಗತಿಕವಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+                wwSlide2Title: `<i class="fa-solid fa-seedling me-2"></i>ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪರಂಪರೆ ಸಂರಕ್ಷಕರು`,
+                wwSlide2Desc: "ಕಬ್ಬಿನಾಲೆಯ ಪರಿಸರ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಪರಂಪರೆಯ ರಕ್ಷಣಾ ಉಪಕ್ರಮಗಳನ್ನು ಬೆಂಬಲಿಸಲು ಹೆಮ್ಮೆಪಡುತ್ತೇವೆ.",
+                wwSlide3Title: `<i class="fa-solid fa-gopuram me-2"></i>ದೈವಿಕ ಸಾಮೂಹಿಕ ವೇದಿಕೆಗಳು ಮತ್ತು ಪೋಷಕರು`,
+                wwSlide3Desc: "ದೈವಿಕ ಶಕ್ತಿಗಳು ಮತ್ತು ಪೂರ್ವಜರ ಕ್ಷೇತ್ರಗಳು ಈ ಸುಂದರ ಗ್ರಾಮ ಸಮುದಾಯವನ್ನು ನಿರಂತರವಾಗಿ ರಕ್ಷಿಸಿ, ಮಾರ್ಗದರ್ಶನ ನೀಡಿ ಆಶೀರ್ವದಿಸಲಿ.",
+                wwHeader: "ನಮ್ಮ ಹಿತೈಷಿಗಳ ಪರಿಚಯ",
+                wwSubheader: "ಗ್ರಾಮೀಣ ಅಭಿವೃದ್ಧಿ ಚೌಕಟ್ಟುಗಳನ್ನು ಬೆಂಬಲಿಸುವ ಪ್ರಮುಖ ಉದ್ಯಮಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಪ್ರಾಯೋಜಕರು.",
+                aboutMainHeader: "ಕಬ್ಬಿನಾಲೆ ಪರಿಚಯ ಮತ್ತು ಪರಂಪರೆ",
+                aboutMainSubheader: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಮ್ಮ ಸುಂದರ ಗ್ರಾಮ, ಪವಿತ್ರ ದೇವಾಲಯಗಳು, ಇತಿಹಾಸ, ಕೃಷಿ ಮತ್ತು ಆಯುರ್ವೇದ ಪರಂಪರೆಯನ್ನು ಅನ್ವೇಷಿಸಿ.",
+                subtabKabbinale: "ಕಬ್ಬಿನಾಲೆ",
+                subtabTemples: "ದೇವಾಲಯಗಳು",
+                subtabHistory: "ಇತಿಹಾಸ",
+                subtabAgriculture: "ಕೃಷಿ",
+                subtabAyurvedic: "ಆಯುರ್ವೇದ",
+                kabBadge: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲು • ಹೆಬ್ರಿ ತಾಲೂಕು",
+                kabTitle: "ಕಬ್ಬಿನಾಲೆ ಗ್ರಾಮಕ್ಕೆ ಸುಸ್ವಾಗತ",
+                kabP1: "ಕರ್ನಾಟಕದ ಉಡುಪಿ ಜಿಲ್ಲೆಯ ಹೆಬ್ರಿ ತಾಲೂಕಿನ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪ್ರಶಾಂತ ತಪ್ಪಲಿನಲ್ಲಿ ನೆಲೆಗೊಂಡಿರುವ ಕಬ್ಬಿನಾಲೆಯು ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಾಡುಗಳು, ಸ್ವಚ್ಛ ಪರ್ವತ ತೊರೆಗಳು ಮತ್ತು ಆಳವಾದ ಸಾಂಸ್ಕೃತಿಕ ಸಾಮರಸ್ಯಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾದ ಸುಂದರ ಗ್ರಾಮವಾಗಿದೆ.",
+                kabP2: "ವಿಟ್ಠಲಗುಂಡಿ, ಮೇಲುಮಠ ಮತ್ತು ಕೀಳಮಠದಂತಹ ಹಚ್ಚ ಹಸಿರಿನ ಕಣಿವೆಗಳಿಂದ ಸುತ್ತುವರೆದಿರುವ ಈ ಗ್ರಾಮವು 800 ಕ್ಕೂ ಹೆಚ್ಚು ಮನೆಗಳು ಮತ್ತು ಪ್ರಕೃತಿಯೊಂದಿಗೆ ಸಾಮರಸ್ಯದಿಂದ ಬದುಕುವ 2,000 ಕ್ಕೂ ಹೆಚ್ಚು ನಿವಾಸಿಗಳ ನೆಲೆಯಾಗಿದೆ.",
+                kabP3: "ಮಂಜಿನ ಮುಂಜಾನೆಗಳು, ಪ್ರಾಚೀನ ಪವಿತ್ರ ಕ್ಷೇತ್ರಗಳು, ಸಾಂಪ್ರದಾಯಿಕ ತುಳು-ಕನ್ನಡ ಹಬ್ಬಗಳು ಮತ್ತು ಸುಸ್ಥಿರ ಕೃಷಿ ಜೀವನದ ಮೂಲಕ ಕಬ್ಬಿನಾಲೆಯು ಗ್ರಾಮೀಣ ಮಲೆನಾಡು ಮತ್ತು ಕರಾವಳಿ ಕರ್ನಾಟಕದ ನೈಜ ಸೊಗಡನ್ನು ಉಳಿಸಿಕೊಂಡಿದೆ.",
+                kabImg1Cap: `<i class="fa-solid fa-camera text-warning me-1"></i> ಮಾದರಿ ನೋಟ 1: ಕಬ್ಬಿನಾಲೆಯ ಹಚ್ಚ ಹಸಿರಿನ ಕಾಡು ಮತ್ತು ಪ್ರಕೃತಿ`,
+                kabImg2Cap: `<i class="fa-solid fa-camera text-warning me-1"></i> ಮಾದರಿ ನೋಟ 2: ಮಂಜಿನ ಬೆಟ್ಟಗಳು ಮತ್ತು ನೈಸರ್ಗಿಕ ಕಣಿವೆ ತೊರೆಗಳು`,
+                kabFact1T: "ಜಿಲ್ಲೆ ಮತ್ತು ತಾಲೂಕು", kabFact1V: "ಹೆಬ್ರಿ ತಾಲೂಕು, ಉಡುಪಿ (ಪಿನ್: 576112)",
+                kabFact2T: "ಭೌಗೋಳಿಕತೆ", kabFact2V: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಮಳೆಕಾಡು ವಲಯ",
+                kabFact3T: "ಪವಿತ್ರ ಪರಂಪರೆ", kabFact3V: "7+ ಐತಿಹಾಸಿಕ ದೇವಾಲಯಗಳು ಮತ್ತು ದೈವಸ್ಥಾನಗಳು",
+                kabFact4T: "ಭಾಷೆಗಳು", kabFact4V: "ಕನ್ನಡ, ತುಳು, ಕೊಂಕಣಿ",
+                histBadge: "ಪೂರ್ವಜರ ವೃತ್ತಾಂತಗಳು",
+                histTitle: "ಕಬ್ಬಿನಾಲೆಯ ಐತಿಹಾಸಿಕ ಪರಂಪರೆ",
+                histP1: "ಕಬ್ಬಿನಾಲೆಯು ಕರಾವಳಿ ಉಡುಪಿಯನ್ನು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪ್ರಸ್ಥಭೂಮಿಯೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುವ ಪ್ರಾಚೀನ ತುಳುನಾಡು ಮತ್ತು ಮಲೆನಾಡು ವ್ಯಾಪಾರ ಮಾರ್ಗಗಳಲ್ಲಿ ಬೇರೂರಿರುವ ಶತಮಾನಗಳ ಇತಿಹಾಸವನ್ನು ಹೊಂದಿದೆ.",
+                histP2: "ಮೇಲುಮಠ, ಕೀಳಮಠ ಮತ್ತು ವಿಟ್ಠಲಗುಂಡಿಯ ಸುತ್ತಲಿನ ಸಾಂಪ್ರದಾಯಿಕ ಗ್ರಾಮಸಭೆಗಳ ಮೂಲಕ ಆಳಲ್ಪಟ್ಟ ಈ ಊರು ಪ್ರಾಚೀನ ಶಾಸನಗಳು, ನಾಗಬನಗಳು ಮತ್ತು ದೈವಾರಾಧನೆ ಸಂಪ್ರದಾಯಗಳನ್ನು ತಲೆಮಾರುಗಳಿಂದ ಸಂರಕ್ಷಿಸಿಕೊಂಡು ಬಂದಿದೆ.",
+                histLi1: "ಶತಮಾನಗಳಿಂದ ಸಂರಕ್ಷಿಸಲ್ಪಟ್ಟ ಪ್ರಾಚೀನ ಶಿಲಾ ಕ್ಷೇತ್ರಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ವಾಸ್ತುಶಿಲ್ಪ.",
+                histLi2: "ಹೆಬ್ರಿ ತಪ್ಪಲನ್ನು ಆಗುಂಬೆ ಮತ್ತು ಕುದುರೆಮುಖ ಶ್ರೇಣಿಗಳಿಗೆ ಸಂಪರ್ಕಿಸುವ ಐತಿಹಾಸಿಕ ಅರಣ್ಯ ಮಾರ್ಗಗಳು.",
+                histLi3: "ಶ್ರೀಮಂತ ಜಾನಪದ, ಯಕ್ಷಗಾನ ಸಂಪ್ರದಾಯಗಳು ಮತ್ತು ವಾರ್ಷಿಕ ನೇಮೋತ್ಸವ ಪರಂಪರೆ.",
+                agriBadge: "ಸುಸ್ಥಿರ ಮಲೆನಾಡು ಕೃಷಿ",
+                agriTitle: "ಕೃಷಿ ಮತ್ತು ತೋಟಗಾರಿಕೆ ಪರಿಸರ ವ್ಯವಸ್ಥೆ",
+                agriP1: "ಕೃಷಿಯು ಕಬ್ಬಿನಾಲೆಯ ಜೀವನಾಡಿಯಾಗಿದೆ. ಸಮೃದ್ಧ ಮುಂಗಾರು ಮಳೆ ಮತ್ತು ಫಲವತ್ತಾದ ಮಣ್ಣಿನಿಂದಾಗಿ ಇಲ್ಲಿನ ರೈತರು ಜೀವವೈವಿಧ್ಯವನ್ನು ಕಾಪಾಡುವ ಬಹು-ಹಂತದ ತೋಟಗಾರಿಕೆಯನ್ನು ನಡೆಸುತ್ತಾರೆ.",
+                agriC1T: `<i class="fa-solid fa-seedling me-2"></i>ಅಡಿಕೆ ಮತ್ತು ತೆಂಗು`,
+                agriC1D: "ನೈಸರ್ಗಿಕ ಬೆಟ್ಟದ ತೊರೆಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಜಲ ಸಂರಕ್ಷಣೆಯಿಂದ ನೀರಾವರಿ ಪಡೆಯುವ ಸಮೃದ್ಧ ತೋಟಗಳು.",
+                agriC2T: `<i class="fa-solid fa-pepper-hot me-2"></i>ಕಾಳುಮೆಣಸು, ಏಲಕ್ಕಿ ಮತ್ತು ಕೋಕೋ`,
+                agriC2D: "ದಟ್ಟ ಮರಗಳ ನೆರಳಿನಲ್ಲಿ ಬೆಳೆಯುವ ಸಾವಯವ ಸಾಂಬಾರ ಪದಾರ್ಥಗಳು.",
+                agriC3T: `<i class="fa-solid fa-wheat-awn me-2"></i>ಸಾಂಪ್ರದಾಯಿಕ ಭತ್ತ ಮತ್ತು ಗೋಡಂಬಿ`,
+                agriC3D: "ಸಾವಯವ ಗೊಬ್ಬರದೊಂದಿಗೆ ನಿರ್ವಹಿಸಲ್ಪಡುವ ಸ್ಥಳೀಯ ಕೆಂಪು ಅಕ್ಕಿ ತಳಿಗಳು ಮತ್ತು ಗೋಡಂಬಿ ತೋಟಗಳು.",
+                agriC4T: `<i class="fa-solid fa-apple-whole me-2"></i>ಕಾಡಿನ ಹಣ್ಣುಗಳು ಮತ್ತು ಜೇನುತುಪ್ಪ`,
+                agriC4D: "ಹಲಸು, ಅಪ್ಪೆಮಿಡಿ ಮಾವು, ಪುನರ್ಪುಳಿ (ಕೋಕಂ) ಮತ್ತು ಶುದ್ಧ ಕಾಡಿನ ಜೇನು ಸಾಕಣೆ.",
+                ayurBadge: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಔಷಧೀಯ ಸಸ್ಯವರ್ಗ",
+                ayurTitle: "ಆಯುರ್ವೇದ ಸಸ್ಯಶಾಸ್ತ್ರೀಯ ಪರಂಪರೆ",
+                ayurP1: "ವಿಶ್ವದ ಅತ್ಯಂತ ಶ್ರೀಮಂತ ಜೀವವೈವಿಧ್ಯ ತಾಣಗಳಲ್ಲಿ ಒಂದಾದ ಕಬ್ಬಿನಾಲೆಯ ದಟ್ಟ ಮಳೆಕಾಡುಗಳು ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಮತ್ತು ನಾಟಿ ವೈದ್ಯ ಪದ್ಧತಿಯಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲಾದ ನೂರಾರು ಅಪರೂಪದ ಔಷಧೀಯ ಗಿಡಮೂಲಿಕೆಗಳನ್ನು ಹೊಂದಿವೆ.",
+                ayurP2: "ಸ್ಥಳೀಯ ಹಿರಿಯರು ಮತ್ತು ಸಸ್ಯ ಸಂರಕ್ಷಕರು ಅಶ್ವಗಂಧ, ಶತಾವರಿ, ಬ್ರಾಹ್ಮಿ, ಅಮೃತಬಳ್ಳಿ, ಅಶೋಕ ಮತ್ತು ಕಾಡು ಅರಿಶಿನದಂತಹ ಅಮೂಲ್ಯ ಸಸ್ಯಗಳನ್ನು ಸಂರಕ್ಷಿಸುತ್ತಿದ್ದಾರೆ.",
+                ayurNote: `<i class="fa-solid fa-mortar-pestle me-2"></i><strong>ಸಂರಕ್ಷಣಾ ಧ್ಯೇಯ:</strong> ಕಬ್ಬಿನಾಲೆ ಪರಿಸರ-ಪೋರ್ಟಲ್ ಶೈಕ್ಷಣಿಕ ಜಾಗೃತಿ ಮತ್ತು ಪರಿಸರ ಸಂರಕ್ಷಣೆಗಾಗಿ ಮಾತ್ರ ಸ್ಥಳೀಯ ಸಸ್ಯವರ್ಗವನ್ನು ದಾಖಲಿಸುತ್ತದೆ.`,
+                wwCard1Name: "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ",
+                wwCard1Desc: "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ.",
+                wwCard1Btn: "ವಿವರಗಳು",
+                wwCard2Name: "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ",
+                wwCard2Desc: "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ.",
+                wwCard2Btn: "ವಿವರಗಳು",
+                wwCard3Name: "ಶ್ರೀ ವಿಶ್ವನಾಥ್ ಶೆಟ್ಟಿ ಮತ್ತು ಸಹವರ್ತಿಗಳು",
+                wwCard3Desc: "ಗ್ರಾಮದ ಶಾಲೆಯ ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ, ದೇವಾಲಯದ ಉತ್ಸವಗಳ ಆತಿಥ್ಯ ಮತ್ತು ಯುವ ಕ್ರೀಡಾ ಚಟುವಟಿಕೆಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತಿದ್ದಾರೆ.",
+                wwCard3Btn: "ವಿವರಗಳು",
+                patronTitle: "ಕಬ್ಬಿನಾಲೆಯ ಡಿಜಿಟಲ್ ಸಂರಕ್ಷಣೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಬಯಸುವಿರಾ?",
+                patronDesc: "ನಿಮ್ಮ ಕೊಡುಗೆಗಳು ನೇರವಾಗಿ ಡೊಮೇನ್ ನವೀಕರಣ, ಕ್ಲೌಡ್ ಚಿತ್ರ ಹೋಸ್ಟಿಂಗ್ ವೆಚ್ಚ ಮತ್ತು ಭಾಷಾ ನವೀಕರಣಗಳಿಗೆ ಬಳಕೆಯಾಗುತ್ತವೆ.",
+                patronBtn: "ಪೋಷಕರಾಗಿ (Patron)",
+                // Gallery i18n (Kannada)
+                galleryHeader: "ಗ್ರಾಮದ ಛಾಯಾಚಿತ್ರ ಗ್ಯಾಲರಿ",
+                gallerySubheader: "ಶುದ್ಧ ಪ್ರಕೃತಿ ಸಂರಕ್ಷಣೆಯ ಸುಂದರ ಕ್ಷಣಗಳನ್ನು ತೋರಿಸುವ ಛಾಯಾಚಿತ್ರಗಳು.",
+                galCat0: "ಪರಿಸರ ವಿಜ್ಞಾನ",
+                galName0: "ಪ್ರಶಾಂತ ಕಣಿವೆಯ ಮಂಜಿನ ನೋಟ",
+                galDesc0: "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ಮಂಜು ಚಲಿಸುವ ಸುಂದರ ದೃಶ್ಯ.",
+                galFullDesc0: "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ದಟ್ಟವಾದ ಮೋಡ ಮತ್ತು ಮಂಜಿನ ಪದರಗಳು ಸುಂದರವಾಗಿ ಚಲಿಸುವ ಉನ್ನತ ರೆಸಲ್ಯೂಶನ್ ನೋಟ.",
+                galCat1: "ಪರಿಸರ ವಿಜ್ಞಾನ",
+                galName1: "ಪ್ರಶಾಂತ ಕಣಿವೆಯ ಮಂಜಿನ ನೋಟ",
+                galDesc1: "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ಮಂಜು ಚಲಿಸುವ ಸುಂದರ ದೃಶ್ಯ.",
+                galFullDesc1: "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ದಟ್ಟವಾದ ಮೋಡ ಮತ್ತು ಮಂಜಿನ ಪದರಗಳು ಸುಂದರವಾಗಿ ಚಲಿಸುವ ಉನ್ನತ ರೆಸಲ್ಯೂಶನ್ ನೋಟ.",
+                // Contact i18n (Kannada)
+                contactHeader: "ಸಂಪರ್ಕ ಮತ್ತು ಬೆಂಬಲ ವಿವರಗಳು",
+                contactSubheader: "ಪ್ರತಿ ದೇವಾಲಯದ ವ್ಯವಸ್ಥಾಪಕ ಅಧಿಕಾರಿಗಳು ಮತ್ತು ಆಡಳಿತ ವಲಯದೊಂದಿಗೆ ನೇರವಾಗಿ ಸಂಪರ್ಕ ಸಾಧಿಸಿ.",
+                contactG1Title: "ಸಾಮಾನ್ಯ ಮಾಹಿತಿ",
+                contactG1P: "ಕಬ್ಬಿನಾಲೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಾಮಾನ್ಯ ಗ್ರಾಮ ವಿಚಾರಣೆಗಳು, ಸಂಶೋಧನಾ ಪ್ರಶ್ನೆಗಳು ಅಥವಾ ದಸ್ತಾವೇಜನ್ನು ಪ್ರವೇಶಿಸಲು, ಕೇಂದ್ರ ಡೆಸ್ಕ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+                contactEmailTag: " ಇಮೇಲ್:", contactPhoneTag: " ಮೊಬೈಲ್:", contactLocTag: " ಸ್ಥಳ:",
+                contactLocVal: "ಕಬ್ಬಿನಾಲೆ ಗ್ರಾಮ, ಹೆಬ್ರಿ ತಾಲೂಕು, ಉಡುಪಿ ಜಿಲ್ಲೆ, ಕರ್ನಾಟಕ - 576112",
+                contactG2Title: "ವಿಶೇಷ ದೇವಾಲಯ ಸಮಿತಿಗಳು",
+                sponsorsHeader: "ವೆಬ್ ಪೋರ್ಟಲ್ ನಿರ್ವಹಣಾ ದಾನಿಗಳು",
+                sponsorsSubheader: "ಈ ಡಿಜಿಟಲ್ ಜಾಗದ ಕಾರ್ಯಾಚರಣೆಯ ಹೋಸ್ಟಿಂಗ್ ಮತ್ತು ನಿರ್ವಹಣೆಗೆ ಧನಸಹಾಯ ನೀಡುವ ಸ್ವಯಂಪ್ರೇರಿತ ಪ್ರಾಯೋಜಕರಿಗೆ ವಿಶೇಷ ಧನ್ಯವಾದಗಳು.",
+                // Patron Modal i18n (Kannada)
+                patronModalTitle: "ಪವಿತ್ರ ಪರಂಪರೆಯ ಪೋಷಕರಾಗಿ",
+                patronModalSub: "ಕಬ್ಬಿನಾಲೆ ಲಾಭರಹಿತ ಡಿಜಿಟಲ್ ಮೂಲಸೌಕರ್ಯವನ್ನು ಬೆಂಬಲಿಸಿ",
+                patronModalIntro: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಡಿಜಿಟಲ್ ಜೀವಗೋಳ ಮತ್ತು ದೇವಾಲಯದ ದಾಖಲೆಗಳ ಕಾರ್ಯಕ್ಷೇತ್ರವನ್ನು ಬೆಂಬಲಿಸುವ ನಿಮ್ಮ ಉದಾರ ಆಯ್ಕೆಗೆ ಧನ್ಯವಾದಗಳು. ಸಮುದಾಯ ಮಂಡಳಿಯು ನಿರ್ವಹಿಸುವ ಪರಿಶೀಲಿಸಿದ ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಅಧಿಕೃತ ಸಂಪರ್ಕ ಮಾಹಿತಿ ಕೆಳಗಿವೆ.",
+                patronBankTitle: `<i class="fa-solid fa-building-columns me-2"></i>ಅಧಿಕೃತ ಬ್ಯಾಂಕ್ ವಿವರಗಳು`,
+                patronDeskTitle: `<i class="fa-solid fa-address-book me-2"></i>ಆಡಳಿತ ಕಚೇರಿ`,
+                patronUpiTitle: `<i class="fa-solid fa-qrcode me-2 text-primary"></i>ತ್ವರಿತ UPI ಸ್ಕ್ಯಾನ್ ಬಾಕ್ಸ್`,
+                patronUpiSub: "BHIM, GooglePay, PhonePe, ಮತ್ತು Paytm ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ",
+                patronUpiNote: "*ಸಕ್ರಿಯ ಪಟ್ಟಿಗಳನ್ನು ನವೀಕರಿಸಲು ದಯವಿಟ್ಟು ರಸೀದಿಗಳನ್ನು ಇಮೇಲ್ ಮಾಡಿ.",
+                patronModalSec: `<i class="fa-solid fa-shield-halved text-success me-1"></i> ಸುರಕ್ಷಿತ ಲಾಭರಹಿತ ನಿಧಿ ಹಂಚಿಕೆ`,
+                patronModalClose: "ಕಿಟಕಿ ಮುಚ್ಚಿ",
+                // Footer i18n (Kannada)
+                footBrandTitle: `<i class="fa-solid fa-mountain-sun text-warning me-2"></i>ಕಬ್ಬಿನಾಲೆ ಪರಿಸರ-ಪೋರ್ಟಲ್`,
+                footDesc: "ಕಬ್ಬಿನಾಲೆ ಗ್ರಾಮದ ಸಾಂಸ್ಕೃತಿಕ ಸಮಗ್ರತೆ, ಹಸಿರು ಪರಿಸರ ಪರಂಪರೆ, ಐತಿಹಾಸಿಕ ಪೂರ್ವರೂಪದ ವಂಶಾವಳಿಗಳು ಮತ್ತು ಪವಿತ್ರ ಪರಿಸರವನ್ನು ಎತ್ತಿ ತೋರಿಸುವ ಸಮುದಾಯ ಚಾಲಿತ ಲಾಭರಹಿತ ಡಿಜಿಟಲ್ ಗೇಟ್‌ವೇ.",
+                footLinksTitle: "ತ್ವರಿತ ನ್ಯಾವಿಗೇಷನ್",
+                fLinkHome: "ಮುಖಪುಟ ವೈಭವ", fLinkAbout: "ಕಬ್ಬಿನಾಲೆ ಪರಿಚಯ", fLinkEvents: "ಹಬ್ಬಗಳ ನಕ್ಷೆ", fLinkNews: "ಗ್ರಾಮದ ವೃತ್ತಾಂತಗಳು",
+                fLinkLimelight: "ಗ್ರಾಮದ ಹೆಮ್ಮೆ (ಲೈಮ್‌ಲೈಟ್)", fLinkCommunity: "ಸಮುದಾಯ ಕೇಂದ್ರ", fLinkWellwishers: "ಹಿತೈಷಿಗಳು", fLinkGallery: "ಛಾಯಾಚಿತ್ರ ಗ್ಯಾಲರಿ", fLinkContact: "ಸಂಪರ್ಕ ಮಾಹಿತಿ",
+                footLocTitle: "ಆಡಳಿತಾತ್ಮಕ ಅಧಿಕಾರ ವ್ಯಾಪ್ತಿ",
+                footLocText: "ಹೆಬ್ರಿ ತಾಲೂಕು ಆಡಳಿತ,<br>ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲು ವಲಯ,<br>ಉಡುಪಿ ಜಿಲ್ಲೆ, ಕರ್ನಾಟಕ, ಭಾರತ",
+                footTagline: "ಪರಿಸರ ಸಮುದಾಯದ ಜಾಗೃತಿ ಮತ್ತು ಪರಂಪರೆಯ ಸಂರಕ್ಷಣೆಗಾಗಿ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ."
+            }
+        };
+
+        // Static Historical News Framework Context Array Engine Object (i18n enabled)
+        const newsDatabase = [
+            {
+                id: "news-node-290501",
+                category: { English: "Heritage Preservation", Kannada: "ಪರಂಪರೆ ಸಂರಕ್ಷಣೆ" },
+                date: { English: "May 24, 2026", Kannada: "ಮೇ 24, 2026" },
+                title: { 
+                    English: "Restoration Blueprint Passed for Uma Maheshwara Shrine Footpath", 
+                    Kannada: "ಉಮಾ ಮಹೇಶ್ವರ ಕ್ಷೇತ್ರದ ಕಾಲ್ನಡಿಗೆ ಹಾದಿಯ ಜೀರ್ಣೋದ್ಧಾರ ನೀಲನಕ್ಷೆಗೆ ಅನುಮೋದನೆ" 
+                },
+                summary: { 
+                    English: "The local village integration committee approved a non-invasive ecological stone paving design to ease access for senior citizens walking up to Vittalagundi.", 
+                    Kannada: "ವಿಟ್ಠಲಗುಂಡಿಗೆ ನಡೆದುಕೊಂಡು ಹೋಗುವ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಅನುಕೂಲವಾಗುವಂತೆ ಪರಿಸರ ಸ್ನೇಹಿ ಕಲ್ಲಿನ ಹಾಸು ವಿನ್ಯಾಸಕ್ಕೆ ಸ್ಥಳೀಯ ಗ್ರಾಮ ಸಮಿತಿ ಅನುಮೋದನೆ ನೀಡಿದೆ." 
+                },
+                detail: { 
+                    English: "Following an extensive consultation period with indigenous botanical monitors and temple architects, a sustainable development layout has been officially signed. The path construction will utilize native granite boulders without removing old growth tree systems or changing watershed vectors flowing towards downstream river valleys.", 
+                    Kannada: "ಸ್ಥಳೀಯ ಸಸ್ಯಶಾಸ್ತ್ರಜ್ಞರು ಮತ್ತು ದೇವಾಲಯದ ವಾಸ್ತುಶಿಲ್ಪಿಗಳೊಂದಿಗೆ ವ್ಯಾಪಕ ಸಮಾಲೋಚನೆಯ ನಂತರ, ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ ವಿನ್ಯಾಸಕ್ಕೆ ಅಧಿಕೃತವಾಗಿ ಸಹಿ ಹಾಕಲಾಗಿದೆ. ಹಳೆಯ ಮರಗಳನ್ನು ಕಡಿಯದೆ ಅಥವಾ ನದಿ ಕಣಿವೆಗಳ ಜಲಾನಯನ ಮಾರ್ಗಗಳನ್ನು ಬದಲಾಯಿಸದೆ ಸ್ಥಳೀಯ ಗ್ರಾನೈಟ್ ಬಂಡೆಗಳನ್ನು ಬಳಸಿ ಹಾದಿಯನ್ನು ನಿರ್ಮಿಸಲಾಗುವುದು." 
+                }
+            },
+            {
+                id: "news-node-290502",
+                category: { English: "Ecological Survey", Kannada: "ಪರಿಸರ ಸಮೀಕ್ಷೆ" },
+                date: { English: "May 18, 2026", Kannada: "ಮೇ 18, 2026" },
+                title: { 
+                    English: "Rare Orchids Cataloged Inside Kodamanitthaya Sacred Grove Sector", 
+                    Kannada: "ಕೊಡಮಣಿತ್ತಾಯ ಪವಿತ್ರ ಬನದಲ್ಲಿ ಅಪರೂಪದ ಆರ್ಕಿಡ್ ಸಸ್ಯಗಳ ದಾಖಲೀಕರಣ" 
+                },
+                summary: { 
+                    English: "Environmental research volunteers recorded twelve endemic orchid varieties blooming simultaneously after the early pre-monsoon precipitation drops.", 
+                    Kannada: "ಮುಂಗಾರು ಪೂರ್ವ ಮಳೆಯ ನಂತರ ಏಕಕಾಲದಲ್ಲಿ ಅರಳಿದ ಹನ್ನೆರಡು ಸ್ಥಳೀಯ ಆರ್ಕಿಡ್ ಪ್ರಭೇದಗಳನ್ನು ಪರಿಸರ ಸಂಶೋಧನಾ ಸ್ವಯಂಸೇವಕರು ದಾಖಲಿಸಿದ್ದಾರೆ." 
+                },
+                detail: { 
+                    English: "A specialized group of plant researchers from regional colleges completed a week-long inventory inside the old growth community forest lines. The data confirms that the microclimate surrounding the shrines has remained completely unpolluted, providing adequate humidity for sensitive vascular epiphyte populations.", 
+                    Kannada: "ಪ್ರಾದೇಶಿಕ ಕಾಲೇಜುಗಳ ಸಸ್ಯ ಸಂಶೋಧಕರ ವಿಶೇಷ ತಂಡವು ಹಳೆಯ ಸಮುದಾಯ ಅರಣ್ಯ ಪ್ರದೇಶದಲ್ಲಿ ಒಂದು ವಾರದ ಕಾಲ ಸಮೀಕ್ಷೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ. ಕ್ಷೇತ್ರಗಳ ಸುತ್ತಮುತ್ತಲಿನ ಸೂಕ್ಷ್ಮ ಹವಾಮಾನವು ಸಂಪೂರ್ಣವಾಗಿ ಮಾಲಿನ್ಯರಹಿತವಾಗಿದೆ ಎಂದು ಈ ದತ್ತಾಂಶವು ದೃಢಪಡಿಸುತ್ತದೆ." 
+                }
+            },
+            {
+                id: "news-node-290503",
+                category: { English: "Community Trust", Kannada: "ಸಮುದಾಯ ಟ್ರಸ್ಟ್" },
+                date: { English: "May 10, 2026", Kannada: "ಮೇ 10, 2026" },
+                title: { 
+                    English: "Annual Educational Book Distribution Set at Kelamata Assembly Hall", 
+                    Kannada: "ಕೀಳಮಠ ಸಭಾಂಗಣದಲ್ಲಿ ವಾರ್ಷಿಕ ಶೈಕ್ಷಣಿಕ ಪುಸ್ತಕ ವಿತರಣಾ ಕಾರ್ಯಕ್ರಮ" 
+                },
+                summary: { 
+                    English: "Patrons confirmed funding to support primary textbooks, green notebooks, and organic seed kits for all local school students arriving next week.", 
+                    Kannada: "ಮುಂದಿನ ವಾರ ಆಗಮಿಸುವ ಎಲ್ಲಾ ಸ್ಥಳೀಯ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರಾಥಮಿಕ ಪಠ್ಯಪುಸ್ತಕಗಳು, ನೋಟ್‌ಬುಕ್‌ಗಳು ಮತ್ತು ಸಾವಯವ ಬೀಜದ ಕಿಟ್‌ಗಳನ್ನು ನೀಡಲು ದಾನಿಗಳು ನೆರವು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ." 
+                },
+                detail: { 
+                    English: "Continuing a long-standing village collaboration tradition, the educational assistance desk has finalized arrangements. Alongside standard academic curricula materials, students will receive local herb saplings to plant in their home gardens as part of the youth green monitoring award ecosystem.", 
+                    Kannada: "ಗ್ರಾಮದ ದೀರ್ಘಕಾಲದ ಸಹಕಾರ ಪರಂಪರೆಯನ್ನು ಮುಂದುವರಿಸುತ್ತಾ, ಶೈಕ್ಷಣಿಕ ನೆರವು ವಿಭಾಗವು ಸಿದ್ಧತೆಗಳನ್ನು ಅಂತಿಮಗೊಳಿಸಿದೆ. ಪಠ್ಯ ಸಾಮಗ್ರಿಗಳ ಜೊತೆಗೆ, ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಮನೆಯ ತೋಟಗಳಲ್ಲಿ ನೆಡಲು ಸ್ಥಳೀಯ ಔಷಧೀಯ ಸಸಿಗಳನ್ನು ಪಡೆಯಲಿದ್ದಾರೆ." 
+                }
+            }
+        ];
+
+        // Data Store for Limelight Popup Items (i18n enabled)
+        const limelightData = [
+            {
+                title: { English: "Vittalagundi Cascade Hidden Falls", Kannada: "ವಿಟ್ಠಲಗುಂಡಿ ಗುಪ್ತ ಜಲಪಾತ" },
+                category: { English: "Tourist Spots", Kannada: "ಪ್ರವಾಸಿ ತಾಣಗಳು" },
+                belongs: { English: "Village Nature Reserve", Kannada: "ಗ್ರಾಮ ಪ್ರಕೃತಿ ಮೀಸಲು" },
+                date: "2026-05-20",
+                briefDesc: { 
+                    English: "A breathtaking wilderness water stream nestled perfectly within ancient rocks near the foothill parameters.", 
+                    Kannada: "ತಪ್ಪಲಿನ ಪ್ರಾಚೀನ ಬಂಡೆಗಳ ನಡುವೆ ಸುಂದರವಾಗಿ ನೆಲೆಗೊಂಡಿರುವ ಮನಮೋಹಕ ನೈಸರ್ಗಿಕ ಜಲಧಾರೆ." 
+                },
+                detailedDesc: { 
+                    English: "The Vittalagundi Cascade remains an unblemished geological treasure, surrounded by rare native orchids and ancient deep roots. Visitors are advised to seek native community route guides to ensure zero structural pollution remains across the sensitive biodiversity stream.", 
+                    Kannada: "ವಿಟ್ಠಲಗುಂಡಿ ಜಲಪಾತವು ಅಪರೂಪದ ಸ್ಥಳೀಯ ಆರ್ಕಿಡ್‌ಗಳು ಮತ್ತು ಪ್ರಾಚೀನ ಮರಗಳಿಂದ ಸುತ್ತುವರೆದಿರುವ ಕಳಂಕರಹಿತ ಭೂವೈಜ್ಞಾನಿಕ ಸಂಪತ್ತಾಗಿದೆ. ಸೂಕ್ಷ್ಮ ಜೀವವೈವಿಧ್ಯದ ಹರಿವಿಗೆ ಯಾವುದೇ ಮಾಲಿನ್ಯವಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಲು ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶಕರ ನೆರವು ಪಡೆಯಲು ಸಂದರ್ಶಕರಿಗೆ ಸೂಚಿಸಲಾಗಿದೆ." 
+                },
+                largeImg: "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=1000&q=80"
+            }
+        ];
+
+        // Limelight Modal Trigger Engine (i18n aware)
+        document.querySelectorAll('.btn-limelight-popup').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const index = this.getAttribute('data-index');
+                const data = limelightData[index];
+                const lang = document.getElementById("localization-trigger-node").value || "English";
+                if(data) {
+                    const pubLabel = lang === "Kannada" ? "ಪ್ರಕಟಣೆ:" : "Published:";
+                    const belLabel = lang === "Kannada" ? "ವಿಭಾಗ:" : "Belongs to:";
+                    document.getElementById('limelight-popup-large-image').src = data.largeImg;
+                    document.getElementById('limelight-popup-category').textContent = data.category[lang];
+                    document.getElementById('limelight-popup-date').innerHTML = `<i class="fa-regular fa-calendar me-1"></i> ${pubLabel} ${data.date} (${belLabel} ${data.belongs[lang]})`;
+                    document.getElementById('limelight-popup-brief').innerHTML = `<b>${data.briefDesc[lang]}</b>`;
+                    document.getElementById('limelight-popup-detailed').textContent = data.detailedDesc[lang];
+                    
+                    const limelightModal = new bootstrap.Modal(document.getElementById('limelightDetailedPopupWindow'));
+                    limelightModal.show();
+                }
+            });
+        });
+
+        // Gallery Modal Trigger Engine (i18n aware)
+        document.querySelectorAll('.gallery-clickable-node').forEach(card => {
+            card.addEventListener('click', function() {
+                const lang = document.getElementById("localization-trigger-node").value || "English";
+                const d = dictionary[lang];
+                const idx = this.getAttribute('data-gal-index');
+
+                document.getElementById('shower-large-image').src = this.getAttribute('data-img');
+                if (idx !== null && d) {
+                    document.getElementById('shower-category').textContent = d[`galCat${idx}`];
+                    document.getElementById('shower-name').textContent = d[`galName${idx}`];
+                    document.getElementById('shower-description').textContent = d[`galFullDesc${idx}`];
+                } else {
+                    document.getElementById('shower-category').textContent = this.getAttribute('data-cat');
+                    document.getElementById('shower-name').textContent = this.getAttribute('data-name');
+                    document.getElementById('shower-description').textContent = this.getAttribute('data-desc');
+                }
+                
+                const photoModal = new bootstrap.Modal(document.getElementById('photoShowerPopupWindow'));
+                photoModal.show();
+            });
+        });
+
+        // REQUIREMENTS#20261201P1851.2: Well-Wishers 'Details' Button Popup using Gallery photoShowerPopupWindow
+        document.querySelectorAll('.ww-details-popup-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const lang = document.getElementById("localization-trigger-node").value || "English";
+                const d = dictionary[lang];
+                const galIdx = this.getAttribute('data-gal-index');
+                const wwIdx = this.getAttribute('data-ww-index');
+
+                // Pull Image and Description from Gallery contents (with fallback to card attributes)
+                const galCard = galIdx !== null ? document.querySelector(`.gallery-clickable-node[data-gal-index="${galIdx}"]`) : null;
+                const imgSrc = galCard ? galCard.getAttribute('data-img') : this.getAttribute('data-img');
+                document.getElementById('shower-large-image').src = imgSrc;
+
+                if (d && wwIdx !== null) {
+                    const cardNum = parseInt(wwIdx, 10) + 1;
+                    document.getElementById('shower-category').textContent = (galIdx !== null && d[`galCat${galIdx}`]) ? d[`galCat${galIdx}`] : this.getAttribute('data-cat');
+                    document.getElementById('shower-name').textContent = d[`wwCard${cardNum}Name`] || this.getAttribute('data-name');
+                    const galleryDesc = (galIdx !== null && d[`galFullDesc${galIdx}`]) ? d[`galFullDesc${galIdx}`] : (galCard ? galCard.getAttribute('data-desc') : '');
+                    const wwDesc = d[`wwCard${cardNum}Desc`] || this.getAttribute('data-desc');
+                    document.getElementById('shower-description').textContent = galleryDesc ? `${wwDesc} — ${galleryDesc}` : wwDesc;
+                } else {
+                    document.getElementById('shower-category').textContent = this.getAttribute('data-cat');
+                    document.getElementById('shower-name').textContent = this.getAttribute('data-name');
+                    document.getElementById('shower-description').textContent = this.getAttribute('data-desc');
+                }
+
+                const photoModal = new bootstrap.Modal(document.getElementById('photoShowerPopupWindow'));
+                photoModal.show();
+            });
+        });
+
+        // Dynamic Router and Section Controller Event Bindings
+        document.addEventListener("DOMContentLoaded", () => {
+            
+            // View Navigation Router Manager Context
+            const navigationLinks = document.querySelectorAll("[data-target-view]");
+            const viewSections = document.querySelectorAll(".app-view-section");
+
+            function switchActiveView(targetViewId) {
+                viewSections.forEach(section => {
+                    section.classList.remove("view-active");
+                    if (section.id === `view-${targetViewId}`) {
+                        section.classList.add("view-active");
+                    }
+                });
+
+                // REQUIREMENTS#20261130P1321.1: Focus & highlight current menu tab
+                navigationLinks.forEach(link => {
+                    link.classList.remove("active");
+                    if (link.getAttribute("data-target-view") === targetViewId && link.classList.contains("nav-link")) {
+                        link.classList.add("active");
+                    }
+                });
+
+                // Collapse mobile navbar automatically if open
+                const navbarCollapse = document.getElementById('kabbinaleNavbarMenu');
+                if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                    if (bsCollapse) bsCollapse.hide();
+                }
+
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            navigationLinks.forEach(link => {
+                link.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    const destination = link.getAttribute("data-target-view");
+                    switchActiveView(destination);
+                });
+            });
+
+            // Dynamic Live News Card Injection Core Engine Loop
+            injectNewsFramework("English");
+
+            // Multi-Lingual Switchboard Activation Trigger
+            const langSelector = document.getElementById("localization-trigger-node");
+            langSelector.addEventListener("change", (e) => {
+                triggerLocalizationMapping(e.target.value);
+            });
+
+            // Filtering Mechanics Engine for Events Grid Layout
+            const filterButtons = document.querySelectorAll(".filter-node-action");
+            const eventCards = document.querySelectorAll(".targeted-event-card");
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterButtons.forEach(b => b.classList.remove("btn-success", "active-filter"));
+                    filterButtons.forEach(b => b.classList.add("btn-outline-success"));
+                    
+                    btn.classList.remove("btn-outline-success");
+                    btn.classList.add("btn-success", "active-filter");
+
+                    const scope = btn.getAttribute("data-filter-scope");
+                    eventCards.forEach(card => {
+                        if (scope === "all" || card.getAttribute("data-origin") === scope) {
+                            card.style.display = "block";
+                        } else {
+                            card.style.display = "none";
+                        }
+                    });
+                });
+            });
+
+            // Connect Interactive Live Slider to Information Bar contextually
+            const carouselNode = document.getElementById("homeCarouselIndicators");
+            carouselNode.addEventListener("slide.bs.carousel", (event) => {
+                const index = event.to;
+                updateSliderPanel(index);
+            });
+        });
+
+        // News Generation Block Context Rendering (i18n enabled)
+        function injectNewsFramework(lang) {
+            const deck = document.getElementById("news-cards-injector-deck");
+            if(!deck) return;
+            deck.innerHTML = "";
+
+            const imagesMockList = [
+                "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=600&q=80",
+                "https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=600&q=80",
+                "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=600&q=80"
+            ];
+
+            newsDatabase.forEach((newsItem, index) => {
+                const col = document.createElement("div");
+                col.className = "col-md-4";
+                
+                let readMoreText = lang === "Kannada" ? "ಪೂರ್ಣ ಲೇಖನ ಓದಿ" : "Read Full Chronicle";
+
+                col.innerHTML = `
+                    <div class="card h-100 nature-card shadow-sm">
+                        <div class="news-thumb-frame">
+                            <span class="news-category-badge">${newsItem.category[lang]}</span>
+                            <img src="${imagesMockList[index % imagesMockList.length]}" alt="News Image Thumbnail">
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <div>
+                                <small class="text-success fw-bold d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> ${newsItem.date[lang]}</small>
+                                <h5 class="fw-bold card-title text-dark lh-sm text-clamp mb-2" style="font-size:1.1rem; min-height:44px;">${newsItem.title[lang]}</h5>
+                                <p class="text-secondary small mb-3">${newsItem.summary[lang]}</p>
+                            </div>
+                            <button class="btn btn-outline-success btn-sm w-100 fw-semibold mt-2" onclick="launchNewsReaderModal('${newsItem.id}', '${imagesMockList[index % imagesMockList.length]}')">
+                                <i class="fa-solid fa-book-open me-1"></i> ${readMoreText}
+                            </button>
+                        </div>
+                    </div>
+                `;
+                deck.appendChild(col);
+            });
+        }
+
+        // News Modal System Launch Management (i18n enabled)
+        function launchNewsReaderModal(id, imageUrl) {
+            const item = newsDatabase.find(n => n.id === id);
+            const lang = document.getElementById("localization-trigger-node").value || "English";
+            if(!item) return;
+
+            document.getElementById("popup-large-image").src = imageUrl;
+            document.getElementById("popup-category-label").textContent = item.category[lang];
+            document.getElementById("popup-publish-date").innerHTML = `<i class="fa-regular fa-calendar me-1"></i> ${item.date[lang]}`;
+            document.getElementById("popup-brief-desc").textContent = item.title[lang];
+            document.getElementById("popup-detailed-desc").textContent = item.detail[lang];
+
+            const modalTarget = new bootstrap.Modal(document.getElementById('newsReaderPopupWindow'));
+            modalTarget.show();
+        }
+
+        // Hero Explanation Bar Text State Controller
+        function updateSliderPanel(activeIndex = 0) {
+            const titleNode = document.getElementById("slider-panel-title");
+            const textNode = document.getElementById("slider-panel-text");
+            const lang = document.getElementById("localization-trigger-node").value;
+
+            const captions = {
+                English: [
+                    { title: "Kabbinale Landscape View", desc: "A mesmerizing view of wild evergreen valleys surrounding the village." },
+                    { title: "Forest Deep Canopy", desc: "Immense woods guarding natural biological systems and medicinal species flora." },
+                    { title: "Therapeutic Plant Environments", desc: "Pristine streams providing hydration to pure traditional Ayurvedic herb collections." }
+                ],
+                Kannada: [
+                    { title: "ಕಬ್ಬಿನಾಲೆ ಪ್ರಕೃತಿ ನೋಟ", desc: "ಗ್ರಾಮವನ್ನು ಸುತ್ತುವರೆದಿರುವ ಕಾಡು ನಿತ್ಯಹರಿದ್ವರ್ಣ ಕಣಿವೆಗಳ ಒಂದು ಅದ್ಭುತ ನೋಟ." },
+                    { title: "ದಟ್ಟವಾದ ಕಾಡಿನ ಮೇಲಾವರಣ", desc: "ನೈಸರ್ಗಿಕ ಜೈವಿಕ ವ್ಯವಸ್ಥೆಗಳು ಮತ್ತು ಔಷಧೀಯ ಸಸ್ಯವರ್ಗವನ್ನು ರಕ್ಷಿಸುವ ಅಗಾಧ ಕಾಡುಗಳು." },
+                    { title: "ಚಿಕಿತ್ಸಕ ಸಸ್ಯ ಪರಿಸರಗಳು", desc: "ಶುದ್ಧ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಮೂಲಿಕೆ ಸಂಗ್ರಹಗಳಿಗೆ ತೇವಾಂಶವನ್ನು ಒದಗಿಸುವ ಪ್ರಾಕೃತಿಕ ತೊರೆಗಳು." }
+                ]
+            };
+
+            const currentSet = captions[lang] || captions["English"];
+            if(titleNode && textNode && currentSet[activeIndex]) {
+                titleNode.textContent = currentSet[activeIndex].title;
+                textNode.textContent = currentSet[activeIndex].desc;
+            }
+        }
+
+        // Localized UI Mapper execution core loop (REQUIREMENTS#20261130P1321.2)
+        function triggerLocalizationMapping(lang) {
+            const data = dictionary[lang];
+            if(!data) return;
+
+            document.documentElement.lang = lang === "Kannada" ? "kn" : "en";
+            document.getElementById("global-ticker-text").innerHTML = data.tickerHTML;
+            document.getElementById("brand-title").textContent = data.brandTitle;
+            document.getElementById("brand-subtext").textContent = data.subtext;
+
+            // Primary Navigation Menu Tabs
+            document.getElementById("m-home").textContent = data.mHome;
+            document.getElementById("m-about").textContent = data.mAbout;
+            document.getElementById("m-events").textContent = data.mEvents;
+            document.getElementById("m-news").textContent = data.mNews;
+            document.getElementById("m-limelight").textContent = data.mLimelight;
+            document.getElementById("m-community").textContent = data.mCommunity;
+            document.getElementById("m-wellwishers").textContent = data.mWellwishers;
+            document.getElementById("m-gallery").textContent = data.mGallery;
+            document.getElementById("m-contact").textContent = data.mContact;
+            document.getElementById("m-sponsors").textContent = data.mSponsors;
+
+            // Home Section
+            document.getElementById("lbl-stat-houses").textContent = data.statHouses;
+            document.getElementById("lbl-stat-population").textContent = data.statPopulation;
+            document.getElementById("lbl-stat-nature").textContent = data.statNature;
+            document.getElementById("lbl-welcome-title").textContent = data.welcomeTitle;
+            document.getElementById("lbl-welcome-p1").textContent = data.welcomeP1;
+            document.getElementById("lbl-welcome-p2").textContent = data.welcomeP2;
+
+            // About & Sub-Tabs Section
+            document.getElementById("lbl-about-main-header").textContent = data.aboutMainHeader;
+            document.getElementById("lbl-about-main-subheader").textContent = data.aboutMainSubheader;
+            document.getElementById("lbl-subtab-kabbinale").textContent = data.subtabKabbinale;
+            document.getElementById("lbl-subtab-temples").textContent = data.subtabTemples;
+            document.getElementById("lbl-subtab-history").textContent = data.subtabHistory;
+            document.getElementById("lbl-subtab-agriculture").textContent = data.subtabAgriculture;
+            document.getElementById("lbl-subtab-ayurvedic").textContent = data.subtabAyurvedic;
+            document.getElementById("lbl-kab-badge").textContent = data.kabBadge;
+            document.getElementById("lbl-kab-title").textContent = data.kabTitle;
+            document.getElementById("lbl-kab-p1").textContent = data.kabP1;
+            document.getElementById("lbl-kab-p2").textContent = data.kabP2;
+            document.getElementById("lbl-kab-p3").textContent = data.kabP3;
+            document.getElementById("lbl-kab-img1-cap").innerHTML = data.kabImg1Cap;
+            document.getElementById("lbl-kab-img2-cap").innerHTML = data.kabImg2Cap;
+            document.getElementById("lbl-kab-fact1-t").textContent = data.kabFact1T;
+            document.getElementById("lbl-kab-fact1-v").textContent = data.kabFact1V;
+            document.getElementById("lbl-kab-fact2-t").textContent = data.kabFact2T;
+            document.getElementById("lbl-kab-fact2-v").textContent = data.kabFact2V;
+            document.getElementById("lbl-kab-fact3-t").textContent = data.kabFact3T;
+            document.getElementById("lbl-kab-fact3-v").textContent = data.kabFact3V;
+            document.getElementById("lbl-kab-fact4-t").textContent = data.kabFact4T;
+            document.getElementById("lbl-kab-fact4-v").textContent = data.kabFact4V;
+            document.getElementById("lbl-hist-badge").textContent = data.histBadge;
+            document.getElementById("lbl-hist-title").textContent = data.histTitle;
+            document.getElementById("lbl-hist-p1").textContent = data.histP1;
+            document.getElementById("lbl-hist-p2").textContent = data.histP2;
+            document.getElementById("lbl-hist-li1").textContent = data.histLi1;
+            document.getElementById("lbl-hist-li2").textContent = data.histLi2;
+            document.getElementById("lbl-hist-li3").textContent = data.histLi3;
+            document.getElementById("lbl-agri-badge").textContent = data.agriBadge;
+            document.getElementById("lbl-agri-title").textContent = data.agriTitle;
+            document.getElementById("lbl-agri-p1").textContent = data.agriP1;
+            document.getElementById("lbl-agri-c1-t").innerHTML = data.agriC1T;
+            document.getElementById("lbl-agri-c1-d").textContent = data.agriC1D;
+            document.getElementById("lbl-agri-c2-t").innerHTML = data.agriC2T;
+            document.getElementById("lbl-agri-c2-d").textContent = data.agriC2D;
+            document.getElementById("lbl-agri-c3-t").innerHTML = data.agriC3T;
+            document.getElementById("lbl-agri-c3-d").textContent = data.agriC3D;
+            document.getElementById("lbl-agri-c4-t").innerHTML = data.agriC4T;
+            document.getElementById("lbl-agri-c4-d").textContent = data.agriC4D;
+            document.getElementById("lbl-ayur-badge").textContent = data.ayurBadge;
+            document.getElementById("lbl-ayur-title").textContent = data.ayurTitle;
+            document.getElementById("lbl-ayur-p1").textContent = data.ayurP1;
+            document.getElementById("lbl-ayur-p2").textContent = data.ayurP2;
+            document.getElementById("lbl-ayur-note").innerHTML = data.ayurNote;
+
+            // Temples Section
+            document.getElementById("lbl-about-header").textContent = data.aboutHeader;
+            document.getElementById("lbl-about-subheader").textContent = data.aboutSubheader;
+            document.getElementById("t-btn-t1").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn1}`;
+            document.getElementById("t-btn-t2").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn2}`;
+            document.getElementById("t-btn-t3").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn3}`;
+            document.getElementById("t-btn-t4").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn4}`;
+            document.getElementById("t-btn-t5").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn5}`;
+            document.getElementById("t-btn-t6").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn6}`;
+            document.getElementById("t-btn-t7").innerHTML = `<i class="fa-solid fa-gopuram me-2"></i>${data.tBtn7}`;
+            document.getElementById("t-title-t1").textContent = data.tTitle1;
+            document.getElementById("t-desc-t1").textContent = data.tDesc1;
+            document.getElementById("t-desc-t1-sub1").textContent = data.tDesc1;
+            document.getElementById("t-desc-t1-sub2").textContent = data.tDesc1;
+            document.getElementById("t-title-t2").textContent = data.tTitle2;
+            document.getElementById("t-desc-t2").textContent = data.tDesc2;
+            document.getElementById("t-title-t3").textContent = data.tTitle3;
+            document.getElementById("t-desc-t3").textContent = data.tDesc3;
+            document.getElementById("t-title-t4").textContent = data.tTitle4;
+            document.getElementById("t-desc-t4").textContent = data.tDesc4;
+            document.getElementById("t-title-t5").textContent = data.tTitle5;
+            document.getElementById("t-desc-t5").textContent = data.tDesc5;
+            document.getElementById("t-title-t6").textContent = data.tTitle6;
+            document.getElementById("t-desc-t6").textContent = data.tDesc6;
+            document.getElementById("t-title-t7").textContent = data.tTitle7;
+            document.getElementById("t-desc-t7").textContent = data.tDesc7;
+
+            // Events Section
+            document.getElementById("lbl-events-header").textContent = data.eventsHeader;
+            document.getElementById("lbl-events-subheader").textContent = data.eventsSubheader;
+            document.getElementById("btn-f-all").textContent = data.btnFAll;
+            document.getElementById("btn-f-t1").textContent = data.btnFT1;
+            document.getElementById("btn-f-t2").textContent = data.btnFT2;
+            document.getElementById("btn-f-t3").textContent = data.btnFT3;
+            document.getElementById("btn-f-t7").textContent = data.btnFT7;
+            document.getElementById("btn-f-village").textContent = data.btnFVillage;
+            document.getElementById("evt-badge-5").textContent = data.evtBadge5;
+            document.getElementById("evt-loc-5").textContent = data.evtLoc5;
+            document.getElementById("evt-title-5").textContent = data.evtTitle5;
+            document.getElementById("evt-desc-5").textContent = data.evtDesc5;
+            document.getElementById("evt-time-5").textContent = data.evtTime5;
+
+            // News Section
+            document.getElementById("lbl-news-header").textContent = data.newsHeader;
+            document.getElementById("lbl-news-subheader").textContent = data.newsSubheader;
+            document.getElementById("popup-close-trigger-btn").textContent = data.newsCloseBtn;
+
+            // Limelight Section (REQUIREMENTS#20261130P1321.2)
+            document.getElementById("lbl-limelight-header").textContent = data.limelightHeader;
+            document.getElementById("lbl-limelight-subheader").textContent = data.limelightSubheader;
+            document.getElementById("lime-cat-0").textContent = data.limeCat0;
+            document.getElementById("lime-title-0").textContent = data.limeTitle0;
+            document.getElementById("lime-meta-0").innerHTML = data.limeMeta0;
+            document.getElementById("lime-desc-0").textContent = data.limeDesc0;
+            document.getElementById("lime-more-0").innerHTML = data.limeMore0;
+            document.getElementById("lime-cat-1").textContent = data.limeCat1;
+            document.getElementById("lime-title-1").textContent = data.limeTitle1;
+            document.getElementById("lime-meta-1").innerHTML = data.limeMeta1;
+            document.getElementById("lime-desc-1").textContent = data.limeDesc1;
+            document.getElementById("limelight-popup-close-btn").textContent = data.limePopupClose;
+
+            // Community Section (REQUIREMENTS#20261130P1321.2)
+            document.getElementById("lbl-community-header").textContent = data.communityHeader;
+            document.getElementById("lbl-community-subheader").textContent = data.communitySubheader;
+            document.getElementById("comm-tab-1").innerHTML = `<i class="fa-solid fa-users-viewfinder me-2"></i>${data.commTab1}`;
+            document.getElementById("comm-tab-2").innerHTML = `<i class="fa-solid fa-wheat-awn me-2"></i>${data.commTab2}`;
+            document.getElementById("comm1-title").textContent = data.comm1Title;
+            document.getElementById("comm1-post1-title").textContent = data.comm1Post1Title;
+            document.getElementById("comm1-post1-desc").textContent = data.comm1Post1Desc;
+            document.getElementById("comm1-post1-time").innerHTML = data.comm1Post1Time;
+            document.getElementById("comm2-title").textContent = data.comm2Title;
+            document.getElementById("comm2-post1-title").textContent = data.comm2Post1Title;
+            document.getElementById("comm2-post1-desc").textContent = data.comm2Post1Desc;
+            document.getElementById("comm2-post1-time").innerHTML = data.comm2Post1Time;
+
+            // Well-Wishers Section (REQUIREMENTS#20261130P1321.2)
+            document.getElementById("ww-slide1-title").innerHTML = data.wwSlide1Title;
+            document.getElementById("ww-slide1-desc").textContent = data.wwSlide1Desc;
+            document.getElementById("ww-slide2-title").innerHTML = data.wwSlide2Title;
+            document.getElementById("ww-slide2-desc").textContent = data.wwSlide2Desc;
+            document.getElementById("ww-slide3-title").innerHTML = data.wwSlide3Title;
+            document.getElementById("ww-slide3-desc").textContent = data.wwSlide3Desc;
+            document.getElementById("lbl-ww-header").textContent = data.wwHeader;
+            document.getElementById("lbl-ww-subheader").textContent = data.wwSubheader;
+            document.getElementById("ww-card1-name").textContent = data.wwCard1Name;
+            document.getElementById("ww-card1-desc").textContent = data.wwCard1Desc;
+            document.getElementById("ww-card1-btn").textContent = data.wwCard1Btn;
+            document.getElementById("ww-card2-name").textContent = data.wwCard2Name;
+            document.getElementById("ww-card2-desc").textContent = data.wwCard2Desc;
+            document.getElementById("ww-card2-btn").textContent = data.wwCard2Btn;
+            document.getElementById("ww-card3-name").textContent = data.wwCard3Name;
+            document.getElementById("ww-card3-desc").textContent = data.wwCard3Desc;
+            document.getElementById("ww-card3-btn").textContent = data.wwCard3Btn;
+            document.getElementById("ww-patron-title").textContent = data.patronTitle;
+            document.getElementById("ww-patron-desc").textContent = data.patronDesc;
+            document.getElementById("ww-patron-btn").textContent = data.patronBtn;
+
+            // Gallery Section (REQUIREMENTS#20261130P1321.2)
+            document.getElementById("lbl-gallery-header").textContent = data.galleryHeader;
+            document.getElementById("lbl-gallery-subheader").textContent = data.gallerySubheader;
+            document.getElementById("gal-cat-0").textContent = data.galCat0;
+            document.getElementById("gal-name-0").textContent = data.galName0;
+            document.getElementById("gal-desc-0").textContent = data.galDesc0;
+            document.getElementById("gal-cat-1").textContent = data.galCat1;
+            document.getElementById("gal-name-1").textContent = data.galName1;
+            document.getElementById("gal-desc-1").textContent = data.galDesc1;
+
+            // Contact Section
+            document.getElementById("lbl-contact-header").textContent = data.contactHeader;
+            document.getElementById("lbl-contact-subheader").textContent = data.contactSubheader;
+            document.getElementById("lbl-contact-g1-title").textContent = data.contactG1Title;
+            document.getElementById("lbl-contact-g1-p").textContent = data.contactG1P;
+            document.getElementById("lbl-contact-email-tag").innerHTML = `<i class="fa-solid fa-envelope text-success me-2"></i> ${data.contactEmailTag}`;
+            document.getElementById("lbl-contact-phone-tag").innerHTML = `<i class="fa-solid fa-phone me-2 text-success"></i> ${data.contactPhoneTag}`;
+            document.getElementById("lbl-contact-loc-tag").innerHTML = `<i class="fa-solid fa-location-dot text-success me-2"></i> ${data.contactLocTag}`;
+            document.getElementById("lbl-contact-loc-val").textContent = data.contactLocVal;
+            document.getElementById("lbl-contact-g2-title").textContent = data.contactG2Title;
+
+            // Sponsors Section & Patron Modal
+            document.getElementById("lbl-sponsors-header").textContent = data.sponsorsHeader;
+            document.getElementById("lbl-sponsors-subheader").textContent = data.sponsorsSubheader;
+            document.getElementById("spon-patron-title").textContent = data.patronTitle;
+            document.getElementById("spon-patron-desc").textContent = data.patronDesc;
+            document.getElementById("spon-patron-btn").textContent = data.patronBtn;
+            document.getElementById("becomePatronModalLabel").textContent = data.patronModalTitle;
+            document.getElementById("patron-modal-sub").textContent = data.patronModalSub;
+            document.getElementById("patron-modal-intro").textContent = data.patronModalIntro;
+            document.getElementById("patron-bank-title").innerHTML = data.patronBankTitle;
+            document.getElementById("patron-desk-title").innerHTML = data.patronDeskTitle;
+            document.getElementById("patron-upi-title").innerHTML = data.patronUpiTitle;
+            document.getElementById("patron-upi-sub").textContent = data.patronUpiSub;
+            document.getElementById("patron-upi-note").textContent = data.patronUpiNote;
+            document.getElementById("patron-modal-sec").innerHTML = data.patronModalSec;
+            document.getElementById("patron-modal-close").textContent = data.patronModalClose;
+
+            // Sponsor Name Localizations Context Management
+            if(lang === "Kannada") {
+                document.getElementById("spon-name-1").textContent = "ಶ್ರೀ ರಾಮಚಂದ್ರ ಹೆಗಡೆ ಮತ್ತು ಕುಟುಂಬ";
+                document.getElementById("spon-loc-1").textContent = "ಬೆಂಗಳೂರು / ಕಬ್ಬಿನಾಲೆ";
+                document.getElementById("spon-badge-1").textContent = "ಸಕ್ರಿಯ ಪ್ರೀಮಿಯಂ ದಾನಿ";
+
+                document.getElementById("spon-name-2").textContent = "ಮೇಲುಮಠ ಭಕ್ತರ ಸಾಮೂಹಿಕ ವೇದಿಕೆ";
+                document.getElementById("spon-loc-2").textContent = "ಸ್ಥಳೀಯ ನಿವಾಸಿಗಳ ಗುಂಪು";
+                document.getElementById("spon-badge-2").textContent = "ಸಕ್ರಿಯ ದಾನಿ";
+
+                document.getElementById("spon-name-3").textContent = "ಕಬ್ಬಿನಾಲೆ ಪ್ರಕೃತಿ ಮತ್ತು ಪರಿಸರ ಕ್ಲಬ್ ಪೋಷಕರು";
+                document.getElementById("spon-loc-3").textContent = "ಉಡುಪಿ / ಜಾಗತಿಕ ಅನಿವಾಸಿಗಳು";
+                document.getElementById("spon-badge-3").textContent = "ಸಕ್ರಿಯ ದಾನಿ";
+
+                document.getElementById("c-t1").textContent = "ಉಮಾ ಮಹೇಶ್ವರ (ವಿಟ್ಠಲಗುಂಡಿ):";
+                document.getElementById("c-t2").textContent = "ಲಕ್ಷ್ಮೀನಾರಾಯಣ (ಮೇಲುಮಠ):";
+                document.getElementById("c-t3").textContent = "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ (ಕೀಳಮಠ):";
+                document.getElementById("c-t7").textContent = "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ:";
+                document.getElementById("c-t4").textContent = "ದೈವಸ್ಥಾನ ಮತ್ತು ಬುಡಕಟ್ಟು ಪರಂಪರೆ ಮಂಡಳಿ:";
+            } else {
+                document.getElementById("spon-name-1").textContent = "Shri. Ramachandra Hegde & Family";
+                document.getElementById("spon-loc-1").textContent = "Bangalore / Kabbinale";
+                document.getElementById("spon-badge-1").textContent = "Active Premium Sponsor";
+
+                document.getElementById("spon-name-2").textContent = "Melumata Devotees Collective Forum";
+                document.getElementById("spon-loc-2").textContent = "Regional Residents Group";
+                document.getElementById("spon-badge-2").textContent = "Active Sponsor";
+
+                document.getElementById("spon-name-3").textContent = "Kabbinale Nature & Eco-Club Patrons";
+                document.getElementById("spon-loc-3").textContent = "Udupi / Global Diaspora";
+                document.getElementById("spon-badge-3").textContent = "Active Sponsor";
+
+                document.getElementById("c-t1").textContent = "Uma Maheshwara (Vittalagundi):";
+                document.getElementById("c-t2").textContent = "Lakshminarayana (Melumata):";
+                document.getElementById("c-t3").textContent = "Venugopala Krishna (Kelamata):";
+                document.getElementById("c-t7").textContent = "Shree Kshethra Durga:";
+                document.getElementById("c-t4").textContent = "Daivasthana & Tribal Heritage Board:";
+            }
+
+            // Footer Translation Mapping
+            document.getElementById("foot-brand-title").innerHTML = data.footBrandTitle;
+            document.getElementById("foot-desc").textContent = data.footDesc;
+            document.getElementById("foot-links-title").textContent = data.footLinksTitle;
+            document.getElementById("f-link-home").textContent = data.fLinkHome;
+            document.getElementById("f-link-about").textContent = data.fLinkAbout;
+            document.getElementById("f-link-events").textContent = data.fLinkEvents;
+            document.getElementById("f-link-news").textContent = data.fLinkNews;
+            document.getElementById("f-link-limelight").textContent = data.fLinkLimelight;
+            document.getElementById("f-link-community").textContent = data.fLinkCommunity;
+            document.getElementById("f-link-wellwishers").textContent = data.fLinkWellwishers;
+            document.getElementById("f-link-gallery").textContent = data.fLinkGallery;
+            document.getElementById("f-link-contact").textContent = data.fLinkContact;
+            document.getElementById("foot-loc-title").textContent = data.footLocTitle;
+            document.getElementById("foot-loc-text").innerHTML = data.footLocText;
+            document.getElementById("foot-tagline").textContent = data.footTagline;
+
+            // Refresh News Grid engine programmatically on translation trigger event context
+            injectNewsFramework(lang);
+
+            // Refresh Hero Explanation Banner Text values contextually
+            updateSliderPanel();
+        }
+    </script>
+</body>
+</html>
