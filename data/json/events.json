@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "evt-001",
-      "order": 1,
+      "order": 5,
       "visible": true,
       "origin": "t1",
       "borderClass": "border-success",
@@ -175,7 +175,7 @@
     },
     {
       "id": "evt-005",
-      "order": 5,
+      "order": 1,
       "visible": true,
       "origin": "t7",
       "borderClass": "border-info",
