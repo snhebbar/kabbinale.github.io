@@ -1,0 +1,263 @@
+{
+  "items": [
+    {
+      "id": "evt-001",
+      "order": 1,
+      "visible": true,
+      "origin": "t1",
+      "borderClass": "border-success",
+      "badgeClass": "bg-success",
+      "timeTextClass": "text-success",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "K Seetharama Hebbar",
+        "Kannada": "ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್"
+      },
+      "location": {
+        "English": "Bayarabettu",
+        "Kannada": "ಬಾಯರಬೆಟ್ಟು"
+      },
+      "title": {
+        "English": "Pradosha Aradhane",
+        "Kannada": "ಪ್ರದೋಷ ಆರಾಧನೆ"
+      },
+      "popupTitle": {
+        "English": "Pradosha Aradhane (K Seetharama Hebbar - Bayarabettu)",
+        "Kannada": "ಪ್ರದೋಷ ಆರಾಧನೆ (ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್ - ಬಾಯರಬೆಟ್ಟು)"
+      },
+      "popupCategory": {
+        "English": "Pradosha Aradhane",
+        "Kannada": "ಪ್ರದೋಷ ಆರಾಧನೆ"
+      },
+      "description": {
+        "English": "Dear Community Members, Pradosha Aradhane organized by our association will be held on Thursday, 28/05/2026 at 6:00 PM sharp at the residence of our Honorary President Bayarabettu K Seetharama Hebbar. All are requested to participate in large numbers.",
+        "Kannada": "ಆತ್ಮೀಯ ಸಮಾಜ ಬಾಂಧವರೇ🙏 ನಮ್ಮ ಸಂಘದ ವತಿಯಿಂದ ನಡೆಯುವ ಪ್ರದೋಷ ಆರಾಧನೆ ಕಾರ್ಯಕ್ರಮ  28/05/2026ನೆ ಗುರುವಾರ ಸಂಜೆ 6 ಗಂಟೆಗೆ ಸರಿಯಾಗಿ ನಮ್ಮ ಸಂಘದ ಗೌರವಾಧ್ಯಕ್ಷರಾದ ಬಾಯರಬೆಟ್ಟು ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್ ಇವರ ಮನೆಯಲ್ಲಿ ನಡೆಯಲಿದೆ. ಎಲ್ಲರೂ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ ಕಾರ್ಯಕ್ರಮವನ್ನು ಯಶಸ್ವಿಗೊಳಿಸಬೇಕಾಗಿ ವಿನಂತಿ🙏."
+      },
+      "popupDescription": {
+        "English": "Dear Community Members, Pradosha Aradhane organized by our association will be held on Thursday, 28/05/2026 at 6:00 PM sharp at the residence of our Honorary President Bayarabettu K Seetharama Hebbar. All are requested to participate in large numbers.",
+        "Kannada": "ಆತ್ಮೀಯ ಸಮಾಜ ಬಾಂಧವರೇ🙏 ನಮ್ಮ ಸಂಘದ ವತಿಯಿಂದ ನಡೆಯುವ ಪ್ರದೋಷ ಆರಾಧನೆ ಕಾರ್ಯಕ್ರಮ  28/05/2026ನೆ ಗುರುವಾರ ಸಂಜೆ 6 ಗಂಟೆಗೆ ಸರಿಯಾಗಿ ನಮ್ಮ ಸಂಘದ ಗೌರವಾಧ್ಯಕ್ಷರಾದ ಬಾಯರಬೆಟ್ಟು ಕೆ ಸೀತಾರಾಮ ಹೆಬ್ಬಾರ್ ಇವರ ಮನೆಯಲ್ಲಿ ನಡೆಯಲಿದೆ. ಎಲ್ಲರೂ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯಲ್ಲಿ ಭಾಗವಹಿಸಿ ಕಾರ್ಯಕ್ರಮವನ್ನು ಯಶಸ್ವಿಗೊಳಿಸಬೇಕಾಗಿ ವಿನಂತಿ🙏."
+      },
+      "time": {
+        "English": "Pradosha Aradhane on Thursday 28/05/2026 at 6:00 PM",
+        "Kannada": "ಪ್ರದೋಷ ಆರಾಧನೆ ಕಾರ್ಯಕ್ರಮ  28/05/2026ನೆ ಗುರುವಾರ ಸಂಜೆ 6 ಗಂಟೆಗೆ"
+      }
+    },
+    {
+      "id": "evt-002",
+      "order": 2,
+      "visible": true,
+      "origin": "t1",
+      "borderClass": "border-success",
+      "badgeClass": "bg-success",
+      "timeTextClass": "text-success",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "Uma Maheshwara",
+        "Kannada": "ಉಮಾ ಮಹೇಶ್ವರ"
+      },
+      "location": {
+        "English": "Vittalagundi",
+        "Kannada": "ವಿಟ್ಠಲಗುಂಡಿ"
+      },
+      "title": {
+        "English": "Maha Rathotsava (Chariot Fest)",
+        "Kannada": "ಮಹಾ ರಥೋತ್ಸವ"
+      },
+      "popupTitle": {
+        "English": "Maha Rathotsava (Chariot Fest) - Vittalagundi",
+        "Kannada": "ಮಹಾ ರಥೋತ್ಸವ - ವಿಟ್ಠಲಗುಂಡಿ"
+      },
+      "popupCategory": {
+        "English": "Uma Maheshwara",
+        "Kannada": "ಉಮಾ ಮಹೇಶ್ವರ"
+      },
+      "description": {
+        "English": "Experience the grand annual festival featuring elaborate temple chariot processions, traditional music performances, and community banquets.",
+        "Kannada": "ಭವ್ಯವಾದ ದೇವಾಲಯದ ರಥೋತ್ಸವ ಮೆರವಣಿಗೆಗಳು, ಸಾಂಪ್ರದಾಯಿಕ ಸಂಗೀತ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಅನ್ನ ಸಂತರ್ಪಣೆಯನ್ನು ಒಳಗೊಂಡ ವಾರ್ಷಿಕ ಮಹೋತ್ಸವ."
+      },
+      "popupDescription": {
+        "English": "Experience the grand annual festival featuring elaborate temple chariot processions, traditional music performances, and community banquets at Uma Maheshwara Temple, Vittalagundi.",
+        "Kannada": "ವಿಟ್ಠಲಗುಂಡಿಯ ಶ್ರೀ ಉಮಾ ಮಹೇಶ್ವರ ದೇವಸ್ಥಾನದಲ್ಲಿ ಭವ್ಯವಾದ ರಥೋತ್ಸವ ಮೆರವಣಿಗೆಗಳು, ಸಾಂಪ್ರದಾಯಿಕ ಸಂಗೀತ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಅನ್ನ ಸಂತರ್ಪಣೆಯನ್ನು ಒಳಗೊಂಡ ವಾರ್ಷಿಕ ಮಹೋತ್ಸವ."
+      },
+      "time": {
+        "English": "Phalguna Masa (Annual Calendar)",
+        "Kannada": "ಫಾಲ್ಗುಣ ಮಾಸ (ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್)"
+      }
+    },
+    {
+      "id": "evt-003",
+      "order": 3,
+      "visible": true,
+      "origin": "t2",
+      "borderClass": "border-primary",
+      "badgeClass": "bg-primary",
+      "timeTextClass": "text-primary",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "Lakshminarayana",
+        "Kannada": "ಲಕ್ಷ್ಮೀನಾರಾಯಣ"
+      },
+      "location": {
+        "English": "Melumata",
+        "Kannada": "ಮೇಲುಮಠ"
+      },
+      "title": {
+        "English": "Shravana Deepotsava",
+        "Kannada": "ಶ್ರಾವಣ ದೀಪೋತ್ಸವ"
+      },
+      "popupTitle": {
+        "English": "Shravana Deepotsava - Melumata",
+        "Kannada": "ಶ್ರಾವಣ ದೀಪೋತ್ಸವ - ಮೇಲುಮಠ"
+      },
+      "popupCategory": {
+        "English": "Lakshminarayana",
+        "Kannada": "ಲಕ್ಷ್ಮೀನಾರಾಯಣ"
+      },
+      "description": {
+        "English": "A spectacular evening celebration where thousands of traditional clay oil lamps are lit across the Melumata ridges, casting a beautiful glow over the valley.",
+        "Kannada": "ಮೇಲುಮಠದ ಎತ್ತರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸಾವಿರಾರು ಸಾಂಪ್ರದಾಯಿಕ ಮಣ್ಣಿನ ದೀಪಗಳನ್ನು ಬೆಳಗಿಸುವ ಮೂಲಕ ಕಣಿವೆಯಾದ್ಯಂತ ಸುಂದರ ಬೆಳಕನ್ನು ಚೆಲ್ಲುವ ಸಂಭ್ರಮ."
+      },
+      "popupDescription": {
+        "English": "A spectacular evening celebration where thousands of traditional clay oil lamps are lit across the Melumata ridges, casting a beautiful glow over the valley.",
+        "Kannada": "ಮೇಲುಮಠದ ಎತ್ತರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸಾವಿರಾರು ಸಾಂಪ್ರದಾಯಿಕ ಮಣ್ಣಿನ ದೀಪಗಳನ್ನು ಬೆಳಗಿಸುವ ಮೂಲಕ ಕಣಿವೆಯಾದ್ಯಂತ ಸುಂದರ ಬೆಳಕನ್ನು ಚೆಲ್ಲುವ ಸಂಭ್ರಮ."
+      },
+      "time": {
+        "English": "Shravana Month (Monsoon Dusk)",
+        "Kannada": "ಶ್ರಾವಣ ಮಾಸ (ಮುಂಗಾರು ಸಂಜೆ)"
+      }
+    },
+    {
+      "id": "evt-004",
+      "order": 4,
+      "visible": true,
+      "origin": "t3",
+      "borderClass": "border-warning",
+      "badgeClass": "bg-warning text-dark",
+      "timeTextClass": "text-dark",
+      "titleStyle": "color: #2b1d15;",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "Venugopala Krishna",
+        "Kannada": "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ"
+      },
+      "location": {
+        "English": "Kelamata",
+        "Kannada": "ಕೀಳಮಠ"
+      },
+      "title": {
+        "English": "Sri Krishna Janmashtami",
+        "Kannada": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ"
+      },
+      "popupTitle": {
+        "English": "Sri Krishna Janmashtami - Kelamata",
+        "Kannada": "ಶ್ರೀ ಕೃಷ್ಣ ಜನ್ಮಾಷ್ಟಮಿ - ಕೀಳಮಠ"
+      },
+      "popupCategory": {
+        "English": "Venugopala Krishna",
+        "Kannada": "ವೇಣುಗೋಪಾಲ ಕೃಷ್ಣ"
+      },
+      "description": {
+        "English": "Devotional singing marathons, classical flute recitals, and traditional clay-pot breaking events (Mosaru Kudike) organized by the village youth.",
+        "Kannada": "ಗ್ರಾಮದ ಯುವಕರಿಂದ ಆಯೋಜಿಸಲ್ಪಡುವ ಭಕ್ತಿಗೀತೆಗಳ ಗಾಯನ, ಶಾಸ್ತ್ರೀಯ ಕೊಳಲು ವಾದನ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಮೊಸರು ಕುಡಿಕೆ ಉತ್ಸವ."
+      },
+      "popupDescription": {
+        "English": "Devotional singing marathons, classical flute recitals, and traditional clay-pot breaking events (Mosaru Kudike) organized by the village youth at Kelamata.",
+        "Kannada": "ಕೀಳಮಠದಲ್ಲಿ ಗ್ರಾಮದ ಯುವಕರಿಂದ ಆಯೋಜಿಸಲ್ಪಡುವ ಭಕ್ತಿಗೀತೆಗಳ ಗಾಯನ, ಶಾಸ್ತ್ರೀಯ ಕೊಳಲು ವಾದನ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಮೊಸರು ಕುಡಿಕೆ ಉತ್ಸವ."
+      },
+      "time": {
+        "English": "Bhadrapada Celebration",
+        "Kannada": "ಭಾದ್ರಪದ ಮಾಸದ ಆಚರಣೆ"
+      }
+    },
+    {
+      "id": "evt-005",
+      "order": 5,
+      "visible": true,
+      "origin": "t7",
+      "borderClass": "border-info",
+      "badgeClass": "bg-info text-dark",
+      "timeTextClass": "text-dark",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "Shree Kshethra Durga",
+        "Kannada": "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ"
+      },
+      "location": {
+        "English": "Kabbinale",
+        "Kannada": "ಕಬ್ಬಿನಾಲೆ"
+      },
+      "title": {
+        "English": "Navaratri & Durga Pooja Mahotsava",
+        "Kannada": "ನವರಾತ್ರಿ ಮತ್ತು ದುರ್ಗಾ ಪೂಜಾ ಮಹೋತ್ಸವ"
+      },
+      "popupTitle": {
+        "English": "Navaratri & Durga Pooja Mahotsava",
+        "Kannada": "ನವರಾತ್ರಿ ಮತ್ತು ದುರ್ಗಾ ಪೂಜಾ ಮಹೋತ್ಸವ"
+      },
+      "popupCategory": {
+        "English": "Shree Kshethra Durga",
+        "Kannada": "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾ"
+      },
+      "description": {
+        "English": "Sacred annual festivities featuring special Chandika Homa, floral alankara, devotional bhajans, and community anna santharpane at Shree Kshethra Durga.",
+        "Kannada": "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾದಲ್ಲಿ ವಿಶೇಷ ಚಂಡಿಕಾ ಹೋಮ, ಹೂವಿನ ಅಲಂಕಾರ, ಭಕ್ತಿ ಭಜನೆಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಅನ್ನ ಸಂತರ್ಪಣೆಯೊಂದಿಗೆ ನಡೆಯುವ ವಾರ್ಷಿಕ ಪವಿತ್ರ ಉತ್ಸವ."
+      },
+      "popupDescription": {
+        "English": "Sacred annual festivities featuring special Chandika Homa, floral alankara, devotional bhajans, and community anna santharpane at Shree Kshethra Durga.",
+        "Kannada": "ಶ್ರೀ ಕ್ಷೇತ್ರ ದುರ್ಗಾದಲ್ಲಿ ವಿಶೇಷ ಚಂಡಿಕಾ ಹೋಮ, ಹೂವಿನ ಅಲಂಕಾರ, ಭಕ್ತಿ ಭಜನೆಗಳು ಮತ್ತು ಸಾಮೂಹಿಕ ಅನ್ನ ಸಂತರ್ಪಣೆಯೊಂದಿಗೆ ನಡೆಯುವ ವಾರ್ಷಿಕ ಪವಿತ್ರ ಉತ್ಸವ."
+      },
+      "time": {
+        "English": "Ashwayuja Masa (Annual Calendar)",
+        "Kannada": "ಆಶ್ವಯುಜ ಮಾಸ (ವಾರ್ಷಿಕ ಕ್ಯಾಲೆಂಡರ್)"
+      }
+    },
+    {
+      "id": "evt-006",
+      "order": 6,
+      "visible": true,
+      "origin": "village",
+      "borderClass": "border-danger",
+      "badgeClass": "bg-danger",
+      "timeTextClass": "text-danger",
+      "showDetailsBtn": true,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+      "badge": {
+        "English": "Village General",
+        "Kannada": "ಗ್ರಾಮದ ಸಾಮಾನ್ಯ"
+      },
+      "location": {
+        "English": "Community Wide",
+        "Kannada": "ಸಮುದಾಯ ವ್ಯಾಪಿ"
+      },
+      "title": {
+        "English": "Ayurvedic Botany & Seed Exchange",
+        "Kannada": "ಆಯುರ್ವೇದ ಸಸ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ಬೀಜ ವಿನಿಮಯ"
+      },
+      "popupTitle": {
+        "English": "Ayurvedic Botany & Seed Exchange",
+        "Kannada": "ಆಯುರ್ವೇದ ಸಸ್ಯಶಾಸ್ತ್ರ ಮತ್ತು ಬೀಜ ವಿನಿಮಯ"
+      },
+      "popupCategory": {
+        "English": "Village General",
+        "Kannada": "ಗ್ರಾಮದ ಸಾಮಾನ್ಯ"
+      },
+      "description": {
+        "English": "An annual gathering centered around local ecology, where elder residents share and distribute rare forest fruits and medicinal plant saplings.",
+        "Kannada": "ಸ್ಥಳೀಯ ಪರಿಸರ ವಿಜ್ಞಾನದ ಸುತ್ತ ಕೇಂದ್ರೀಕೃತವಾದ ವಾರ್ಷಿಕ ಕೂಟ, ಇಲ್ಲಿ ಹಿರಿಯ ನಿವಾಸಿಗಳು ಅಪರೂಪದ ಕಾಡಿನ ಹಣ್ಣುಗಳು ಮತ್ತು ಔಷಧೀಯ ಸಸ್ಯಗಳ ಸಸಿಗಳನ್ನು ಹಂಚುತ್ತಾರೆ."
+      },
+      "popupDescription": {
+        "English": "An annual gathering centered around local ecology, where elder residents share and distribute rare forest fruits and medicinal plant saplings.",
+        "Kannada": "ಸ್ಥಳೀಯ ಪರಿಸರ ವಿಜ್ಞಾನದ ಸುತ್ತ ಕೇಂದ್ರೀಕೃತವಾದ ವಾರ್ಷಿಕ ಕೂಟ, ಇಲ್ಲಿ ಹಿರಿಯ ನಿವಾಸಿಗಳು ಅಪರೂಪದ ಕಾಡಿನ ಹಣ್ಣುಗಳು ಮತ್ತು ಔಷಧೀಯ ಸಸ್ಯಗಳ ಸಸಿಗಳನ್ನು ಹಂಚುತ್ತಾರೆ."
+      },
+      "time": {
+        "English": "Pre-Monsoon Season",
+        "Kannada": "ಮುಂಗಾರು ಪೂರ್ವ ಋತು"
+      }
+    }
+  ]
+}

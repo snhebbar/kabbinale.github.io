@@ -1,0 +1,82 @@
+{
+  "items": [
+    {
+      "id": "news-node-290501",
+      "order": 1,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80",
+      "category": {
+        "English": "Heritage Preservation",
+        "Kannada": "ಪರಂಪರೆ ಸಂರಕ್ಷಣೆ"
+      },
+      "date": {
+        "English": "May 24, 2026",
+        "Kannada": "ಮೇ 24, 2026"
+      },
+      "title": {
+        "English": "Restoration Blueprint Passed for Uma Maheshwara Shrine Footpath",
+        "Kannada": "ಉಮಾ ಮಹೇಶ್ವರ ಕ್ಷೇತ್ರದ ಕಾಲ್ನಡಿಗೆ ಹಾದಿಯ ಜೀರ್ಣೋದ್ಧಾರ ನೀಲನಕ್ಷೆಗೆ ಅನುಮೋದನೆ"
+      },
+      "summary": {
+        "English": "The local village integration committee approved a non-invasive ecological stone paving design to ease access for senior citizens walking up to Vittalagundi.",
+        "Kannada": "ವಿಟ್ಠಲಗುಂಡಿಗೆ ನಡೆದುಕೊಂಡು ಹೋಗುವ ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಅನುಕೂಲವಾಗುವಂತೆ ಪರಿಸರ ಸ್ನೇಹಿ ಕಲ್ಲಿನ ಹಾಸು ವಿನ್ಯಾಸಕ್ಕೆ ಸ್ಥಳೀಯ ಗ್ರಾಮ ಸಮಿತಿ ಅನುಮೋದನೆ ನೀಡಿದೆ."
+      },
+      "detail": {
+        "English": "Following an extensive consultation period with indigenous botanical monitors and temple architects, a sustainable development layout has been officially signed. The path construction will utilize native granite boulders without removing old growth tree systems or changing watershed vectors flowing towards downstream river valleys.",
+        "Kannada": "ಸ್ಥಳೀಯ ಸಸ್ಯಶಾಸ್ತ್ರಜ್ಞರು ಮತ್ತು ದೇವಾಲಯದ ವಾಸ್ತುಶಿಲ್ಪಿಗಳೊಂದಿಗೆ ವ್ಯಾಪಕ ಸಮಾಲೋಚನೆಯ ನಂತರ, ಸುಸ್ಥಿರ ಅಭಿವೃದ್ಧಿ ವಿನ್ಯಾಸಕ್ಕೆ ಅಧಿಕೃತವಾಗಿ ಸಹಿ ಹಾಕಲಾಗಿದೆ. ಹಳೆಯ ಮರಗಳನ್ನು ಕಡಿಯದೆ ಅಥವಾ ನದಿ ಕಣಿವೆಗಳ ಜಲಾನಯನ ಮಾರ್ಗಗಳನ್ನು ಬದಲಾಯಿಸದೆ ಸ್ಥಳೀಯ ಗ್ರಾನೈಟ್ ಬಂಡೆಗಳನ್ನು ಬಳಸಿ ಹಾದಿಯನ್ನು ನಿರ್ಮಿಸಲಾಗುವುದು."
+      }
+    },
+    {
+      "id": "news-node-290502",
+      "order": 2,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=800&q=80",
+      "category": {
+        "English": "Ecological Survey",
+        "Kannada": "ಪರಿಸರ ಸಮೀಕ್ಷೆ"
+      },
+      "date": {
+        "English": "May 18, 2026",
+        "Kannada": "ಮೇ 18, 2026"
+      },
+      "title": {
+        "English": "Rare Orchids Cataloged Inside Kodamanitthaya Sacred Grove Sector",
+        "Kannada": "ಕೊಡಮಣಿತ್ತಾಯ ಪವಿತ್ರ ಬನದಲ್ಲಿ ಅಪರೂಪದ ಆರ್ಕಿಡ್ ಸಸ್ಯಗಳ ದಾಖಲೀಕರಣ"
+      },
+      "summary": {
+        "English": "Environmental research volunteers recorded twelve endemic orchid varieties blooming simultaneously after the early pre-monsoon precipitation drops.",
+        "Kannada": "ಮುಂಗಾರು ಪೂರ್ವ ಮಳೆಯ ನಂತರ ಏಕಕಾಲದಲ್ಲಿ ಅರಳಿದ ಹನ್ನೆರಡು ಸ್ಥಳೀಯ ಆರ್ಕಿಡ್ ಪ್ರಭೇದಗಳನ್ನು ಪರಿಸರ ಸಂಶೋಧನಾ ಸ್ವಯಂಸೇವಕರು ದಾಖಲಿಸಿದ್ದಾರೆ."
+      },
+      "detail": {
+        "English": "A specialized group of plant researchers from regional colleges completed a week-long inventory inside the old growth community forest lines. The data confirms that the microclimate surrounding the shrines has remained completely unpolluted, providing adequate humidity for sensitive vascular epiphyte populations.",
+        "Kannada": "ಪ್ರಾದೇಶಿಕ ಕಾಲೇಜುಗಳ ಸಸ್ಯ ಸಂಶೋಧಕರ ವಿಶೇಷ ತಂಡವು ಹಳೆಯ ಸಮುದಾಯ ಅರಣ್ಯ ಪ್ರದೇಶದಲ್ಲಿ ಒಂದು ವಾರದ ಕಾಲ ಸಮೀಕ್ಷೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ. ಕ್ಷೇತ್ರಗಳ ಸುತ್ತಮುತ್ತಲಿನ ಸೂಕ್ಷ್ಮ ಹವಾಮಾನವು ಸಂಪೂರ್ಣವಾಗಿ ಮಾಲಿನ್ಯರಹಿತವಾಗಿದೆ ಎಂದು ಈ ದತ್ತಾಂಶವು ದೃಢಪಡಿಸುತ್ತದೆ."
+      }
+    },
+    {
+      "id": "news-node-290503",
+      "order": 3,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80",
+      "category": {
+        "English": "Community Trust",
+        "Kannada": "ಸಮುದಾಯ ಟ್ರಸ್ಟ್"
+      },
+      "date": {
+        "English": "May 10, 2026",
+        "Kannada": "ಮೇ 10, 2026"
+      },
+      "title": {
+        "English": "Annual Educational Book Distribution Set at Kelamata Assembly Hall",
+        "Kannada": "ಕೀಳಮಠ ಸಭಾಂಗಣದಲ್ಲಿ ವಾರ್ಷಿಕ ಶೈಕ್ಷಣಿಕ ಪುಸ್ತಕ ವಿತರಣಾ ಕಾರ್ಯಕ್ರಮ"
+      },
+      "summary": {
+        "English": "Patrons confirmed funding to support primary textbooks, green notebooks, and organic seed kits for all local school students arriving next week.",
+        "Kannada": "ಮುಂದಿನ ವಾರ ಆಗಮಿಸುವ ಎಲ್ಲಾ ಸ್ಥಳೀಯ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರಾಥಮಿಕ ಪಠ್ಯಪುಸ್ತಕಗಳು, ನೋಟ್‌ಬುಕ್‌ಗಳು ಮತ್ತು ಸಾವಯವ ಬೀಜದ ಕಿಟ್‌ಗಳನ್ನು ನೀಡಲು ದಾನಿಗಳು ನೆರವು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ."
+      },
+      "detail": {
+        "English": "Continuing a long-standing village collaboration tradition, the educational assistance desk has finalized arrangements. Alongside standard academic curricula materials, students will receive local herb saplings to plant in their home gardens as part of the youth green monitoring award ecosystem.",
+        "Kannada": "ಗ್ರಾಮದ ದೀರ್ಘಕಾಲದ ಸಹಕಾರ ಪರಂಪರೆಯನ್ನು ಮುಂದುವರಿಸುತ್ತಾ, ಶೈಕ್ಷಣಿಕ ನೆರವು ವಿಭಾಗವು ಸಿದ್ಧತೆಗಳನ್ನು ಅಂತಿಮಗೊಳಿಸಿದೆ. ಪಠ್ಯ ಸಾಮಗ್ರಿಗಳ ಜೊತೆಗೆ, ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಮನೆಯ ತೋಟಗಳಲ್ಲಿ ನೆಡಲು ಸ್ಥಳೀಯ ಔಷಧೀಯ ಸಸಿಗಳನ್ನು ಪಡೆಯಲಿದ್ದಾರೆ."
+      }
+    }
+  ]
+}

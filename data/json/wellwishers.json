@@ -1,0 +1,188 @@
+{
+  "slides": [
+    {
+      "id": "ww-slide-1",
+      "order": 1,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1600&q=80",
+      "iconClass": "fa-solid fa-earth-americas",
+      "title": {
+        "English": "Global Diaspora Merchant Alliance",
+        "Kannada": "ಜಾಗತಿಕ ಅನಿವಾಸಿ ವ್ಯಾಪಾರಿ ಒಕ್ಕೂಟ"
+      },
+      "description": {
+        "English": "Wishing Kabbinale grand prosperity. Contact us globally via support channels.",
+        "Kannada": "ಕಬ್ಬಿನಾಲೆಗೆ ಭವ್ಯ ಸಮೃದ್ಧಿಯನ್ನು ಹಾರೈಸುತ್ತೇವೆ. ಬೆಂಬಲ ಚಾನೆಲ್‌ಗಳ ಮೂಲಕ ಜಾಗತಿಕವಾಗಿ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      }
+    },
+    {
+      "id": "ww-slide-2",
+      "order": 2,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=80",
+      "iconClass": "fa-solid fa-seedling",
+      "title": {
+        "English": "Western Ghats Heritage Conservationists",
+        "Kannada": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪರಂಪರೆ ಸಂರಕ್ಷಕರು"
+      },
+      "description": {
+        "English": "Proud to back the environmental preservation and traditional heritage safekeeping initiatives of Kabbinale.",
+        "Kannada": "ಕಬ್ಬಿನಾಲೆಯ ಪರಿಸರ ಸಂರಕ್ಷಣೆ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಪರಂಪರೆಯ ರಕ್ಷಣಾ ಉಪಕ್ರಮಗಳನ್ನು ಬೆಂಬಲಿಸಲು ಹೆಮ್ಮೆಪಡುತ್ತೇವೆ."
+      }
+    },
+    {
+      "id": "ww-slide-3",
+      "order": 3,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1542856391-010fb87dcfed?auto=format&fit=crop&w=1600&q=80",
+      "iconClass": "fa-solid fa-gopuram",
+      "title": {
+        "English": "Divine Collective Forums & Benefactors",
+        "Kannada": "ದೈವಿಕ ಸಾಮೂಹಿಕ ವೇದಿಕೆಗಳು ಮತ್ತು ಪೋಷಕರು"
+      },
+      "description": {
+        "English": "May the divine entities and ancestral shrines continually protect, guide, and bless the pristine village community.",
+        "Kannada": "ದೈವಿಕ ಶಕ್ತಿಗಳು ಮತ್ತು ಪೂರ್ವಜರ ಕ್ಷೇತ್ರಗಳು ಈ ಸುಂದರ ಗ್ರಾಮ ಸಮುದಾಯವನ್ನು ನಿರಂತರವಾಗಿ ರಕ್ಷಿಸಿ, ಮಾರ್ಗದರ್ಶನ ನೀಡಿ ಆಶೀರ್ವದಿಸಲಿ."
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "ww-001",
+      "order": 1,
+      "visible": true,
+      "actionType": "popup",
+      "bgImage": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "avatarImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "popupImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+      "category": {
+        "English": "Well-Wisher & Ecology Patron",
+        "Kannada": "ಹಿತೈಷಿಗಳು ಮತ್ತು ಪರಿಸರ ಪೋಷಕರು"
+      },
+      "name": {
+        "English": "Dr. Anindita Hegde Lakshmi",
+        "Kannada": "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ"
+      },
+      "description": {
+        "English": "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+        "Kannada": "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "popupDescription": {
+        "English": "Providing continuous organic agricultural equipment advisory & medical camp aids while supporting pristine Western Ghats valley conservation.",
+        "Kannada": "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಕಣಿವೆಯ ಸಂರಕ್ಷಣೆಯನ್ನು ಬೆಂಬಲಿಸುವುದರ ಜೊತೆಗೆ ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "buttonLabel": {
+        "English": "Details",
+        "Kannada": "ವಿವರಗಳು"
+      }
+    },
+    {
+      "id": "ww-002",
+      "order": 2,
+      "visible": true,
+      "actionType": "popup",
+      "bgImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80",
+      "avatarImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=200&q=80",
+      "popupImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=80",
+      "category": {
+        "English": "Well-Wisher & Ecology Patron",
+        "Kannada": "ಹಿತೈಷಿಗಳು ಮತ್ತು ಪರಿಸರ ಪೋಷಕರು"
+      },
+      "name": {
+        "English": "Dr. Anindita Hegde Lakshmi",
+        "Kannada": "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ"
+      },
+      "description": {
+        "English": "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+        "Kannada": "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "popupDescription": {
+        "English": "Supporting sustainable community initiatives, rural healthcare outreach, and ecological documentation across Kabbinale foothills.",
+        "Kannada": "ಕಬ್ಬಿನಾಲೆ ತಪ್ಪಲಿನಾದ್ಯಂತ ಸುಸ್ಥಿರ ಸಮುದಾಯ ಉಪಕ್ರಮಗಳು, ಗ್ರಾಮೀಣ ಆರೋಗ್ಯ ಸೇವೆ ಮತ್ತು ಪರಿಸರ ದಾಖಲೀಕರಣವನ್ನು ಬೆಂಬಲಿಸುತ್ತಿದ್ದಾರೆ."
+      },
+      "buttonLabel": {
+        "English": "Details",
+        "Kannada": "ವಿವರಗಳು"
+      }
+    },
+    {
+      "id": "ww-003",
+      "order": 3,
+      "visible": true,
+      "actionType": "link",
+      "portalUrl": "https://example.com/hegde-portal",
+      "bgImage": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
+      "avatarImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "category": {
+        "English": "Patron Portal",
+        "Kannada": "ಪೋಷಕರ ಜಾಲತಾಣ"
+      },
+      "name": {
+        "English": "Dr. Anindita Hegde Lakshmi",
+        "Kannada": "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ"
+      },
+      "description": {
+        "English": "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+        "Kannada": "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "buttonLabel": {
+        "English": "Visit Portal",
+        "Kannada": "ಜಾಲತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ"
+      }
+    },
+    {
+      "id": "ww-004",
+      "order": 4,
+      "visible": true,
+      "actionType": "link",
+      "portalUrl": "https://example.com/hegde-portal",
+      "bgImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1200&q=80",
+      "avatarImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=200&q=80",
+      "category": {
+        "English": "Patron Portal",
+        "Kannada": "ಪೋಷಕರ ಜಾಲತಾಣ"
+      },
+      "name": {
+        "English": "Dr. Anindita Hegde Lakshmi",
+        "Kannada": "ಡಾ. ಅನಿಂದಿತಾ ಹೆಗಡೆ ಲಕ್ಷ್ಮಿ"
+      },
+      "description": {
+        "English": "Providing continuous organic agricultural equipment advisory & medical camp aids.",
+        "Kannada": "ನಿರಂತರ ಸಾವಯವ ಕೃಷಿ ಉಪಕರಣಗಳ ಸಲಹೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಶಿಬಿರದ ನೆರವು ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "buttonLabel": {
+        "English": "Visit Portal",
+        "Kannada": "ಜಾಲತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ"
+      }
+    },
+    {
+      "id": "ww-005",
+      "order": 5,
+      "visible": true,
+      "actionType": "popup",
+      "bgImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80",
+      "avatarImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80",
+      "popupImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+      "category": {
+        "English": "Community Well-Wisher",
+        "Kannada": "ಸಮುದಾಯ ಹಿತೈಷಿಗಳು"
+      },
+      "name": {
+        "English": "Shri. Vishwanath Shetty & Associates",
+        "Kannada": "ಶ್ರೀ ವಿಶ್ವನಾಥ್ ಶೆಟ್ಟಿ ಮತ್ತು ಸಹವರ್ತಿಗಳು"
+      },
+      "description": {
+        "English": "Supporting village school digital literacy, temple festival hospitality, and youth sports initiatives.",
+        "Kannada": "ಗ್ರಾಮದ ಶಾಲೆಯ ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ, ದೇವಾಲಯದ ಉತ್ಸವಗಳ ಆತಿಥ್ಯ ಮತ್ತು ಯುವ ಕ್ರೀಡಾ ಚಟುವಟಿಕೆಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "popupDescription": {
+        "English": "Supporting village school digital literacy, temple festival hospitality, and youth sports initiatives across Kabbinale.",
+        "Kannada": "ಕಬ್ಬಿನಾಲೆಯಾದ್ಯಂತ ಗ್ರಾಮದ ಶಾಲೆಯ ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ, ದೇವಾಲಯದ ಉತ್ಸವಗಳ ಆತಿಥ್ಯ ಮತ್ತು ಯುವ ಕ್ರೀಡಾ ಚಟುವಟಿಕೆಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುತ್ತಿದ್ದಾರೆ."
+      },
+      "buttonLabel": {
+        "English": "Details",
+        "Kannada": "ವಿವರಗಳು"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slides": [
+    {
+      "id": "gal-slide-1",
+      "order": 1,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Gallery Slide 1"
+    },
+    {
+      "id": "gal-slide-2",
+      "order": 2,
+      "visible": true,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Gallery Slide 2"
+    }
+  ],
+  "items": [
+    {
+      "id": "gal-001",
+      "order": 1,
+      "visible": true,
+      "thumbImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80",
+      "popupImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+      "category": {
+        "English": "Ecology",
+        "Kannada": "ಪರಿಸರ ವಿಜ್ಞಾನ"
+      },
+      "title": {
+        "English": "Pristine Valley Mist Grid",
+        "Kannada": "ಪ್ರಶಾಂತ ಕಣಿವೆಯ ಮಂಜಿನ ನೋಟ"
+      },
+      "shortDescription": {
+        "English": "A high resolution view showcasing deep cloud layers moving beautifully.",
+        "Kannada": "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ಮಂಜು ಚಲಿಸುವ ಸುಂದರ ದೃಶ್ಯ."
+      },
+      "popupDescription": {
+        "English": "A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.",
+        "Kannada": "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ದಟ್ಟವಾದ ಮೋಡ ಮತ್ತು ಮಂಜಿನ ಪದರಗಳು ಸುಂದರವಾಗಿ ಚಲಿಸುವ ಉನ್ನತ ರೆಸಲ್ಯೂಶನ್ ನೋಟ."
+      }
+    },
+    {
+      "id": "gal-002",
+      "order": 2,
+      "visible": true,
+      "thumbImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=400&q=80",
+      "popupImage": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1000&q=80",
+      "category": {
+        "English": "Ecology",
+        "Kannada": "ಪರಿಸರ ವಿಜ್ಞಾನ"
+      },
+      "title": {
+        "English": "Pristine Valley Mist Grid",
+        "Kannada": "ಪ್ರಶಾಂತ ಕಣಿವೆಯ ಮಂಜಿನ ನೋಟ"
+      },
+      "shortDescription": {
+        "English": "A high resolution view showcasing deep cloud layers moving beautifully.",
+        "Kannada": "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ಮಂಜು ಚಲಿಸುವ ಸುಂದರ ದೃಶ್ಯ."
+      },
+      "popupDescription": {
+        "English": "A high resolution view showcasing deep cloud layers moving beautifully through evergreen trees over Western Ghats foothills early morning.",
+        "Kannada": "ಮುಂಜಾನೆ ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ತಪ್ಪಲಿನ ನಿತ್ಯಹರಿದ್ವರ್ಣ ಮರಗಳ ಮೇಲೆ ದಟ್ಟವಾದ ಮೋಡ ಮತ್ತು ಮಂಜಿನ ಪದರಗಳು ಸುಂದರವಾಗಿ ಚಲಿಸುವ ಉನ್ನತ ರೆಸಲ್ಯೂಶನ್ ನೋಟ."
+      }
+    }
+  ]
+}
