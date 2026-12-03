@@ -426,7 +426,7 @@ function triggerLocalizationMapping(lang) {
     //document.getElementById("m-wellwishers").textContent =  (data.mWellwishers != null || data.mWellwishers != undefined)?data.mWellwishers:'' ;
     document.getElementById("m-gallery").textContent = data.mGallery;
     document.getElementById("m-contact").textContent = data.mContact;
-    document.getElementById("m-sponsors").textContent = data.mSponsors;
+    //document.getElementById("m-sponsors").textContent = data.mSponsors;
 
     // Home Section
     document.getElementById("lbl-stat-houses").textContent = data.statHouses;
